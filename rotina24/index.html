@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rotina 24</title>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#2f5d50">
+<style>
+:root{--bg:#faf7ef;--fg:#222;--sub:#6b665c;--line:#e3ddcc;--card:#fff;--ac:#2f5d50;--bad:#b3261e}
+@media(prefers-color-scheme:dark){:root{--bg:#171815;--fg:#eee;--sub:#a7a397;--line:#34352f;--card:#22231f;--ac:#7fbfaa;--bad:#ff8a80}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:17px system-ui,sans-serif}
+main{max-width:480px;margin:auto;padding:16px 16px 90px}
+h1{font-size:22px;margin:8px 0 20px}
+button,input,select{font:inherit;color:inherit;border:1px solid var(--line);background:var(--card);border-radius:10px;padding:11px;min-width:0}
+button{cursor:pointer}.pri{background:var(--ac);color:var(--bg);border-color:var(--ac);font-weight:600}
+.big{display:block;width:100%;text-align:left;margin-bottom:12px;padding:22px;font-size:20px}
+.link{border:0;background:none;padding:6px 0;color:var(--ac)}
+.small{font-size:14px;color:var(--sub)}
+.sobra{font-size:34px;font-weight:700;margin:6px 0}.bad{color:var(--bad)}
+.bar{height:10px;background:var(--line);border-radius:5px;overflow:hidden}.bar i{display:block;height:100%;background:var(--ac)}
+.row{display:flex;gap:8px;margin:10px 0}.row>*{flex:1}
+label{font-size:14px;color:var(--sub);display:flex;flex-direction:column;gap:4px}
+.item{display:flex;justify-content:space-between;gap:10px;width:100%;text-align:left;border:0;border-bottom:1px solid var(--line);border-radius:0;background:none;padding:14px 0;overflow-wrap:anywhere}
+.item b{font-weight:500;white-space:nowrap}
+dialog{border:0;border-radius:16px;background:var(--bg);color:var(--fg);width:min(440px,92vw);padding:18px}
+dialog::backdrop{background:#0008}dialog button{width:100%;margin-top:8px}dialog input{width:100%}
+#toast{position:fixed;bottom:16px;left:16px;right:16px;max-width:448px;margin:auto;background:var(--fg);color:var(--bg);padding:12px 16px;border-radius:10px;display:none;justify-content:space-between}
+#toast button{border:0;background:none;color:inherit;font-weight:700;padding:0}
+</style>
+</head>
+<body>
+<div id="r24gate" style="position:fixed;inset:0;background:#faf7ef;color:#222;z-index:9999;display:flex;align-items:center;justify-content:center;font-family:system-ui,sans-serif">
+<form id="r24form" style="max-width:320px;width:90%;text-align:center">
+<h1 style="font-size:24px">Rotina 24</h1>
+<p style="color:#6b665c">Digite o login e a senha do livro para entrar.</p>
+<input id="r24login" placeholder="Login" autocomplete="username" style="display:block;width:100%;box-sizing:border-box;margin:8px 0;padding:12px;border:1px solid #e3ddcc;border-radius:10px;font-size:16px">
+<input id="r24pass" type="password" placeholder="Senha" autocomplete="current-password" style="display:block;width:100%;box-sizing:border-box;margin:8px 0;padding:12px;border:1px solid #e3ddcc;border-radius:10px;font-size:16px">
+<button type="submit" style="display:block;width:100%;padding:12px;border:0;border-radius:10px;background:#2f5d50;color:#fff;font-size:16px;font-weight:600">Entrar</button>
+<p id="r24err" style="color:#b3261e;display:none">Login ou senha incorretos.</p>
+</form></div>
+<script>
+(function(){
+var H="d248996d4e6664cf0973a6d18d210e1dbade1bcc6b5ea4e028e2c461571692cb";
+function unlock(){var g=document.getElementById("r24gate");if(g)g.remove();}
+if(sessionStorage.getItem("r24ok")==="1"){unlock();return;}
+document.getElementById("r24form").addEventListener("submit",function(e){
+e.preventDefault();
+var v=document.getElementById("r24login").value.trim()+":"+document.getElementById("r24pass").value;
+crypto.subtle.digest("SHA-256",new TextEncoder().encode(v)).then(function(buf){
+var hex=Array.from(new Uint8Array(buf)).map(function(b){return b.toString(16).padStart(2,"0")}).join("");
+if(hex===H){sessionStorage.setItem("r24ok","1");unlock();}
+else{document.getElementById("r24err").style.display="block";}
+});
+});
+})();
+</script>
+<main id="app"></main>
+<dialog id="dlg"></dialog>
+<div id="toast"><span></span><button>Desfazer</button></div>
+<script>
+const novoDia=()=>({acorda:"06:00",dorme:"22:00",itens:[]});
+let S={util:novoDia(),sab:novoDia(),dom:novoDia()}, tela="inicio", db;
+const $=s=>document.querySelector(s), app=$("#app"), dlg=$("#dlg");
+const esc=t=>String(t).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const min=h=>{const[a,b]=h.split(":").map(Number);return a*60+b};
+const fmt=m=>{const s=m<0?"-":"";m=Math.abs(m);const h=Math.floor(m/60),r=m%60;return s+(h?h+"h"+(r?String(r).padStart(2,"0"):""):r+" min")};
+const acordado=d=>(min(d.dorme)-min(d.acorda)+1440)%1440;
+const usado=d=>d.itens.reduce((t,i)=>t+i.min*i.vezes,0);
+const sobra=d=>acordado(d)-usado(d);
+const ganho=d=>d.itens.reduce((t,i)=>t+(i.ganho||0),0)+(d.eliminado||0);
+
+function abrir(){return new Promise((ok,no)=>{const r=indexedDB.open("rotina24",1);
+ r.onupgradeneeded=()=>r.result.createObjectStore("dados");r.onsuccess=()=>ok(r.result);r.onerror=()=>no(r.error)})}
+function ler(){return new Promise((ok,no)=>{const r=db.transaction("dados").objectStore("dados").get("estado");r.onsuccess=()=>ok(r.result);r.onerror=()=>no(r.error)})}
+function salvar(){render();if(!db)return;const t=db.transaction("dados","readwrite");t.objectStore("dados").put(S,"estado");t.onerror=t.onabort=()=>alert("Não consegui salvar. Guarde uma cópia.")}
+
+function blocoDia(k,nome){const d=S[k],s=sobra(d),total=acordado(d),dorme=1440-total;
+ return `${nome?`<h2>${nome}</h2>`:""}
+ <div class="row"><label>Acordo<input type="time" value="${d.acorda}" data-h="${k}.acorda"></label>
+ <label>Durmo<input type="time" value="${d.dorme}" data-h="${k}.dorme"></label></div>
+ <div class="sobra ${s<0?"bad":""}">${s<0?"Faltam "+fmt(-s):"Sobram "+fmt(s)}</div>
+ <div class="bar"><i style="width:${total?Math.min(100,usado(d)/total*100):0}%;${s<0?"background:var(--bad)":""}"></i></div>
+ <p class="small">${fmt(total)} acordado · ${fmt(dorme)} de sono${dorme<420?" (pouco)":""}${ganho(d)?" · ganhou "+fmt(ganho(d)):""}</p>
+ ${d.itens.map((i,n)=>`<button class="item" data-i="${k}.${n}"><span>${i.fixo?"📌 ":""}${esc(i.nome)}${i.nota?`<br><span class="small">${esc(i.nota)}</span>`:""}</span><b>${fmt(i.min*i.vezes)}</b></button>`).join("")}
+ <button class="link" data-add="${k}">+ Adicionar</button>`}
+
+function render(){
+ if(tela==="inicio")app.innerHTML=`<h1>Rotina 24</h1><p class="small">Quanto tempo sobra?</p>
+  <button class="big" data-t="util">Dia útil<br><span class="small">24 horas · sobram ${fmt(sobra(S.util))}</span></button>
+  <button class="big" data-t="fds">Fim de semana<br><span class="small">48 horas · sobram ${fmt(sobra(S.sab)+sobra(S.dom))}</span></button>
+  <button class="big" data-go="relogio.html">Relógio<br><span class="small">Para onde vai o seu dia</span></button>
+  <div class="row"><button id="exp">Guardar cópia</button><button id="imp">Restaurar</button></div>
+  <input type="file" id="arq" accept=".json,application/json" hidden>`;
+ else app.innerHTML=`<button class="link" data-t="inicio">‹ Início</button>`+(tela==="util"?`<h1>Dia útil</h1>`+blocoDia("util"):
+  `<h1>Fim de semana</h1><p>Total: <b>${fmt(sobra(S.sab)+sobra(S.dom))}</b> livres</p>`+blocoDia("sab","Sábado")+blocoDia("dom","Domingo"))}
+
+function janela(html,ok){dlg.innerHTML=`<form>${html}</form>`;const f=dlg.firstChild;
+ f.onsubmit=e=>{e.preventDefault();ok&&ok(f.elements);};if(!dlg.open)dlg.showModal()}
+const cancelar=`<button type="button" data-x>Cancelar</button>`;
+const campo=(r,n,v,extra="")=>`<p><label>${r}<input name="${n}" value="${esc(v)}" required ${extra}></label></p>`;
+const num='type="number" inputmode="numeric" min="0" max="1440"';
+
+function editar(k,n){const i=n==null?{nome:"",min:"",vezes:1}:S[k].itens[n];
+ janela(campo("O quê?","nome",i.nome,'maxlength="60"')+campo("Minutos","min",i.min,num)+campo("Vezes no dia","vezes",i.vezes,'type="number" min="1" max="50"')+`<button class="pri">Salvar</button>`+cancelar,
+ e=>{const nome=e.nome.value.trim();if(!nome)return;const v={...i,nome,min:+e.min.value,vezes:+e.vezes.value};
+  n==null?S[k].itens.push(v):S[k].itens[n]=v;dlg.close();salvar()})}
+
+// novo tempo é sempre por vez; o ganho considera todas as vezes
+function aplicar(i,novo,nota){i.ganho=(i.ganho||0)+(i.min-novo)*i.vezes;i.min=novo;if(nota)i.nota=nota;dlg.close();salvar()}
+
+function menu(k,n){const i=S[k].itens[n];
+ janela(`<b>${esc(i.nome)}</b><div class="small">${fmt(i.min)} × ${i.vezes}</div>`+
+ (i.fixo?"":`<button type="button" data-a="reduzir">Reduzir</button><button type="button" data-a="delegar">Delegar</button><button type="button" data-a="automatizar">Automatizar</button><button type="button" data-a="eliminar">Eliminar</button>`)+
+ `<button type="button" data-a="editar">Editar</button><button type="button" data-a="fixar">${i.fixo?"Desafixar":"📌 Fixar"}</button><button type="button" class="pri" data-x>Manter</button>`);
+ dlg.querySelectorAll("[data-a]").forEach(b=>b.onclick=()=>{const a=b.dataset.a;
+  if(a==="editar")return editar(k,n);
+  if(a==="fixar"){i.fixo=!i.fixo;dlg.close();return salvar()}
+  if(a==="eliminar"){const antes=JSON.stringify(S);S[k].eliminado=(S[k].eliminado||0)+i.min*i.vezes+(i.ganho||0);S[k].itens.splice(n,1);dlg.close();salvar();return aviso("Eliminado",antes)}
+  const p=a==="delegar"?["Para quem?","para: "]:a==="automatizar"?["Como?","como: "]:null;
+  janela((p?campo(p[0],"txt","",'maxlength="80"'):"")+campo(p?"Quanto você ainda gasta? (min por vez)":"Novo tempo (min por vez)","min",p?0:i.min,num+` max="${i.min}"`)+`<button class="pri">Pronto</button>`+cancelar,
+   e=>{if(p&&!e.txt.value.trim())return;aplicar(i,+e.min.value,p&&p[1]+e.txt.value.trim())})})}
+
+let tm;function aviso(msg,antes){const t=$("#toast");t.firstElementChild.textContent=msg;t.style.display="flex";clearTimeout(tm);
+ tm=setTimeout(()=>t.style.display="none",6000);t.lastElementChild.onclick=()=>{S=JSON.parse(antes);t.style.display="none";salvar()}}
+
+function valido(o){const hora=/^([01]\d|2[0-3]):[0-5]\d$/;return o&&["util","sab","dom"].every(k=>o[k]&&hora.test(o[k].acorda)&&hora.test(o[k].dorme)&&Array.isArray(o[k].itens)&&
+ o[k].itens.every(i=>i&&typeof i.nome==="string"&&Number.isFinite(i.min)&&Number.isFinite(i.vezes)&&(i.ganho===undefined||Number.isFinite(i.ganho)))&&(o[k].eliminado===undefined||Number.isFinite(o[k].eliminado)))}
+
+dlg.addEventListener("click",e=>{if(e.target.closest("[data-x]"))dlg.close()});
+app.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;const d=b.dataset;
+ if(d.t){tela=d.t;$("#toast").style.display="none";render();scrollTo(0,0)}
+ else if(d.go)location.href=d.go
+ else if(d.add)editar(d.add);
+ else if(d.i){const[k,n]=d.i.split(".");menu(k,+n)}
+ else if(b.id==="exp"){const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([JSON.stringify(S)],{type:"application/json"}));a.download="rotina24-copia.json";a.click()}
+ else if(b.id==="imp")$("#arq").click()});
+app.addEventListener("change",async e=>{const t=e.target;
+ if(t.dataset.h&&t.value){const[k,c]=t.dataset.h.split(".");S[k][c]=t.value;salvar()}
+ if(t.id==="arq"&&t.files[0]){try{const o=JSON.parse(await t.files[0].text());if(!valido(o))throw 0;if(confirm("Substituir a rotina atual pela cópia?")){S=o;salvar()}}catch{alert("Esse arquivo não é uma cópia válida.")}}});
+
+(async()=>{try{db=await abrir();const s=await ler();if(s)S=s}catch{db=null;alert("Este navegador não permitiu salvar os dados.")}render()})();
+navigator.storage?.persist?.();
+if("serviceWorker" in navigator&&location.protocol.startsWith("http"))navigator.serviceWorker.register("sw.js");
+</script>
+</body>
+</html>

@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Relógio · Rotina 24</title>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#2f5d50">
+<style>
+:root{--bg:#faf7ef;--fg:#222;--sub:#6b665c;--line:#e3ddcc;--card:#fff;--ac:#2f5d50}
+@media(prefers-color-scheme:dark){:root{--bg:#171815;--fg:#eee;--sub:#a7a397;--line:#34352f;--card:#22231f;--ac:#7fbfaa}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:17px system-ui,sans-serif}
+main{max-width:480px;margin:auto;padding:16px 16px 60px}
+h1{font-size:22px;margin:8px 0 14px}
+button{font:inherit;color:inherit;border:1px solid var(--line);background:var(--card);border-radius:10px;padding:10px;cursor:pointer}
+.link{border:0;background:none;padding:6px 0;color:var(--ac)}
+.tabs{display:flex;gap:6px;margin-bottom:14px}.tabs button{flex:1}
+.tabs .on{background:var(--ac);color:var(--bg);border-color:var(--ac);font-weight:600}
+svg{display:block;width:100%;max-width:340px;margin:8px auto 18px}
+.small{font-size:14px;color:var(--sub)}
+.leg{display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid var(--line)}
+.leg i{width:16px;height:16px;border-radius:5px;flex:none}
+.leg span{flex:1;overflow-wrap:anywhere}.leg b{font-weight:500;white-space:nowrap}
+.leg em{font-style:normal;color:var(--sub);width:54px;text-align:right;font-size:15px}
+</style>
+</head>
+<body>
+<div id="r24gate" style="position:fixed;inset:0;background:#faf7ef;color:#222;z-index:9999;display:flex;align-items:center;justify-content:center;font-family:system-ui,sans-serif">
+<form id="r24form" style="max-width:320px;width:90%;text-align:center">
+<h1 style="font-size:24px">Rotina 24</h1>
+<p style="color:#6b665c">Digite o login e a senha do livro para entrar.</p>
+<input id="r24login" placeholder="Login" autocomplete="username" style="display:block;width:100%;box-sizing:border-box;margin:8px 0;padding:12px;border:1px solid #e3ddcc;border-radius:10px;font-size:16px">
+<input id="r24pass" type="password" placeholder="Senha" autocomplete="current-password" style="display:block;width:100%;box-sizing:border-box;margin:8px 0;padding:12px;border:1px solid #e3ddcc;border-radius:10px;font-size:16px">
+<button type="submit" style="display:block;width:100%;padding:12px;border:0;border-radius:10px;background:#2f5d50;color:#fff;font-size:16px;font-weight:600">Entrar</button>
+<p id="r24err" style="color:#b3261e;display:none">Login ou senha incorretos.</p>
+</form></div>
+<script>
+(function(){
+var H="d248996d4e6664cf0973a6d18d210e1dbade1bcc6b5ea4e028e2c461571692cb";
+function unlock(){var g=document.getElementById("r24gate");if(g)g.remove();}
+if(sessionStorage.getItem("r24ok")==="1"){unlock();return;}
+document.getElementById("r24form").addEventListener("submit",function(e){
+e.preventDefault();
+var v=document.getElementById("r24login").value.trim()+":"+document.getElementById("r24pass").value;
+crypto.subtle.digest("SHA-256",new TextEncoder().encode(v)).then(function(buf){
+var hex=Array.from(new Uint8Array(buf)).map(function(b){return b.toString(16).padStart(2,"0")}).join("");
+if(hex===H){sessionStorage.setItem("r24ok","1");unlock();}
+else{document.getElementById("r24err").style.display="block";}
+});
+});
+})();
+</script>
+<main id="app"></main>
+<script>
+const $=s=>document.querySelector(s), app=$("#app");
+const esc=t=>String(t).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const min=h=>{const[a,b]=h.split(":").map(Number);return a*60+b};
+const fmt=m=>{const s=m<0?"-":"";m=Math.abs(m);const h=Math.floor(m/60),r=m%60;return s+(h?h+"h"+(r?String(r).padStart(2,"0"):""):r+" min")};
+const pc=v=>(Math.round(v*10)/10).toString().replace(".",",")+"%";
+const CORES=["#e07a5f","#3d85c6","#f2b134","#81b29a","#9b5de5","#e56b9b","#2a9d8f","#c9a227","#7b8cde","#d4673a"];
+const SONO="#8d93a6";
+let S=null, dia="util";
+
+function abrir(){return new Promise((ok,no)=>{const r=indexedDB.open("rotina24",1);
+ r.onupgradeneeded=()=>r.result.createObjectStore("dados");r.onsuccess=()=>ok(r.result);r.onerror=()=>no(r.error)})}
+function ler(db){return new Promise((ok,no)=>{const r=db.transaction("dados").objectStore("dados").get("estado");r.onsuccess=()=>ok(r.result);r.onerror=()=>no(r.error)})}
+
+function fatias(d){
+ const acordado=(min(d.dorme)-min(d.acorda)+1440)%1440, sono=1440-acordado;
+ const f=[{n:"Sono",m:sono,c:SONO}];
+ d.itens.forEach((i,k)=>{const m=i.min*i.vezes;if(m>0)f.push({n:i.nome,m,c:CORES[k%CORES.length]})});
+ const usado=f.slice(1).reduce((t,x)=>t+x.m,0), sobra=acordado-usado;
+ if(sobra>0)f.push({n:"Sobra",m:sobra,c:"var(--line)",livre:true});
+ return {f,sobra,total:Math.max(1440,f.reduce((t,x)=>t+x.m,0))};
+}
+
+function mao(ang,comp,larg){const r=(ang-90)*Math.PI/180;return `<line x1="0" y1="0" x2="${(Math.cos(r)*comp).toFixed(1)}" y2="${(Math.sin(r)*comp).toFixed(1)}" stroke="var(--fg)" stroke-width="${larg}" stroke-linecap="round"/>`}
+function maos(){const t=new Date(),h=t.getHours()%12,m=t.getMinutes();
+ return mao((h+m/60)*30,34,4)+mao(m*6,52,2.5)+`<circle r="4" fill="var(--fg)"/>`}
+
+function render(){
+ if(!S){app.innerHTML=`<a class="link" href="index.html">‹ Início</a><h1>Relógio</h1><p class="small">Ainda não há rotina salva. Lance suas atividades na tela inicial e volte aqui.</p>`;return}
+ const nomes={util:"Dia útil",sab:"Sábado",dom:"Domingo"};
+ const {f,sobra,total}=fatias(S[dia]);
+ let acc=0;
+ const arcos=f.map(x=>{const p=x.m/total*100,o=acc;acc+=p;
+  return `<circle r="80" fill="none" stroke="${x.c}" stroke-width="26" pathLength="100" stroke-dasharray="${Math.max(p-0.4,0.1)} ${100-Math.max(p-0.4,0.1)}" stroke-dashoffset="${-o}" transform="rotate(-90)"/>`}).join("");
+ const marcas=[...Array(12)].map((_,k)=>`<line x1="0" y1="-60" x2="0" y2="${k%3?-56:-52}" stroke="var(--sub)" stroke-width="${k%3?1:2}" transform="rotate(${k*30})"/>`).join("");
+ app.innerHTML=`<a class="link" href="index.html">‹ Início</a><h1>Relógio</h1>
+ <div class="tabs">${Object.keys(nomes).map(k=>`<button data-d="${k}" class="${k===dia?"on":""}">${nomes[k]}</button>`).join("")}</div>
+ <svg viewBox="-110 -110 220 220" role="img" aria-label="Distribuição das 24 horas">
+  <circle r="80" fill="none" stroke="var(--line)" stroke-width="26" opacity=".4"/>${arcos}${marcas}<g id="maos">${maos()}</g></svg>
+ ${sobra<0?`<p class="small" style="color:#b3261e">Passou ${fmt(-sobra)} do tempo acordado.</p>`:""}
+ ${f.map(x=>`<div class="leg"><i style="background:${x.c};${x.livre?"border:1px solid var(--sub)":""}"></i><span>${esc(x.n)}</span><b>${fmt(x.m)}</b><em>${pc(x.m/total*100)}</em></div>`).join("")}`;
+}
+
+app.addEventListener("click",e=>{const b=e.target.closest("[data-d]");if(b){dia=b.dataset.d;render()}});
+setInterval(()=>{const g=$("#maos");if(g)g.innerHTML=maos()},20000);
+(async()=>{try{S=await ler(await abrir())||null}catch{S=null}render()})();
+if("serviceWorker" in navigator&&location.protocol.startsWith("http"))navigator.serviceWorker.register("sw.js");
+</script>
+</body>
+</html>
