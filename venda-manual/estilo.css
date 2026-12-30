@@ -86,3 +86,5 @@ a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{o
 .arvore>li{margin:14px 0}.arvore li{margin:6px 0}
 .arvore details summary{font-weight:800;cursor:pointer;padding:6px 0}
 .contato-teaser{text-align:center}
+
+.gancho{line-height:1.45}.mais{font-weight:700;white-space:nowrap}.gancho-venda p{font-size:1.05rem;line-height:1.55}

@@ -10,7 +10,7 @@
    "paginas": 41,
    "pagbank": "https://pag.ae/82usNB-CM",
    "sinonimos": "doce chocolate leite condensado festa enrolar vender confeitaria sobremesa tms-0001-g tms0001g",
-   "descricao": "48 receitas de brigadeiro e doces de leite condensado, com o ponto certo para cobertura, colher, recheio e enrolar.",
+   "descricao": "Brigadeiro mole que não enrola, duro que quebra o dente ou açucarado no dia seguinte? O problema quase sempre é o ponto, e ponto se aprende. Aqui você domina o ponto de colher, cobertura, recheio e enrolar, com 48 receitas testadas em medidas claras. Pare de perder leite condensado em tentativa: acerte na primeira panela e faça doce de festa em casa ou para vender.",
    "autor": "Théo Livreiro",
    "formato": "EPUB + PDF",
    "capa": "capas/brigadeiro-sem-segredo.svg",
@@ -116,7 +116,8 @@
     "PDF",
     "Brinde surpresa: Calculadora de Brigadeiros + Brigadeiro Studio em versão offline para usar sem internet."
    ],
-   "codigo": "BRG-0001-G"
+   "codigo": "BRG-0001-G",
+   "gancho": "Brigadeiro mole que não enrola, duro que quebra o dente ou açucarado no dia seguinte? O problema quase sempre é o ponto, e ponto se aprende. Aqui você domina o ponto de colher, cobertura, recheio e enrolar, com 48 receitas testadas em medidas claras. Pare de perder leite condensado em tentativa: acerte na primeira panela e faça doce de festa em casa ou para vender."
   },
   {
    "id": "ovo-sem-misterio",
@@ -126,7 +127,7 @@
    "paginas": 33,
    "pagbank": "https://pag.ae/82usP8CHM",
    "sinonimos": "omelete maionese clara neve gema cafe manha quiche receita facil tms-0002-m tms0002m",
-   "descricao": "48 receitas com ovo: gema mole, clara em neve, omeletes, quiche e maionese sem talhar.",
+   "descricao": "Gema que passa do ponto, clara em neve que desanda e maionese que talha na hora de servir? Ovo não é sorte, é tempo e temperatura. Com 48 receitas, medidas e tempos de referência, você acerta do café da manhã ao quiche, sem desperdiçar ingrediente. Um livro curto para resolver a dúvida que aparece toda semana na sua cozinha.",
    "autor": "Théo Livreiro",
    "formato": "EPUB + PDF",
    "capa": "capas/ovo-sem-misterio.svg",
@@ -201,7 +202,8 @@
     "PDF",
     "Brinde surpresa: tabela rápida dos pontos da gema e checklist de segurança do ovo, em arquivo para guardar no celular."
    ],
-   "codigo": "OVO-0002-M"
+   "codigo": "OVO-0002-M",
+   "gancho": "Gema que passa do ponto, clara em neve que desanda e maionese que talha na hora de servir? Ovo não é sorte, é tempo e temperatura. Com 48 receitas, medidas e tempos de referência, você acerta do café da manhã ao quiche, sem desperdiçar ingrediente. Um livro curto para resolver a dúvida que aparece toda semana na sua cozinha."
   },
   {
    "id": "sabores-da-bolivia",
@@ -211,7 +213,7 @@
    "paginas": 47,
    "pagbank": "https://pag.ae/82usPUGCQ",
    "sinonimos": "boliviana saltena sopa mani pique macho silpancho majadito andina comida tms-0003-s tms0003s",
-   "descricao": "40 receitas tradicionais bolivianas em português: salteña, sopa de maní, pique macho, silpancho e majadito.",
+   "descricao": "Quer provar a Bolívia de verdade, mas as receitas que acha estão em espanhol, sem medida e cheias de ingrediente que você não conhece? Salteña suculenta, sopa de maní, pique macho, silpancho e majadito explicados em português, com história e troca de ingrediente para o mercado brasileiro. São 40 receitas para matar a saudade ou descobrir um sabor novo sem errar a mão.",
    "autor": "Théo Livreiro",
    "formato": "EPUB + PDF",
    "capa": "capas/sabores-da-bolivia.svg",
@@ -273,7 +275,8 @@
     "PDF",
     "Brinde surpresa: glossário de ingredientes bolivianos e substituições no Brasil, em arquivo para guardar no celular."
    ],
-   "codigo": "BOL-0003-S"
+   "codigo": "BOL-0003-S",
+   "gancho": "Quer provar a Bolívia de verdade, mas as receitas que acha estão em espanhol, sem medida e cheias de ingrediente que você não conhece? Salteña suculenta, sopa de maní, pique macho, silpancho e majadito explicados em português, com história e troca de ingrediente para o mercado brasileiro. São 40 receitas para matar a saudade ou descobrir um sabor novo sem errar a mão."
   },
   {
    "id": "ilusoes-de-otica",
@@ -283,7 +286,7 @@
    "paginas": 52,
    "pagbank": "https://pag.ae/82usRqCb9",
    "sinonimos": "olho cerebro visao truque desenho lua cor linha ciencia curiosidade tms-0004-y tms0004y",
-   "descricao": "24 capítulos curtos sobre ilusões clássicas, cores, linhas e por que o cérebro enxerga o que não está lá.",
+   "descricao": "Você confia nos próprios olhos? Linhas iguais parecem diferentes, cores idênticas mudam com o fundo e a Lua gigante encolhe ao subir. Em 24 capítulos curtos e ilustrados, você entende por que o cérebro inventa o que vê — e ganha assunto, truque e diversão para mostrar em casa. Leitura rápida que muda o jeito de olhar para tudo.",
    "autor": "Théo Livreiro",
    "formato": "EPUB + PDF",
    "capa": "capas/ilusoes-de-otica.svg",
@@ -348,7 +351,8 @@
     "PDF",
     "Brinde surpresa: cartões de truques visuais para mostrar para a família, em arquivo para guardar no celular."
    ],
-   "codigo": "ILU-0004-Y"
+   "codigo": "ILU-0004-Y",
+   "gancho": "Você confia nos próprios olhos? Linhas iguais parecem diferentes, cores idênticas mudam com o fundo e a Lua gigante encolhe ao subir. Em 24 capítulos curtos e ilustrados, você entende por que o cérebro inventa o que vê — e ganha assunto, truque e diversão para mostrar em casa. Leitura rápida que muda o jeito de olhar para tudo."
   },
   {
    "id": "lugares-estranhos-do-planeta",
@@ -358,7 +362,7 @@
    "paginas": 53,
    "pagbank": "https://pag.ae/82usUg49r",
    "sinonimos": "viagem mundo pripyat lago salar deserto cidade fantasma curiosidade planeta tms-0005-e tms0005e",
-   "descricao": "24 lugares reais que parecem inventados, da cidade esvaziada ao lago vermelho e à igreja na mina de sal.",
+   "descricao": "Cansado de curiosidade repetida de internet? Uma cidade esvaziada numa tarde, um lago vermelho, dunas com lagoas de chuva e uma igreja dentro de uma mina de sal: 24 lugares reais que parecem inventados, contados com fato, história e o que ainda se discute. Para quem quer viajar sem sair do sofá e ter o que contar na próxima conversa.",
    "autor": "Théo Livreiro",
    "formato": "EPUB + PDF",
    "capa": "capas/lugares-estranhos-do-planeta.svg",
@@ -400,7 +404,8 @@
     "PDF",
     "Brinde surpresa: checklist dos 24 lugares para marcar os que você já conhecia, em arquivo para guardar no celular."
    ],
-   "codigo": "LUG-0005-E"
+   "codigo": "LUG-0005-E",
+   "gancho": "Cansado de curiosidade repetida de internet? Uma cidade esvaziada numa tarde, um lago vermelho, dunas com lagoas de chuva e uma igreja dentro de uma mina de sal: 24 lugares reais que parecem inventados, contados com fato, história e o que ainda se discute. Para quem quer viajar sem sair do sofá e ter o que contar na próxima conversa."
   },
   {
    "id": "quem-nao-sabe-se-lasca",
@@ -410,7 +415,7 @@
    "paginas": 79,
    "pagbank": "https://pag.ae/82usS6exQ",
    "sinonimos": "trabalho direitos salario clt contrato ferias fgts demissao chefe emprego tms-0006-k tms0006k",
-   "descricao": "Direitos no trabalho em linguagem simples: salário, contrato, férias, FGTS e o que assinar sem cair em armadilha.",
+   "descricao": "Salário menor que o combinado, papel assinado sem entender, férias que nunca chegam? Quem não conhece os próprios direitos descobre o prejuízo depois. Em linguagem simples, sem corporativês, você entende contrato, holerite, FGTS, férias, demissão e o que conferir antes de assinar. Informação que protege seu bolso e sua tranquilidade no trabalho.",
    "autor": "Théo Livreiro",
    "formato": "EPUB + PDF",
    "capa": "capas/quem-nao-sabe-se-lasca.svg",
@@ -586,7 +591,8 @@
     "PDF",
     "Brinde surpresa: checklist de documentos e registros que protegem o trabalhador, em arquivo para guardar no celular."
    ],
-   "codigo": "QNS-0006-K"
+   "codigo": "QNS-0006-K",
+   "gancho": "Salário menor que o combinado, papel assinado sem entender, férias que nunca chegam? Quem não conhece os próprios direitos descobre o prejuízo depois. Em linguagem simples, sem corporativês, você entende contrato, holerite, FGTS, férias, demissão e o que conferir antes de assinar. Informação que protege seu bolso e sua tranquilidade no trabalho."
   },
   {
    "id": "o-grande-livro-do-brigadeiro",
@@ -596,7 +602,7 @@
    "paginas": 28,
    "pagbank": "https://pag.ae/82usNB-CM",
    "sinonimos": "historia origem ingredientes leite condensado cacau ponto enrolar tradicional beijinho casadinho tecnica base tms-0007-q tms0007q",
-   "descricao": "A história do brigadeiro, o papel de cada ingrediente, a panela, o fogo e o ponto exato para colher, enrolar e rechear, com os clássicos de festa e os primeiros gourmet.",
+   "descricao": "Você faz brigadeiro no olho e cada vez sai de um jeito? Este é o livro-base: história, papel de cada ingrediente, panela, fogo e o ponto exato para colher, enrolar e rechear. Com clássicos de festa e os primeiros gourmet, você cria padrão e para de depender de sorte. Quem domina a base, domina todos os sabores que vêm depois.",
    "autor": "Théo Livreiro",
    "formato": "EPUB + PDF",
    "capa": "capas/o-grande-livro-do-brigadeiro.svg",
@@ -637,7 +643,8 @@
     "PDF",
     "Brinde surpresa: Calculadora de Brigadeiros + Brigadeiro Studio em versão offline para usar sem internet."
    ],
-   "codigo": "BRG-0007-Q"
+   "codigo": "BRG-0007-Q",
+   "gancho": "Você faz brigadeiro no olho e cada vez sai de um jeito? Este é o livro-base: história, papel de cada ingrediente, panela, fogo e o ponto exato para colher, enrolar e rechear. Com clássicos de festa e os primeiros gourmet, você cria padrão e para de depender de sorte. Quem domina a base, domina todos os sabores que vêm depois."
   },
   {
    "id": "brigadeiros-de-luxo",
@@ -647,7 +654,7 @@
    "paginas": 28,
    "pagbank": "https://pag.ae/82usNB-CM",
    "sinonimos": "luxo gourmet confeito granulado belga ouro prata castanha pistache acabamento cobertura decoracao vitrine tms-0008-w tms0008w",
-   "descricao": "Granulado nobre, raspas, castanhas, ouro e prata comestíveis, brilhos e texturas: o acabamento que transforma um brigadeiro comum em doce de vitrine.",
+   "descricao": "Seu brigadeiro é gostoso, mas tem cara de comum e não sustenta preço maior? O acabamento é o que transforma doce caseiro em doce de vitrine. Granulado nobre, raspas, castanhas, brilhos, texturas e até ouro comestível, com técnica para não desperdiçar material caro. Aprenda a cobrar pelo que o cliente vê antes de provar.",
    "autor": "Théo Livreiro",
    "formato": "EPUB + PDF",
    "capa": "capas/brigadeiros-de-luxo.svg",
@@ -680,7 +687,8 @@
     "PDF",
     "Brinde surpresa: Calculadora de Brigadeiros + Brigadeiro Studio em versão offline para usar sem internet."
    ],
-   "codigo": "BRG-0008-W"
+   "codigo": "BRG-0008-W",
+   "gancho": "Seu brigadeiro é gostoso, mas tem cara de comum e não sustenta preço maior? O acabamento é o que transforma doce caseiro em doce de vitrine. Granulado nobre, raspas, castanhas, brilhos, texturas e até ouro comestível, com técnica para não desperdiçar material caro. Aprenda a cobrar pelo que o cliente vê antes de provar."
   },
   {
    "id": "a-oficina-do-brigadeiro",
@@ -690,7 +698,7 @@
    "paginas": 28,
    "pagbank": "https://pag.ae/82usNB-CM",
    "sinonimos": "utensilios panela balanca bancada producao equipamentos cozinha profissional organizar encomenda tms-0009-c tms0009c",
-   "descricao": "Panelas, espátulas, balança, bancada de enrolar e linha de produção em casa: montar sua oficina gastando pouco e produzir com padrão.",
+   "descricao": "Produzir brigadeiro em casa vira bagunça, demora e cada lote sai diferente? Monte sua oficina gastando pouco: panelas, espátulas, balança, bancada de enrolar e linha de produção caseira com padrão. Você ganha velocidade, higiene e repetição perfeita — o que separa quem faz doce de quem tem produção de verdade.",
    "autor": "Théo Livreiro",
    "formato": "EPUB + PDF",
    "capa": "capas/a-oficina-do-brigadeiro.svg",
@@ -734,7 +742,8 @@
     "PDF",
     "Brinde surpresa: Calculadora de Brigadeiros + Brigadeiro Studio em versão offline para usar sem internet."
    ],
-   "codigo": "BRG-0009-C"
+   "codigo": "BRG-0009-C",
+   "gancho": "Produzir brigadeiro em casa vira bagunça, demora e cada lote sai diferente? Monte sua oficina gastando pouco: panelas, espátulas, balança, bancada de enrolar e linha de produção caseira com padrão. Você ganha velocidade, higiene e repetição perfeita — o que separa quem faz doce de quem tem produção de verdade."
   },
   {
    "id": "a-arte-de-apresentar-brigadeiros",
@@ -744,7 +753,7 @@
    "paginas": 24,
    "pagbank": "https://pag.ae/82usNB-CM",
    "sinonimos": "forminha embalagem caixa presente transporte mesa doces apresentacao lembrancinha paleta cor tms-0010-f tms0010f",
-   "descricao": "Forminha certa para cada tamanho, cores que combinam, caixas de presente, transporte sem amassar e mesa de doces harmoniosa: apresentação que muda o preço.",
+   "descricao": "Doce bom em forminha errada, caixa amassada no transporte e mesa sem harmonia derrubam a venda antes da primeira mordida. Aqui você acerta forminha para cada tamanho, cores que combinam, caixas de presente e transporte sem estrago. Apresentação não é enfeite: é o que faz o cliente pagar mais e indicar você.",
    "autor": "Théo Livreiro",
    "formato": "EPUB + PDF",
    "capa": "capas/a-arte-de-apresentar-brigadeiros.svg",
@@ -784,7 +793,8 @@
     "PDF",
     "Brinde surpresa: Calculadora de Brigadeiros + Brigadeiro Studio em versão offline para usar sem internet."
    ],
-   "codigo": "BRG-0010-F"
+   "codigo": "BRG-0010-F",
+   "gancho": "Doce bom em forminha errada, caixa amassada no transporte e mesa sem harmonia derrubam a venda antes da primeira mordida. Aqui você acerta forminha para cada tamanho, cores que combinam, caixas de presente e transporte sem estrago. Apresentação não é enfeite: é o que faz o cliente pagar mais e indicar você."
   },
   {
    "id": "conservacao-e-validade-do-brigadeiro",
@@ -794,7 +804,7 @@
    "paginas": 24,
    "pagbank": "https://pag.ae/82usNB-CM",
    "sinonimos": "validade conservar geladeira congelar armazenamento higiene seguranca alimentar prazo estragar tms-0011-l tms0011l",
-   "descricao": "Validade sem número mágico: resfriamento, geladeira, congelamento, etiquetas e sinais de deterioração, com higiene e segurança para quem vende.",
+   "descricao": "Quanto tempo seu brigadeiro dura de verdade? Chutar validade é risco para o cliente e para o seu nome. Resfriamento, geladeira, congelamento, etiquetas e sinais de deterioração explicados sem número mágico, com higiene e segurança para quem vende. Produza com antecedência, sem medo e sem jogar doce fora.",
    "autor": "Théo Livreiro",
    "formato": "EPUB + PDF",
    "capa": "capas/conservacao-e-validade-do-brigadeiro.svg",
@@ -830,7 +840,8 @@
     "PDF",
     "Brinde surpresa: Calculadora de Brigadeiros + Brigadeiro Studio em versão offline para usar sem internet."
    ],
-   "codigo": "BRG-0011-L"
+   "codigo": "BRG-0011-L",
+   "gancho": "Quanto tempo seu brigadeiro dura de verdade? Chutar validade é risco para o cliente e para o seu nome. Resfriamento, geladeira, congelamento, etiquetas e sinais de deterioração explicados sem número mágico, com higiene e segurança para quem vende. Produza com antecedência, sem medo e sem jogar doce fora."
   },
   {
    "id": "brigadeiro-da-cozinha-ao-negocio",
@@ -840,7 +851,7 @@
    "paginas": 24,
    "pagbank": "https://pag.ae/82usNB-CM",
    "sinonimos": "negocio vender preco custo lucro encomenda precificacao divulgacao instagram renda confeitaria tms-0012-r tms0012r",
-   "descricao": "Custo real, custos invisíveis, preço sem achismo, cardápio enxuto, encomendas organizadas e divulgação com o celular para transformar receita em renda.",
+   "descricao": "Você vende brigadeiro, mas no fim do mês não sobra dinheiro? Quase sempre é custo invisível e preço no achismo. Aprenda custo real, preço com margem, cardápio enxuto, encomenda organizada e divulgação só com o celular. O passo a passo para transformar receita que você já sabe fazer em renda que aparece na conta.",
    "autor": "Théo Livreiro",
    "formato": "EPUB + PDF",
    "capa": "capas/brigadeiro-da-cozinha-ao-negocio.svg",
@@ -874,7 +885,8 @@
     "PDF",
     "Brinde surpresa: Calculadora de Brigadeiros + Brigadeiro Studio em versão offline para usar sem internet."
    ],
-   "codigo": "BRG-0012-R"
+   "codigo": "BRG-0012-R",
+   "gancho": "Você vende brigadeiro, mas no fim do mês não sobra dinheiro? Quase sempre é custo invisível e preço no achismo. Aprenda custo real, preço com margem, cardápio enxuto, encomenda organizada e divulgação só com o celular. O passo a passo para transformar receita que você já sabe fazer em renda que aparece na conta."
   },
   {
    "id": "sabores-de-brigadeiro",
@@ -884,7 +896,7 @@
    "paginas": 42,
    "pagbank": "https://pag.ae/82usNB-CM",
    "sinonimos": "receitas sabores gourmet pistache maracuja morango churros caramelo cafe limao nutella pacoca tms-0013-x tms0013x",
-   "descricao": "Vinte sabores gourmet com medidas e ponto: pistache, maracujá, morango, churros, caramelo salgado, café, limão e mais, sobre uma base perfeita.",
+   "descricao": "Sempre os mesmos três sabores e o cliente já enjoou? Vinte sabores gourmet com medidas e ponto: pistache, maracujá, morango, churros, caramelo salgado, café, limão e mais, todos sobre uma base perfeita. Cardápio novo sem virar refém de receita da internet que não funciona. Variedade que vende em festa, caixa e encomenda.",
    "autor": "Théo Livreiro",
    "formato": "EPUB + PDF",
    "capa": "capas/sabores-de-brigadeiro.svg",
@@ -941,7 +953,8 @@
     "PDF",
     "Brinde surpresa: Calculadora de Brigadeiros + Brigadeiro Studio em versão offline para usar sem internet."
    ],
-   "codigo": "BRG-0013-X"
+   "codigo": "BRG-0013-X",
+   "gancho": "Sempre os mesmos três sabores e o cliente já enjoou? Vinte sabores gourmet com medidas e ponto: pistache, maracujá, morango, churros, caramelo salgado, café, limão e mais, todos sobre uma base perfeita. Cardápio novo sem virar refém de receita da internet que não funciona. Variedade que vende em festa, caixa e encomenda."
   },
   {
    "id": "brigadeiro-para-festas-e-eventos",
@@ -951,7 +964,7 @@
    "paginas": 46,
    "pagbank": "https://pag.ae/82usNB-CM",
    "sinonimos": "festa casamento aniversario batizado formatura corporativo quantidade convidados evento lembrancinha tms-0014-d tms0014d",
-   "descricao": "Quantidades por pessoa para cada tipo de festa, mesa de doces, lembrancinhas, cronograma de produção, transporte e orçamento sem imprevisto.",
+   "descricao": "Festa chegando e você não sabe quantos brigadeiros fazer, nem quanto cobrar sem sair no prejuízo? Quantidades por pessoa para cada tipo de festa, mesa de doces, lembrancinhas, cronograma de produção, transporte e orçamento fechado. Chegue no dia com tudo pronto, sem correria de última hora e sem sobra que vira perda.",
    "autor": "Théo Livreiro",
    "formato": "EPUB + PDF",
    "capa": "capas/brigadeiro-para-festas-e-eventos.svg",
@@ -1026,7 +1039,8 @@
     "PDF",
     "Brinde surpresa: Calculadora de Brigadeiros + Brigadeiro Studio em versão offline para usar sem internet."
    ],
-   "codigo": "BRG-0014-D"
+   "codigo": "BRG-0014-D",
+   "gancho": "Festa chegando e você não sabe quantos brigadeiros fazer, nem quanto cobrar sem sair no prejuízo? Quantidades por pessoa para cada tipo de festa, mesa de doces, lembrancinhas, cronograma de produção, transporte e orçamento fechado. Chegue no dia com tudo pronto, sem correria de última hora e sem sobra que vira perda."
   },
   {
    "id": "ciencia-e-arte-do-brigadeiro",
@@ -1036,7 +1050,7 @@
    "paginas": 51,
    "pagbank": "https://pag.ae/82usNB-CM",
    "sinonimos": "ciencia cristalizado acucar emulsao textura pintura decoracao artistico laboratorio defeito tms-0015-j tms0015j",
-   "descricao": "O que acontece dentro da panela: açúcar e cristalização, gordura e emulsão, textura e ponto, cor, formatos e decoração artística com testes em casa.",
+   "descricao": "Por que o brigadeiro açucara, separa a gordura ou muda de textura de um dia para outro? Entenda o que acontece dentro da panela: açúcar, cristalização, emulsão, ponto e cor, com testes simples em casa. Quem entende a ciência corrige qualquer receita — e ainda decora com arte, formato e acabamento profissional.",
    "autor": "Théo Livreiro",
    "formato": "EPUB + PDF",
    "capa": "capas/ciencia-e-arte-do-brigadeiro.svg",
@@ -1118,7 +1132,8 @@
     "PDF",
     "Brinde surpresa: Calculadora de Brigadeiros + Brigadeiro Studio em versão offline para usar sem internet."
    ],
-   "codigo": "BRG-0015-J"
+   "codigo": "BRG-0015-J",
+   "gancho": "Por que o brigadeiro açucara, separa a gordura ou muda de textura de um dia para outro? Entenda o que acontece dentro da panela: açúcar, cristalização, emulsão, ponto e cor, com testes simples em casa. Quem entende a ciência corrige qualquer receita — e ainda decora com arte, formato e acabamento profissional."
   },
   {
    "id": "colecao-brigadeiro",
@@ -1129,13 +1144,14 @@
    "paginas": 295,
    "pagbank": "https://pag.ae/82uCS8Ab9",
    "sinonimos": "colecao pacote 9 livros brigadeiro completo tms-0016-p tms0016p",
-   "descricao": "Os 9 livros da Coleção Brigadeiro em EPUB + PDF.",
+   "descricao": "Comprar livro solto de brigadeiro sai caro e deixa buraco: sabe a receita, mas não sabe conservar, precificar nem apresentar. Os 9 livros completos resolvem a especialidade inteira — base, luxo, oficina, apresentação, validade, negócio, sabores, festas e ciência, 295 páginas com fotos. Um investimento só, em até 3x, para dominar do primeiro ponto à venda.",
    "autor": "Théo Livreiro",
    "formato": "EPUB + PDF",
    "capa": "capas/o-grande-livro-do-brigadeiro.svg",
    "pagina": "livros/colecao-brigadeiro.html",
    "whatsapp": "https://wa.me/5511952542030",
-   "codigo": "BRG-0016-P"
+   "codigo": "BRG-0016-P",
+   "gancho": "Comprar livro solto de brigadeiro sai caro e deixa buraco: sabe a receita, mas não sabe conservar, precificar nem apresentar. Os 9 livros completos resolvem a especialidade inteira — base, luxo, oficina, apresentação, validade, negócio, sabores, festas e ciência, 295 páginas com fotos. Um investimento só, em até 3x, para dominar do primeiro ponto à venda."
   },
   {
    "id": "combo-receitas",
@@ -1145,13 +1161,14 @@
    "paginas": 121,
    "pagbank": "https://pag.ae/82uCPf_Vu",
    "sinonimos": "combo receitas brigadeiro ovo bolivia pacote tms-0017-v tms0017v",
-   "descricao": "Brigadeiro sem Segredo + Ovo sem Mistério + Sabores da Bolívia.",
+   "descricao": "Três dúvidas que voltam toda semana: o ponto do brigadeiro, o ovo que desanda e aquela receita boliviana que você nunca acerta. O combo junta Brigadeiro sem Segredo, Ovo sem Mistério e Sabores da Bolívia por R$ 39,90 em vez de R$ 59,70. São 121 páginas práticas para resolver festa, café da manhã e almoço de domingo de uma vez.",
    "autor": "Théo Livreiro",
    "formato": "EPUB + PDF",
    "capa": "capas/brigadeiro-sem-segredo.svg",
    "pagina": "livros/combo-receitas.html",
    "whatsapp": "https://wa.me/5511952542030",
-   "codigo": "REC-0017-V"
+   "codigo": "REC-0017-V",
+   "gancho": "Três dúvidas que voltam toda semana: o ponto do brigadeiro, o ovo que desanda e aquela receita boliviana que você nunca acerta. O combo junta Brigadeiro sem Segredo, Ovo sem Mistério e Sabores da Bolívia por R$ 39,90 em vez de R$ 59,70. São 121 páginas práticas para resolver festa, café da manhã e almoço de domingo de uma vez."
   },
   {
    "id": "recheios-e-interiores-do-brigadeiro",
@@ -1161,7 +1178,7 @@
    "paginas": 22,
    "pagbank": "https://pag.ae/82usNB-CM",
    "sinonimos": "brigadeiro recheado recheio ganache caramelo fruta geleia praline crocante vazamento interior centro tms-0018-b tms0018b",
-   "descricao": "O interior é a promessa escondida do brigadeiro.",
+   "descricao": "Recheio que vaza, umedece a massa ou some no meio do doce arruína a surpresa que o cliente pagou para ter. Aprenda interiores firmes, líquidos na medida e combinações que resistem ao transporte, com proporção certa entre massa e recheio. O brigadeiro que se abre e impressiona é o que gera encomenda de novo.",
    "autor": "Théo Livreiro",
    "formato": "EPUB + PDF",
    "capa": "capas/recheios-e-interiores-do-brigadeiro.svg",
@@ -1233,7 +1250,8 @@
     "Checklist antes de embalar",
     "Registro de teste"
    ],
-   "codigo": "BRG-0018-B"
+   "codigo": "BRG-0018-B",
+   "gancho": "Recheio que vaza, umedece a massa ou some no meio do doce arruína a surpresa que o cliente pagou para ter. Aprenda interiores firmes, líquidos na medida e combinações que resistem ao transporte, com proporção certa entre massa e recheio. O brigadeiro que se abre e impressiona é o que gera encomenda de novo."
   },
   {
    "id": "decoracao-avancada-de-brigadeiros",
@@ -1243,7 +1261,7 @@
    "paginas": 39,
    "pagbank": "https://pag.ae/82usNB-CM",
    "sinonimos": "decoracao brigadeiro pintura aveludado espelhado aerografo stencil molde flores escultura vitrine casamento tms-0019-h tms0019h",
-   "descricao": "Decoração avançada é design antes da técnica.",
+   "descricao": "Seu doce compete com vitrine de confeitaria fina, mas a decoração ainda entrega que é caseiro? Pintura, efeito aveludado e espelhado, transfer, aerógrafo, flores comestíveis e acabamento metalizado explicados como design antes da técnica. Eleve o visual, cobre como profissional e faça foto que vende sozinha nas redes.",
    "autor": "Théo Livreiro",
    "formato": "EPUB + PDF",
    "capa": "capas/decoracao-avancada-de-brigadeiros.svg",
@@ -1310,7 +1328,8 @@
     "Checklist de decoração antes da caixa",
     "Registro de repertório"
    ],
-   "codigo": "BRG-0019-H"
+   "codigo": "BRG-0019-H",
+   "gancho": "Seu doce compete com vitrine de confeitaria fina, mas a decoração ainda entrega que é caseiro? Pintura, efeito aveludado e espelhado, transfer, aerógrafo, flores comestíveis e acabamento metalizado explicados como design antes da técnica. Eleve o visual, cobre como profissional e faça foto que vende sozinha nas redes."
   },
   {
    "id": "ciencia-profissional-do-brigadeiro",
@@ -1320,7 +1339,7 @@
    "paginas": 29,
    "pagbank": "https://pag.ae/82usNB-CM",
    "sinonimos": "ciencia brigadeiro atividade agua cristalizacao emulsao maillard validade qualidade ficha tecnica defeito acucarou tms-0020-k tms0020k",
-   "descricao": "Por que o brigadeiro açucara, separa, vaza, murcha ou perde validade? Neste décimo segundo livro da Coleção Brigadeiro, Théo Livreiro explica a ciência por trás da panela: atividade de água, açúcares e cristalização, reação de Maillard, caramelização, emulsão e gordura, umidade, evaporação, temperatura e ponto, viscosidade e textura, estabilidade, condensação e defeitos de superfície, vida útil, contaminação e segurança do alimento, substitutos sem açúcar, sem lactose e veganos, padronização, ficha técnica e controle de qualidade.",
+   "descricao": "Brigadeiro que açucara, separa, vaza, murcha ou perde validade sem explicação custa lote inteiro. Atividade de água, cristalização, Maillard, emulsão, umidade, viscosidade e controle de qualidade em linguagem aplicável na sua cozinha. Para quem produz para vender e precisa de padrão, ficha técnica e defeito zero.",
    "autor": "Théo Livreiro",
    "formato": "EPUB + PDF",
    "capa": "capas/ciencia-profissional-do-brigadeiro.svg",
@@ -1386,7 +1405,8 @@
     "Calibração simples",
     "Regra de decisão segura"
    ],
-   "codigo": "BRG-0020-K"
+   "codigo": "BRG-0020-K",
+   "gancho": "Brigadeiro que açucara, separa, vaza, murcha ou perde validade sem explicação custa lote inteiro. Atividade de água, cristalização, Maillard, emulsão, umidade, viscosidade e controle de qualidade em linguagem aplicável na sua cozinha. Para quem produz para vender e precisa de padrão, ficha técnica e defeito zero."
   },
   {
    "id": "brigadeiros-para-ocasioes-especiais",
@@ -1396,7 +1416,7 @@
    "paginas": 40,
    "pagbank": "https://pag.ae/82usNB-CM",
    "sinonimos": "brigadeiro casamento festa aniversario batizado formatura natal pascoa dia maes namorados lembrancinha mesa doces encomenda tms-0021-q tms0021q",
-   "descricao": "Cada ocasião pede um brigadeiro diferente — e quem entende isso nunca fica sem encomenda.",
+   "descricao": "Casamento, Natal, Halloween, chá de bebê: cada ocasião pede um brigadeiro diferente, e quem só sabe o tradicional perde encomenda o ano inteiro. Coleções, caixas para padrinhos, mesas temáticas e edições de data comemorativa prontas para oferecer. Tenha resposta para todo pedido e nunca fique sem o que vender.",
    "autor": "Théo Livreiro",
    "formato": "EPUB + PDF",
    "capa": "capas/brigadeiros-para-ocasioes-especiais.svg",
@@ -1462,7 +1482,8 @@
     "Passo a passo e dicas práticas",
     "Erros para evitar"
    ],
-   "codigo": "BRG-0021-Q"
+   "codigo": "BRG-0021-Q",
+   "gancho": "Casamento, Natal, Halloween, chá de bebê: cada ocasião pede um brigadeiro diferente, e quem só sabe o tradicional perde encomenda o ano inteiro. Coleções, caixas para padrinhos, mesas temáticas e edições de data comemorativa prontas para oferecer. Tenha resposta para todo pedido e nunca fique sem o que vender."
   },
   {
    "id": "a-experiencia-sensorial-do-brigadeiro",
@@ -1472,7 +1493,7 @@
    "paginas": 39,
    "pagbank": "https://pag.ae/82usNB-CM",
    "sinonimos": "sensorial degustacao cinco sentidos equilibrio sabores ficha degustacao harmonizacao cafe assinatura provar tms-0022-w tms0022w",
-   "descricao": "Ninguém come um brigadeiro só com a boca: os olhos julgam a cor, o nariz capta o aroma, os dedos sentem a firmeza, os ouvidos registram o crocante — e só então a língua confirma.",
+   "descricao": "Por que um brigadeiro comum encanta e outro, com a mesma receita, passa despercebido? Cor, aroma, firmeza, crocância e equilíbrio de sabor decidem antes da língua confirmar. Aprenda a montar ficha de degustação e ajustar os cinco sentidos do doce. É o detalhe invisível que faz o cliente voltar e indicar.",
    "autor": "Théo Livreiro",
    "formato": "EPUB + PDF",
    "capa": "capas/a-experiencia-sensorial-do-brigadeiro.svg",
@@ -1540,7 +1561,8 @@
     "Passo a passo e dicas práticas",
     "Erros para evitar"
    ],
-   "codigo": "BRG-0022-W"
+   "codigo": "BRG-0022-W",
+   "gancho": "Por que um brigadeiro comum encanta e outro, com a mesma receita, passa despercebido? Cor, aroma, firmeza, crocância e equilíbrio de sabor decidem antes da língua confirmar. Aprenda a montar ficha de degustação e ajustar os cinco sentidos do doce. É o detalhe invisível que faz o cliente voltar e indicar."
   },
   {
    "id": "novos-sabores-materiais-e-embalagens-do-brigadeiro",
@@ -1550,7 +1572,7 @@
    "paginas": 37,
    "pagbank": "https://pag.ae/82usNB-CM",
    "sinonimos": "novos sabores brigadeiro brulee coracao liquido vegano proteico embalagem caixa visor ferramentas macarico aerografo materiais tms-0023-c tms0023c",
-   "descricao": "O brigadeiro ganhou coração líquido, casquinha que estala, camadas, marmorizado, brûlée com maçarico, versões veganas e proteicas, caixas rígidas com visor e ferramentas de confeitaria profissional.",
+   "descricao": "O mercado mudou: coração líquido, casquinha que estala, camadas, marmorizado, brûlée, versões veganas e proteicas, caixas rígidas com visor. Quem fica no brigadeiro de sempre perde o cliente que quer novidade. Atualize sabores, materiais e embalagens com técnica segura e visual de produto premium.",
    "autor": "Théo Livreiro",
    "formato": "EPUB + PDF",
    "capa": "capas/novos-sabores-materiais-e-embalagens-do-brigadeiro.svg",
@@ -1612,7 +1634,8 @@
     "Passo a passo e dicas práticas",
     "Erros para evitar"
    ],
-   "codigo": "BRG-0023-C"
+   "codigo": "BRG-0023-C",
+   "gancho": "O mercado mudou: coração líquido, casquinha que estala, camadas, marmorizado, brûlée, versões veganas e proteicas, caixas rígidas com visor. Quem fica no brigadeiro de sempre perde o cliente que quer novidade. Atualize sabores, materiais e embalagens com técnica segura e visual de produto premium."
   },
   {
    "id": "colecao-brigadeiro-volume-2",
@@ -1623,13 +1646,14 @@
    "paginas": 206,
    "pagbank": "https://pag.ae/82uzWmmB9",
    "sinonimos": "colecao volume 2 pacote 6 livros brigadeiro recheios decoracao ciencia ocasioes sensorial novos sabores embalagens tms-0024-i tms0024i",
-   "descricao": "Os 6 livros do Volume 2 da Coleção Brigadeiro (livros 10 a 15) em EPUB + PDF, por R$ 69,90 em até 3x, sem precisar de conta no PagBank.",
+   "descricao": "Você já domina o básico e quer o nível que separa amador de especialista? Os livros 10 a 15 trazem recheios sem vazamento, decoração avançada, ciência profissional, ocasiões especiais, experiência sensorial e novos materiais — 206 páginas com fotos internas. A continuação completa, em até 3x, para cobrar mais pelo mesmo doce.",
    "autor": "Théo Livreiro",
    "formato": "EPUB + PDF",
    "capa": "capas/recheios-e-interiores-do-brigadeiro.svg",
    "pagina": "livros/colecao-brigadeiro-volume-2.html",
    "whatsapp": "https://wa.me/5511952542030",
-   "codigo": "BRG-0024-I"
+   "codigo": "BRG-0024-I",
+   "gancho": "Você já domina o básico e quer o nível que separa amador de especialista? Os livros 10 a 15 trazem recheios sem vazamento, decoração avançada, ciência profissional, ocasiões especiais, experiência sensorial e novos materiais — 206 páginas com fotos internas. A continuação completa, em até 3x, para cobrar mais pelo mesmo doce."
   },
   {
    "id": "biblioteca-mateiro-vol1-fogo",
@@ -1639,14 +1663,15 @@
    "paginas": 34,
    "pagbank": "https://pag.ae/82uCNvpCQ",
    "sinonimos": "fogueira fogo acampamento pederneira isca lenha brasa cozinhar fogao mateiro bushcraft sobrevivencia mata trilha camping fogueira segura lei ambiental tms-0025-o tms0025o",
-   "descricao": "Fogo de acampamento sem improviso e sem incêndio: onde o fogo é permitido no Brasil, como preparar isca e lenha, acender com isqueiro, fósforo e pederneira, montar estruturas, cozinhar na brasa gastando pouco e apagar até ficar frio ao toque.",
+   "descricao": "Fogo no mato sem preparo vira fumaça, frustração ou incêndio. Aprenda onde o fogo é permitido no Brasil, como preparar isca e lenha, acender com isqueiro, fósforo e pederneira, montar estrutura e cozinhar com segurança. O volume 1 da Biblioteca do Mateiro para acampar sem improviso e sem colocar a mata em risco.",
    "autor": "Théo Livreiro",
    "formato": "EPUB + PDF + brinde surpresa",
    "capa": "capas/biblioteca-mateiro-vol1-fogo.svg",
    "pagina": "livros/biblioteca-mateiro-vol1-fogo.html",
    "amostra": "amostras/biblioteca-mateiro-vol1-fogo.html",
    "whatsapp": "https://wa.me/5511952542030?text=Ol%C3%A1%20Théo%2C%20quero%20comprar%20o%20ebook%20Bushcraft%20Brasileiro%3A%20Fogo%20%28Biblioteca%20do%20Mateiro%2C%20volume%201%29%20por%20R%24%2014%2C90.%20Pode%20me%20passar%20como%20pagar%3F",
-   "codigo": "MAT-0025-O"
+   "codigo": "MAT-0025-O",
+   "gancho": "Fogo no mato sem preparo vira fumaça, frustração ou incêndio. Aprenda onde o fogo é permitido no Brasil, como preparar isca e lenha, acender com isqueiro, fósforo e pederneira, montar estrutura e cozinhar com segurança. O volume 1 da Biblioteca do Mateiro para acampar sem improviso e sem colocar a mata em risco."
   },
   {
    "id": "biblioteca-mateiro-vol2-agua",
@@ -1656,14 +1681,15 @@
    "paginas": 34,
    "pagbank": "https://pag.ae/82uCNvpCQ",
    "sinonimos": "agua potavel filtrar purificar ferver rio nascente sede desidratacao filtro acampamento trilha mateiro bushcraft sobrevivencia mata tms-0026-u tms0026u",
-   "descricao": "Água no mato sem mito: planejar quanto levar, ler a paisagem brasileira, escolher fonte, coletar sem contaminar, ferver, filtrar e desinfetar do jeito certo, guardar limpa e agir em emergência de desidratação e diarreia.",
+   "descricao": "Água é o item que decide se o passeio termina bem ou em emergência. Planeje quanto levar, leia a paisagem brasileira, escolha fonte, colete sem contaminar, ferva, filtre e desinfete do jeito certo. Sem mito e sem gambiarra perigosa: o volume 2 para nunca ficar refém da sede nem de água duvidosa.",
    "autor": "Théo Livreiro",
    "formato": "EPUB + PDF + brinde surpresa",
    "capa": "capas/biblioteca-mateiro-vol2-agua.svg",
    "pagina": "livros/biblioteca-mateiro-vol2-agua.html",
    "amostra": "amostras/biblioteca-mateiro-vol2-agua.html",
    "whatsapp": "https://wa.me/5511952542030?text=Ol%C3%A1%20Théo%2C%20quero%20comprar%20o%20ebook%20Bushcraft%20Brasileiro%3A%20%C3%81gua%20%28Biblioteca%20do%20Mateiro%2C%20volume%202%29%20por%20R%24%2014%2C90.%20Pode%20me%20passar%20como%20pagar%3F",
-   "codigo": "MAT-0026-U"
+   "codigo": "MAT-0026-U",
+   "gancho": "Água é o item que decide se o passeio termina bem ou em emergência. Planeje quanto levar, leia a paisagem brasileira, escolha fonte, colete sem contaminar, ferva, filtre e desinfete do jeito certo. Sem mito e sem gambiarra perigosa: o volume 2 para nunca ficar refém da sede nem de água duvidosa."
   },
   {
    "id": "biblioteca-mateiro-vol3-alimentos",
@@ -1673,14 +1699,15 @@
    "paginas": 34,
    "pagbank": "https://pag.ae/82uCNvpCQ",
    "sinonimos": "comida acampamento frutas nativas jabuticaba gabiroba jatoba pequi plantas comestiveis pesca cozinha campo mateiro bushcraft sobrevivencia mata tms-0027-a tms0027a",
-   "descricao": "Alimentação de acampamento sem intoxicação: comida de casa como base, regra de ouro da identificação, frutas nativas como jabuticaba, gabiroba, jatobá e pequi, perigos de semelhança, pesca legal, higiene na cozinha de campo e conservação sem geladeira.",
+   "descricao": "Comer no mato sem intoxicação começa antes da trilha: comida de casa como base, regra de ouro da identificação e frutas nativas como jabuticaba, gabiroba, jatobá e pequi. Aprenda os perigos de semelhança e o que nunca provar por curiosidade. Alimentação de acampamento com prazer, segurança e respeito à mata.",
    "autor": "Théo Livreiro",
    "formato": "EPUB + PDF + brinde surpresa",
    "capa": "capas/biblioteca-mateiro-vol3-alimentos.svg",
    "pagina": "livros/biblioteca-mateiro-vol3-alimentos.html",
    "amostra": "amostras/biblioteca-mateiro-vol3-alimentos.html",
    "whatsapp": "https://wa.me/5511952542030?text=Ol%C3%A1%20Théo%2C%20quero%20comprar%20o%20ebook%20Bushcraft%20Brasileiro%3A%20Alimentos%20%28Biblioteca%20do%20Mateiro%2C%20volume%203%29%20por%20R%24%2014%2C90.%20Pode%20me%20passar%20como%20pagar%3F",
-   "codigo": "MAT-0027-A"
+   "codigo": "MAT-0027-A",
+   "gancho": "Comer no mato sem intoxicação começa antes da trilha: comida de casa como base, regra de ouro da identificação e frutas nativas como jabuticaba, gabiroba, jatobá e pequi. Aprenda os perigos de semelhança e o que nunca provar por curiosidade. Alimentação de acampamento com prazer, segurança e respeito à mata."
   },
   {
    "id": "biblioteca-mateiro-vol4-animais",
@@ -1690,14 +1717,15 @@
    "paginas": 35,
    "pagbank": "https://pag.ae/82uCNvpCQ",
    "sinonimos": "fauna animais capivara anta tamandua onca serpente cobra carrapato rastros observar natureza mateiro bushcraft sobrevivencia mata tms-0028-g tms0028g",
-   "descricao": "Fauna brasileira sem perturbação e sem acidente: observar com distância, ler rastros, conviver com capivara, anta, tamanduá, queixada e onça, prevenir picada de serpente, carrapato e mosquito e ajudar animal machucado dentro da lei.",
+   "descricao": "Encontro com serpente, carrapato, queixada ou onça não precisa virar acidente. Observe com distância, leia rastros e conviva com capivara, anta, tamanduá e a fauna brasileira sem perturbar. Prevenção prática para quem entra na mata e quer voltar só com história boa para contar.",
    "autor": "Théo Livreiro",
    "formato": "EPUB + PDF + brinde surpresa",
    "capa": "capas/biblioteca-mateiro-vol4-animais.svg",
    "pagina": "livros/biblioteca-mateiro-vol4-animais.html",
    "amostra": "amostras/biblioteca-mateiro-vol4-animais.html",
    "whatsapp": "https://wa.me/5511952542030?text=Ol%C3%A1%20Théo%2C%20quero%20comprar%20o%20ebook%20Bushcraft%20Brasileiro%3A%20Animais%20%28Biblioteca%20do%20Mateiro%2C%20volume%204%29%20por%20R%24%2014%2C90.%20Pode%20me%20passar%20como%20pagar%3F",
-   "codigo": "MAT-0028-G"
+   "codigo": "MAT-0028-G",
+   "gancho": "Encontro com serpente, carrapato, queixada ou onça não precisa virar acidente. Observe com distância, leia rastros e conviva com capivara, anta, tamanduá e a fauna brasileira sem perturbar. Prevenção prática para quem entra na mata e quer voltar só com história boa para contar."
   },
   {
    "id": "biblioteca-mateiro-vol5-abrigos",
@@ -1707,14 +1735,15 @@
    "paginas": 38,
    "pagbank": "https://pag.ae/82uCNvpCQ",
    "sinonimos": "abrigo lona tarp rede dormir cama elevada chuva frio acampamento selvagem barraca mateiro bushcraft sobrevivencia mata tms-0029-m tms0029m",
-   "descricao": "Como escolher o lugar certo, montar abrigo de lona, dormir em rede ou cama elevada, isolar o corpo do chão frio e passar a noite seco e seguro no Brasil, respeitando a lei e não deixando rastro.",
+   "descricao": "Noite mal dormida, chão frio e chuva dentro da barraca acabam com qualquer acampamento. Escolha o lugar certo, monte abrigo de lona, durma em rede ou cama elevada e isole o corpo do frio, respeitando a lei. Passe a noite seco e seguro em qualquer região do Brasil, com o que você já tem.",
    "autor": "Théo Livreiro",
    "formato": "EPUB + PDF + brinde surpresa",
    "capa": "capas/biblioteca-mateiro-vol5-abrigos.svg",
    "pagina": "livros/biblioteca-mateiro-vol5-abrigos.html",
    "amostra": "amostras/biblioteca-mateiro-vol5-abrigos.html",
    "whatsapp": "https://wa.me/5511952542030?text=Ol%C3%A1%20Théo%2C%20quero%20comprar%20o%20ebook%20Abrigos%20na%20Mata%20%28Biblioteca%20do%20Mateiro%2C%20volume%205%29%20por%20R%24%2014%2C90.%20Pode%20me%20passar%20como%20pagar%3F",
-   "codigo": "MAT-0029-M"
+   "codigo": "MAT-0029-M",
+   "gancho": "Noite mal dormida, chão frio e chuva dentro da barraca acabam com qualquer acampamento. Escolha o lugar certo, monte abrigo de lona, durma em rede ou cama elevada e isole o corpo do frio, respeitando a lei. Passe a noite seco e seguro em qualquer região do Brasil, com o que você já tem."
   },
   {
    "id": "biblioteca-mateiro-vol6-orientacao",
@@ -1724,14 +1753,15 @@
    "paginas": 34,
    "pagbank": "https://pag.ae/82uCNvpCQ",
    "sinonimos": "orientacao bussola mapa azimute cruzeiro do sul perdido trilha navegacao terrestre gps mateiro bushcraft sobrevivencia mata tms-0030-p tms0030p",
-   "descricao": "Orientação prática para o hemisfério sul: sol do meio-dia ao norte, bússola e azimute, mapa topográfico, Cruzeiro do Sul, neblina, rio como guia e o que fazer ao perceber que está perdido — com celular como apoio, não como única esperança.",
+   "descricao": "Perder-se na mata acontece com quem confia só no celular sem sinal. Orientação prática para o hemisfério sul: sol do meio-dia ao norte, bússola e azimute, mapa topográfico e Cruzeiro do Sul. Saiba onde está, para onde vai e como voltar — a habilidade que transforma medo em confiança na trilha.",
    "autor": "Théo Livreiro",
    "formato": "EPUB + PDF + brinde surpresa",
    "capa": "capas/biblioteca-mateiro-vol6-orientacao.svg",
    "pagina": "livros/biblioteca-mateiro-vol6-orientacao.html",
    "amostra": "amostras/biblioteca-mateiro-vol6-orientacao.html",
    "whatsapp": "https://wa.me/5511952542030?text=Ol%C3%A1%20Théo%2C%20quero%20comprar%20o%20ebook%20Orienta%C3%A7%C3%A3o%20sem%20se%20Perder%20%28Biblioteca%20do%20Mateiro%2C%20volume%206%29%20por%20R%24%2014%2C90.%20Pode%20me%20passar%20como%20pagar%3F",
-   "codigo": "MAT-0030-P"
+   "codigo": "MAT-0030-P",
+   "gancho": "Perder-se na mata acontece com quem confia só no celular sem sinal. Orientação prática para o hemisfério sul: sol do meio-dia ao norte, bússola e azimute, mapa topográfico e Cruzeiro do Sul. Saiba onde está, para onde vai e como voltar — a habilidade que transforma medo em confiança na trilha."
   },
   {
    "id": "biblioteca-mateiro-vol7-gambiarras",
@@ -1741,14 +1771,15 @@
    "paginas": 34,
    "pagbank": "https://pag.ae/82uCNvpCQ",
    "sinonimos": "gambiarra improviso invencao fogareiro lata corda fibra reparo faca voce mesmo diy acampamento mateiro bushcraft sobrevivencia mata tms-0031-v tms0031v",
-   "descricao": "Fogareiro de lata, suporte de panela, colher de madeira, corda de fibra, coletor de chuva, cozinha de acampamento e reparos de campo, com teste de carga, higiene, limites do filtro improvisado e a lista do que nunca improvisar.",
+   "descricao": "Faltou equipamento no meio do mato? Fogareiro de lata, suporte de panela, colher de madeira, corda de fibra, coletor de chuva e reparos inteligentes com o que há ao redor. Gambiarras que funcionam de verdade, sem romantizar improviso perigoso. Criatividade de mateiro para resolver problema com pouco.",
    "autor": "Théo Livreiro",
    "formato": "EPUB + PDF + brinde surpresa",
    "capa": "capas/biblioteca-mateiro-vol7-gambiarras.svg",
    "pagina": "livros/biblioteca-mateiro-vol7-gambiarras.html",
    "amostra": "amostras/biblioteca-mateiro-vol7-gambiarras.html",
    "whatsapp": "https://wa.me/5511952542030?text=Ol%C3%A1%20Théo%2C%20quero%20comprar%20o%20ebook%20Gambiarras%20Inteligentes%20%28Biblioteca%20do%20Mateiro%2C%20volume%207%29%20por%20R%24%2014%2C90.%20Pode%20me%20passar%20como%20pagar%3F",
-   "codigo": "MAT-0031-V"
+   "codigo": "MAT-0031-V",
+   "gancho": "Faltou equipamento no meio do mato? Fogareiro de lata, suporte de panela, colher de madeira, corda de fibra, coletor de chuva e reparos inteligentes com o que há ao redor. Gambiarras que funcionam de verdade, sem romantizar improviso perigoso. Criatividade de mateiro para resolver problema com pouco."
   },
   {
    "id": "biblioteca-mateiro-vol8-ferramentas",
@@ -1758,14 +1789,15 @@
    "paginas": 34,
    "pagbank": "https://pag.ae/82uCNvpCQ",
    "sinonimos": "faca facao machado machadinha serra afiacao pedra entalhe ferramentas mateiro bushcraft sobrevivencia mata tms-0032-b tms0032b",
-   "descricao": "Kit enxuto de ferramentas de mata: faca, facão brasileiro, machadinha, serra dobrável, afiação em pedra, entalhe seguro, manutenção contra ferrugem, transporte responsável e primeiros cuidados com corte.",
+   "descricao": "Kit pesado, faca cega e corte inseguro são o trio do acidente em acampamento. Monte o kit enxuto: faca, facão brasileiro, machadinha, serra dobrável, afiação em pedra e entalhe seguro. Ferramenta certa, afiada e bem usada trabalha por você e dura anos na mochila.",
    "autor": "Théo Livreiro",
    "formato": "EPUB + PDF + brinde surpresa",
    "capa": "capas/biblioteca-mateiro-vol8-ferramentas.svg",
    "pagina": "livros/biblioteca-mateiro-vol8-ferramentas.html",
    "amostra": "amostras/biblioteca-mateiro-vol8-ferramentas.html",
    "whatsapp": "https://wa.me/5511952542030?text=Ol%C3%A1%20Théo%2C%20quero%20comprar%20o%20ebook%20Ferramentas%20do%20Mateiro%20%28Biblioteca%20do%20Mateiro%2C%20volume%208%29%20por%20R%24%2014%2C90.%20Pode%20me%20passar%20como%20pagar%3F",
-   "codigo": "MAT-0032-B"
+   "codigo": "MAT-0032-B",
+   "gancho": "Kit pesado, faca cega e corte inseguro são o trio do acidente em acampamento. Monte o kit enxuto: faca, facão brasileiro, machadinha, serra dobrável, afiação em pedra e entalhe seguro. Ferramenta certa, afiada e bem usada trabalha por você e dura anos na mochila."
   },
   {
    "id": "biblioteca-mateiro-vol9-sabedoria-indigena",
@@ -1775,14 +1807,15 @@
    "paginas": 20,
    "pagbank": "https://pag.ae/82uCNvpCQ",
    "sinonimos": "indigena povos originarios floresta manejo reciprocidade cultura natureza brasil mateiro bushcraft sobrevivencia mata tms-0033-h tms0033h",
-   "descricao": "O que os povos originários ensinam sobre viver com a floresta — com respeito, sem apropriação: observar antes de agir, manejar enriquecendo, comer, beber, abrigar-se e aprender sem apropriar.",
+   "descricao": "Quem vive da floresta há séculos sabe o que manual nenhum ensina sozinho. O que os povos originários ensinam sobre observar antes de agir, ler sinais e viver com a mata — com respeito, sem apropriação e sem fantasia. Um olhar profundo para mudar sua relação com a natureza brasileira.",
    "autor": "Théo Livreiro",
    "formato": "EPUB + PDF + brinde surpresa",
    "capa": "capas/biblioteca-mateiro-vol9-sabedoria-indigena.svg",
    "pagina": "livros/biblioteca-mateiro-vol9-sabedoria-indigena.html",
    "amostra": "amostras/biblioteca-mateiro-vol9-sabedoria-indigena.html",
    "whatsapp": "https://wa.me/5511952542030?text=Ol%C3%A1%20Théo%2C%20quero%20comprar%20o%20ebook%20Sabedoria%20Ind%C3%ADgena%20%28Biblioteca%20do%20Mateiro%2C%20volume%209%29%20por%20R%24%2014%2C90.%20Pode%20me%20passar%20como%20pagar%3F",
-   "codigo": "MAT-0033-H"
+   "codigo": "MAT-0033-H",
+   "gancho": "Quem vive da floresta há séculos sabe o que manual nenhum ensina sozinho. O que os povos originários ensinam sobre observar antes de agir, ler sinais e viver com a mata — com respeito, sem apropriação e sem fantasia. Um olhar profundo para mudar sua relação com a natureza brasileira."
   },
   {
    "id": "biblioteca-mateiro-vol10-primeiros-socorros",
@@ -1792,14 +1825,15 @@
    "paginas": 20,
    "pagbank": "https://pag.ae/82uCNvpCQ",
    "sinonimos": "primeiros socorros resgate sangramento fratura picada cobra torniquete rcp emergencia mateiro bushcraft sobrevivencia mata trilha tms-0034-n tms0034n",
-   "descricao": "Prevenir, reconhecer e agir com calma até o resgate chegar: plano de saída, kit essencial, sangramento, fraturas, picadas, calor e desidratação, RCP básica, sinalização e espera inteligente.",
+   "descricao": "Corte, fratura, picada ou mal-estar longe da cidade: os primeiros minutos são seus. Plano de saída, kit essencial, sangramento, fraturas e picadas com calma até o resgate chegar. Prevenir, reconhecer e agir sem pânico — conhecimento que protege você, sua família e quem caminha junto.",
    "autor": "Théo Livreiro",
    "formato": "EPUB + PDF + brinde surpresa",
    "capa": "capas/biblioteca-mateiro-vol10-primeiros-socorros.svg",
    "pagina": "livros/biblioteca-mateiro-vol10-primeiros-socorros.html",
    "amostra": "amostras/biblioteca-mateiro-vol10-primeiros-socorros.html",
    "whatsapp": "https://wa.me/5511952542030?text=Ol%C3%A1%20Théo%2C%20quero%20comprar%20o%20ebook%20Primeiros%20Socorros%20na%20Mata%20%28Biblioteca%20do%20Mateiro%2C%20volume%2010%29%20por%20R%24%2014%2C90.%20Pode%20me%20passar%20como%20pagar%3F",
-   "codigo": "MAT-0034-N"
+   "codigo": "MAT-0034-N",
+   "gancho": "Corte, fratura, picada ou mal-estar longe da cidade: os primeiros minutos são seus. Plano de saída, kit essencial, sangramento, fraturas e picadas com calma até o resgate chegar. Prevenir, reconhecer e agir sem pânico — conhecimento que protege você, sua família e quem caminha junto."
   },
   {
    "id": "biblioteca-mateiro-vol11-psicologia-da-mata",
@@ -1809,14 +1843,15 @@
    "paginas": 20,
    "pagbank": "https://pag.ae/82uCNvpCQ",
    "sinonimos": "psicologia medo panico mente calma solidao decisao grupo trilha natureza mateiro bushcraft sobrevivencia mata tms-0035-t tms0035t",
-   "descricao": "Mente calma, medo sob controle e decisões boas longe da cidade: pânico, solidão, cansaço, grupo e liderança, atenção plena na trilha, frustração e plano B.",
+   "descricao": "O maior perigo na mata muitas vezes é a própria cabeça: pânico, solidão, cansaço e decisão apressada. Mente calma, medo sob controle, grupo, liderança e atenção plena longe da cidade. Prepare o psicológico antes da trilha e transforme desconforto em experiência que fortalece.",
    "autor": "Théo Livreiro",
    "formato": "EPUB + PDF + brinde surpresa",
    "capa": "capas/biblioteca-mateiro-vol11-psicologia-da-mata.svg",
    "pagina": "livros/biblioteca-mateiro-vol11-psicologia-da-mata.html",
    "amostra": "amostras/biblioteca-mateiro-vol11-psicologia-da-mata.html",
    "whatsapp": "https://wa.me/5511952542030?text=Ol%C3%A1%20Théo%2C%20quero%20comprar%20o%20ebook%20Psicologia%20da%20Mata%20%28Biblioteca%20do%20Mateiro%2C%20volume%2011%29%20por%20R%24%2014%2C90.%20Pode%20me%20passar%20como%20pagar%3F",
-   "codigo": "MAT-0035-T"
+   "codigo": "MAT-0035-T",
+   "gancho": "O maior perigo na mata muitas vezes é a própria cabeça: pânico, solidão, cansaço e decisão apressada. Mente calma, medo sob controle, grupo, liderança e atenção plena longe da cidade. Prepare o psicológico antes da trilha e transforme desconforto em experiência que fortalece."
   },
   {
    "id": "biblioteca-mateiro-vol12-misterios-da-floresta",
@@ -1826,14 +1861,15 @@
    "paginas": 20,
    "pagbank": "https://pag.ae/82uCNvpCQ",
    "sinonimos": "lendas folclore curupira caipora boto misterios floresta noite sons natureza mateiro bushcraft sobrevivencia mata tms-0036-z tms0036z",
-   "descricao": "Lendas, sons da noite e fenômenos reais — com encantamento e pé no chão: curupira e caipora, luzes que fogem, pegadas, ruínas e terra preta, boto e mãe-d'água, com crédito às tradições e explicação científica.",
+   "descricao": "Sons da noite, luzes que fogem, pegadas sem dono: a floresta brasileira guarda mistério de verdade. Curupira, caipora, lendas e fenômenos reais contados com encantamento e pé no chão, separando história, medo e fato. Para fechar a coleção com o arrepio bom de quem respeita a mata.",
    "autor": "Théo Livreiro",
    "formato": "EPUB + PDF + brinde surpresa",
    "capa": "capas/biblioteca-mateiro-vol12-misterios-da-floresta.svg",
    "pagina": "livros/biblioteca-mateiro-vol12-misterios-da-floresta.html",
    "amostra": "amostras/biblioteca-mateiro-vol12-misterios-da-floresta.html",
    "whatsapp": "https://wa.me/5511952542030?text=Ol%C3%A1%20Théo%2C%20quero%20comprar%20o%20ebook%20Mist%C3%A9rios%20da%20Floresta%20%28Biblioteca%20do%20Mateiro%2C%20volume%2012%29%20por%20R%24%2014%2C90.%20Pode%20me%20passar%20como%20pagar%3F",
-   "codigo": "MAT-0036-Z"
+   "codigo": "MAT-0036-Z",
+   "gancho": "Sons da noite, luzes que fogem, pegadas sem dono: a floresta brasileira guarda mistério de verdade. Curupira, caipora, lendas e fenômenos reais contados com encantamento e pé no chão, separando história, medo e fato. Para fechar a coleção com o arrepio bom de quem respeita a mata."
   },
   {
    "id": "colecao-biblioteca-mateiro",
@@ -1843,13 +1879,14 @@
    "paginas": 357,
    "pagbank": "https://pag.ae/82uCS8Ab9",
    "sinonimos": "colecao completa 12 volumes biblioteca mateiro bushcraft sobrevivencia mata acampamento fogo agua alimentos animais abrigos orientacao gambiarras ferramentas indigena socorros psicologia misterios tms-0037-f tms0037f",
-   "descricao": "Os 12 volumes da Biblioteca do Mateiro em EPUB + PDF + brinde: fogo, água, alimentos, animais, abrigos, orientação, gambiarras, ferramentas, sabedoria indígena, primeiros socorros, psicologia e mistérios. 357 páginas por R$ 99,90 (avulsos somam R$ 178,80), entrega pelo WhatsApp.",
+   "descricao": "Comprar bushcraft picado deixa buraco justamente na hora do aperto: sabe fogo, mas não sabe água, abrigo ou socorro. Os 12 volumes completos vão do fogo aos mistérios da floresta, com segurança, lei e respeito à natureza, em EPUB + PDF + brinde. A biblioteca inteira do mateiro brasileiro por menos que um equipamento.",
    "autor": "Théo Livreiro",
    "formato": "EPUB + PDF + brinde surpresa",
    "capa": "capas/biblioteca-mateiro-vol1-fogo.svg",
    "pagina": "livros/colecao-biblioteca-mateiro.html",
    "whatsapp": "https://wa.me/5511952542030?text=Ol%C3%A1%20Théo%2C%20quero%20comprar%20a%20Cole%C3%A7%C3%A3o%20Biblioteca%20do%20Mateiro%20completa%20%2812%20volumes%29%20por%20R%24%2099%2C90.%20Pode%20me%20passar%20como%20pagar%3F",
-   "codigo": "MAT-0037-F"
+   "codigo": "MAT-0037-F",
+   "gancho": "Comprar bushcraft picado deixa buraco justamente na hora do aperto: sabe fogo, mas não sabe água, abrigo ou socorro. Os 12 volumes completos vão do fogo aos mistérios da floresta, com segurança, lei e respeito à natureza, em EPUB + PDF + brinde. A biblioteca inteira do mateiro brasileiro por menos que um equipamento."
   },
   {
    "id": "bolo-cenoura-sem-misterio",
@@ -1859,7 +1896,7 @@
    "paginas": 62,
    "pagbank": "https://pag.ae/82usNB-CM",
    "sinonimos": "bolo cenoura cobertura chocolate embatumar fofinho liquidificador receita vender fatia",
-   "descricao": "Massa fofinha, cobertura no ponto e nunca embatumar. Livro 1 da série Doce Medida, com 12 capítulos profundos, receitas em gramas, erros e correções, variações, conservação e venda.",
+   "descricao": "Bolo de cenoura embatumado, solado ou com cobertura que escorre e some? Massa fofinha, cobertura no ponto e nunca mais bolo pesado: 12 capítulos profundos, receitas em gramas, erros e correções explicados. O bolo de café da tarde que todo mundo pede a receita, acertado na primeira forma.",
    "autor": "Théo Livreiro",
    "formato": "EPUB + PDF",
    "capa": "capas/bolo-cenoura-sem-misterio.svg",
@@ -1884,7 +1921,8 @@
     "Arquivos: EPUB e PDF validados, capa 1600x2560, 3 fotos internas com texto alternativo.",
     "Não publicado na loja."
    ],
-   "recebe": "EPUB + PDF + brinde surpresa"
+   "recebe": "EPUB + PDF + brinde surpresa",
+   "gancho": "Bolo de cenoura embatumado, solado ou com cobertura que escorre e some? Massa fofinha, cobertura no ponto e nunca mais bolo pesado: 12 capítulos profundos, receitas em gramas, erros e correções explicados. O bolo de café da tarde que todo mundo pede a receita, acertado na primeira forma."
   },
   {
    "id": "brownie-por-dentro",
@@ -1894,7 +1932,7 @@
    "paginas": 57,
    "pagbank": "https://pag.ae/82usNB-CM",
    "sinonimos": "brownie casquinha fudgy chewy cakey chocolate cacau textura receita vender",
-   "descricao": "Casquinha crocante, centro úmido e ponto perfeito. Livro 2 da série Doce Medida, com 12 capítulos profundos, receitas em gramas, erros e correções, variações, conservação e venda.",
+   "descricao": "Brownie seco por dentro, sem casquinha ou cru no meio? Casquinha crocante, centro úmido e ponto perfeito têm ciência: açúcar, gordura, forno e tempo de descanso. Com 12 capítulos e receitas em gramas, você para de chutar e entrega brownie de confeitaria em casa ou para vender por fatia.",
    "autor": "Théo Livreiro",
    "formato": "EPUB + PDF",
    "capa": "capas/brownie-por-dentro.svg",
@@ -1935,7 +1973,8 @@
     "Arquivos: EPUB + PDF + capa.jpg (1600x2560) + 3 fotos internas únicas com texto alternativo.",
     "Não publicado. Aguardando aprovação de Théo."
    ],
-   "recebe": "EPUB + PDF + brinde surpresa"
+   "recebe": "EPUB + PDF + brinde surpresa",
+   "gancho": "Brownie seco por dentro, sem casquinha ou cru no meio? Casquinha crocante, centro úmido e ponto perfeito têm ciência: açúcar, gordura, forno e tempo de descanso. Com 12 capítulos e receitas em gramas, você para de chutar e entrega brownie de confeitaria em casa ou para vender por fatia."
   },
   {
    "id": "pudim-descomplicado",
@@ -1945,7 +1984,7 @@
    "paginas": 29,
    "pagbank": "https://pag.ae/82usNB-CM",
    "sinonimos": "pudim leite condensado sem forno calda desenformar cremoso receita",
-   "descricao": "Forno, sem forno, calda e desenformar perfeito. Livro 3 da série Doce Medida, com 12 capítulos profundos, receitas em gramas, erros e correções, variações, conservação e venda.",
+   "descricao": "Pudim que quebra ao desenformar, calda amarga ou cheio de furinhos quando você queria lisinho? Forno, sem forno, calda no ponto e desenformar perfeito, com 12 capítulos de técnica e receitas em gramas. A sobremesa mais amada do Brasil sem o medo de estragar na hora de virar na travessa.",
    "autor": "Théo Livreiro",
    "formato": "EPUB + PDF",
    "capa": "capas/pudim-descomplicado.svg",
@@ -1979,7 +2018,8 @@
     "Arquivos: EPUB + PDF + capa 1600x2560 + 3 fotos internas únicas com texto alternativo.",
     "Não publicado."
    ],
-   "recebe": "EPUB + PDF + brinde surpresa"
+   "recebe": "EPUB + PDF + brinde surpresa",
+   "gancho": "Pudim que quebra ao desenformar, calda amarga ou cheio de furinhos quando você queria lisinho? Forno, sem forno, calda no ponto e desenformar perfeito, com 12 capítulos de técnica e receitas em gramas. A sobremesa mais amada do Brasil sem o medo de estragar na hora de virar na travessa."
   },
   {
    "id": "torta-limao-sem-segredos",
@@ -1989,7 +2029,7 @@
    "paginas": 62,
    "pagbank": "https://pag.ae/82usNB-CM",
    "sinonimos": "torta limao merengue base crocante curd receita confeitaria",
-   "descricao": "Base crocante, recheio firme e merengue estável. Livro 4 da série Doce Medida, com 12 capítulos profundos, receitas em gramas, erros e correções, variações, conservação e venda.",
+   "descricao": "Base mole, recheio que não firma e merengue que chora e desanda? Base crocante, recheio firme e merengue estável com técnica de verdade, em 12 capítulos e receitas em gramas. Torta de limão de vitrine, com equilíbrio de acidez que faz o cliente pedir a segunda fatia.",
    "autor": "Théo Livreiro",
    "formato": "EPUB + PDF",
    "capa": "capas/torta-limao-sem-segredos.svg",
@@ -2029,7 +2069,8 @@
     "imagens/foto-01-base.jpg, foto-02-recheio.jpg, foto-03-merengue.jpg",
     "Não publicado. Aguardando aprovação."
    ],
-   "recebe": "EPUB + PDF + brinde surpresa"
+   "recebe": "EPUB + PDF + brinde surpresa",
+   "gancho": "Base mole, recheio que não firma e merengue que chora e desanda? Base crocante, recheio firme e merengue estável com técnica de verdade, em 12 capítulos e receitas em gramas. Torta de limão de vitrine, com equilíbrio de acidez que faz o cliente pedir a segunda fatia."
   },
   {
    "id": "quitandas-brasileiras",
@@ -2039,7 +2080,7 @@
    "paginas": 55,
    "pagbank": "https://pag.ae/82usNB-CM",
    "sinonimos": "quitandas cafe bolo fuba broa biscoito rosquinha cueca virada pao queijo",
-   "descricao": "Café, bolos caseiros, broas e biscoitos. Livro 5 da série Doce Medida, com 12 capítulos profundos, receitas em gramas, erros e correções, variações, conservação e venda.",
+   "descricao": "Saudade do café com quitanda de verdade, mas as receitas de família se perderam? Bolos caseiros, broas, biscoitos e o que acompanha o café brasileiro, com 12 capítulos, medidas em gramas e técnica para não errar. Tradição que vende em feira, encomenda e café da tarde — e mantém a memória viva.",
    "autor": "Théo Livreiro",
    "formato": "EPUB + PDF",
    "capa": "capas/quitandas-brasileiras.svg",
@@ -2089,7 +2130,8 @@
     "Bolo de mandioca/macaxeira com coco (receita em gramas)",
     "Bolo de coco gelado embrulhado para vender (receita em gramas)"
    ],
-   "recebe": "EPUB + PDF + brinde surpresa"
+   "recebe": "EPUB + PDF + brinde surpresa",
+   "gancho": "Saudade do café com quitanda de verdade, mas as receitas de família se perderam? Bolos caseiros, broas, biscoitos e o que acompanha o café brasileiro, com 12 capítulos, medidas em gramas e técnica para não errar. Tradição que vende em feira, encomenda e café da tarde — e mantém a memória viva."
   },
   {
    "id": "frutas-brasileiras-confeitaria",
@@ -2099,7 +2141,7 @@
    "paginas": 60,
    "pagbank": "https://pag.ae/82usNB-CM",
    "sinonimos": "frutas brasileiras maracuja cupuacu caja caju manga goiaba jabuticaba acai confeitaria",
-   "descricao": "Maracujá, cupuaçu, cajá, goiaba e sabores do Brasil. Livro 6 da série Doce Medida, com 12 capítulos profundos, receitas em gramas, erros e correções, variações, conservação e venda.",
+   "descricao": "Maracujá, cupuaçu, cajá e goiaba na sua mão viram só suco, enquanto confeitaria cobra caro por sabor brasileiro? Aprenda a transformar fruta do Brasil em doce fino: acidez, açúcar, polpa fresca e congelada em equilíbrio. Sabores que nenhum importado copia, com técnica para vender diferente.",
    "autor": "Théo Livreiro",
    "formato": "EPUB + PDF",
    "capa": "capas/frutas-brasileiras-confeitaria.svg",
@@ -2125,7 +2167,8 @@
     "12. Conservação, segurança, precificação e venda sem prejuízo",
     "Em cada capítulo: acidez e pectina, 3 receitas em gramas, erros comuns, variações, conservação e venda."
    ],
-   "recebe": "EPUB + PDF + brinde surpresa"
+   "recebe": "EPUB + PDF + brinde surpresa",
+   "gancho": "Maracujá, cupuaçu, cajá e goiaba na sua mão viram só suco, enquanto confeitaria cobra caro por sabor brasileiro? Aprenda a transformar fruta do Brasil em doce fino: acidez, açúcar, polpa fresca e congelada em equilíbrio. Sabores que nenhum importado copia, com técnica para vender diferente."
   },
   {
    "id": "doces-regionais-brasileiros",
@@ -2135,7 +2178,7 @@
    "paginas": 73,
    "pagbank": "https://pag.ae/82usNB-CM",
    "sinonimos": "doces regionais brasil nordeste minas sul norte centro oeste tradicao",
-   "descricao": "Tradições doces por território, sem perder a raiz. Livro 7 da série Doce Medida, com 12 capítulos profundos, receitas em gramas, erros e correções, variações, conservação e venda.",
+   "descricao": "Doce regional feito sem raiz vira caricatura e perde o cliente que conhece o original. Tradições doces por território, história e técnica sem perder a identidade, em 12 capítulos com receitas em gramas. Viaje pelo Brasil pela sobremesa e monte cardápio com história para contar e cobrar.",
    "autor": "Théo Livreiro",
    "formato": "EPUB + PDF",
    "capa": "capas/doces-regionais-brasileiros.svg",
@@ -2156,7 +2199,8 @@
     "6. doces do nordeste minas sul norte",
     "7. festas juninas pamonha canjica curau"
    ],
-   "recebe": "EPUB + PDF + brinde surpresa"
+   "recebe": "EPUB + PDF + brinde surpresa",
+   "gancho": "Doce regional feito sem raiz vira caricatura e perde o cliente que conhece o original. Tradições doces por território, história e técnica sem perder a identidade, em 12 capítulos com receitas em gramas. Viaje pelo Brasil pela sobremesa e monte cardápio com história para contar e cobrar."
   },
   {
    "id": "livro-dos-pontos",
@@ -2166,7 +2210,7 @@
    "paginas": 66,
    "pagbank": "https://pag.ae/82usNB-CM",
    "sinonimos": "calda caramelo ponto acucar merengue ganache cobertura fondant glacê",
-   "descricao": "Caldas, caramelos, merengues, ganaches e coberturas. Livro 8 da série Doce Medida, com 12 capítulos profundos, receitas em gramas, erros e correções, variações, conservação e venda.",
+   "descricao": "Calda que cristaliza, caramelo que amarga, merengue que desanda e ganache que separa: quase todo erro de confeitaria é erro de ponto. Caldas, caramelos, merengues, ganaches e coberturas dominados com temperatura e teste prático. O livro que conserta todas as suas outras receitas de uma vez.",
    "autor": "Théo Livreiro",
    "formato": "EPUB + PDF",
    "capa": "capas/livro-dos-pontos.svg",
@@ -2192,7 +2236,8 @@
     "12. Erros, conservação, venda e ficha técnica dos pontos",
     "Assuntos completos: temperaturas de calda leve, fio, bala mole, bala firme, bala dura, quebra mole, quebra dura e caramelo claro/médio/escuro; segurança e queimaduras com açúcar quente; tipos de açúcar, glucose, mel e açúcar invertido; termômetros, altitude, panelas e cristalização; caldas para molhar bolo; frutas em calda; xaropes aromatizados; bala mole; fondant cozido e rápido; glacê cozido de leite; glacê real; cobertura espelhada; crosta de açúcar; caramelo seco, úmido, salgado e de corte; calda de pudim; molho de caramelo; toffee; praliné; crocante; pé de moleque; pirulito; maçã do amor; merengue francês, suíço e italiano; suspiro; pavlova; buttercream de merengue; marshmallow; ganaches meio amarga, ao leite, branca, batida e de trufa; erros e correções; variações; conservação; rotulagem e alergênicos; ficha técnica, custo, preço e venda. Receitas em gramas em todos os capítulos. Copyright e nota de IA incluídos; textos alternativos nas 4 imagens."
    ],
-   "recebe": "EPUB + PDF + brinde surpresa"
+   "recebe": "EPUB + PDF + brinde surpresa",
+   "gancho": "Calda que cristaliza, caramelo que amarga, merengue que desanda e ganache que separa: quase todo erro de confeitaria é erro de ponto. Caldas, caramelos, merengues, ganaches e coberturas dominados com temperatura e teste prático. O livro que conserta todas as suas outras receitas de uma vez."
   },
   {
    "id": "colecao-doce-medida",
@@ -2203,13 +2248,14 @@
    "paginas": 464,
    "pagbank": "https://pag.ae/82uCS8Ab9",
    "sinonimos": "doce medida colecao confeitaria bolo cenoura brownie pudim torta limao quitandas frutas regionais pontos",
-   "descricao": "Os 8 livros da série Doce Medida em EPUB + PDF + brindes.",
+   "descricao": "Receita solta de internet não ensina técnica, e cada erro custa ingrediente. Os 8 livros da Doce Medida cobrem bolo de cenoura, brownie, pudim, torta de limão, quitandas, frutas brasileiras, doces regionais e o livro dos pontos — confeitaria brasileira por dentro, em até 3x. Formação completa pelo preço de uma aula.",
    "autor": "Théo Livreiro",
    "formato": "EPUB + PDF",
    "capa": "capas/bolo-cenoura-sem-misterio.svg",
    "pagina": "livros/colecao-doce-medida.html",
    "whatsapp": "https://wa.me/5511952542030",
-   "codigo": "DCM-0046-E"
+   "codigo": "DCM-0046-E",
+   "gancho": "Receita solta de internet não ensina técnica, e cada erro custa ingrediente. Os 8 livros da Doce Medida cobrem bolo de cenoura, brownie, pudim, torta de limão, quitandas, frutas brasileiras, doces regionais e o livro dos pontos — confeitaria brasileira por dentro, em até 3x. Formação completa pelo preço de uma aula."
   },
   {
    "id": "o-grande-manual-do-geladinho",
@@ -2219,7 +2265,7 @@
    "paginas": 50,
    "pagbank": "https://pag.ae/82usNB-CM",
    "sinonimos": "geladinho sacole dindin chup-chup manual base cremoso liga neutra textura vender biblioteca geladinho livro 1 tms-0047-k tms0047k",
-   "descricao": "O manual completo do geladinho brasileiro: bases de água, leite e fruta em gramas, textura e cristais de gelo, liga neutra sem mistério, envase, congelamento, higiene e segurança alimentar, correção de defeitos, custo por unidade e criação de sabores próprios.",
+   "descricao": "Geladinho aguado, cheio de gelo ou sem sabor é o que faz cliente não voltar. O manual completo: bases de água, leite e fruta em gramas, textura, cristais de gelo, liga neutra e envase limpo. A base profissional para fazer sacolé, dindin ou chup-chup cremoso em casa ou para vender todo dia.",
    "autor": "Théo Livreiro",
    "formato": "EPUB + PDF",
    "capa": "capas/o-grande-manual-do-geladinho.svg",
@@ -2253,7 +2299,8 @@
     "PDF",
     "Brinde surpresa: Geladinho Studio em versão offline para usar sem internet."
    ],
-   "codigo": "GEL-0047-K"
+   "codigo": "GEL-0047-K",
+   "gancho": "Geladinho aguado, cheio de gelo ou sem sabor é o que faz cliente não voltar. O manual completo: bases de água, leite e fruta em gramas, textura, cristais de gelo, liga neutra e envase limpo. A base profissional para fazer sacolé, dindin ou chup-chup cremoso em casa ou para vender todo dia."
   },
   {
    "id": "150-receitas-de-geladinho",
@@ -2263,7 +2310,7 @@
    "paginas": 132,
    "pagbank": "https://pag.ae/82usNB-CM",
    "sinonimos": "150 receitas geladinho sacole dindin frutas chocolate cremoso premium vender biblioteca geladinho livro 2 tms-0048-q tms0048q",
-   "descricao": "150 receitas numeradas de geladinho, todas em gramas: tradicionais brasileiros, frutas tropicais, cremosos de leite, chocolates, doces e sobremesas famosas, linha premium, combinações inusitadas, versões sem leite e receitas econômicas para vender, com bases mestras, segurança alimentar e custo por unidade.",
+   "descricao": "Cardápio curto enjoa o cliente e trava a venda no calor. São 150 receitas numeradas, todas em gramas: tradicionais brasileiros, frutas tropicais, cremosos de leite, chocolate e sabores para o ano inteiro. Variedade pronta para girar estoque, testar o que vende e nunca ficar sem novidade no freezer.",
    "autor": "Théo Livreiro",
    "formato": "EPUB + PDF",
    "capa": "capas/150-receitas-de-geladinho.svg",
@@ -2290,7 +2337,8 @@
     "PDF",
     "Brinde surpresa: Geladinho Studio em versão offline para usar sem internet."
    ],
-   "codigo": "GEL-0048-Q"
+   "codigo": "GEL-0048-Q",
+   "gancho": "Cardápio curto enjoa o cliente e trava a venda no calor. São 150 receitas numeradas, todas em gramas: tradicionais brasileiros, frutas tropicais, cremosos de leite, chocolate e sabores para o ano inteiro. Variedade pronta para girar estoque, testar o que vende e nunca ficar sem novidade no freezer."
   },
   {
    "id": "recheados-trufados-e-em-camadas",
@@ -2300,7 +2348,7 @@
    "paginas": 46,
    "pagbank": "https://pag.ae/82usNB-CM",
    "sinonimos": "geladinho recheado trufado camadas brigadeiro ganache casquinha premium sacole biblioteca geladinho livro 3 tms-0049-w tms0049w",
-   "descricao": "Geladinhos recheados, trufados e em camadas sem defeito: recheios mestres de brigadeiro, ganache, doce de leite e geleia, montagem do centro em três tempos, camadas que não se misturam, casquinha de chocolate e efeito mesclado, com 36 receitas completas em gramas e preço premium.",
+   "descricao": "Geladinho recheado que vaza, camada que mistura e trufa que some são o defeito que o cliente nota na primeira mordida. Recheios mestres de brigadeiro, ganache, doce de leite e geleia, com montagem sem defeito. O produto premium que justifica preço maior e foto que vende no WhatsApp.",
    "autor": "Théo Livreiro",
    "formato": "EPUB + PDF",
    "capa": "capas/recheados-trufados-e-em-camadas.svg",
@@ -2326,7 +2374,8 @@
     "PDF",
     "Brinde surpresa: Geladinho Studio em versão offline para usar sem internet."
    ],
-   "codigo": "GEL-0049-W"
+   "codigo": "GEL-0049-W",
+   "gancho": "Geladinho recheado que vaza, camada que mistura e trufa que some são o defeito que o cliente nota na primeira mordida. Recheios mestres de brigadeiro, ganache, doce de leite e geleia, com montagem sem defeito. O produto premium que justifica preço maior e foto que vende no WhatsApp."
   },
   {
    "id": "geladinhos-de-frutas-brasileiras",
@@ -2336,7 +2385,7 @@
    "paginas": 45,
    "pagbank": "https://pag.ae/82usNB-CM",
    "sinonimos": "geladinho frutas brasileiras tropical cupuacu caja maracuja manga sacole biblioteca geladinho livro 4 tms-0050-z tms0050z",
-   "descricao": "Geladinhos com as frutas do Brasil: escolher e preparar a fruta, acidez e açúcar em equilíbrio, polpa fresca e congelada, base de água e base cremosa, clássicos tropicais, frutas do Norte e do Nordeste, combinações, ervas e especiarias e versões sem leite, em gramas.",
+   "descricao": "Fruta boa virando geladinho sem gosto é dinheiro jogado fora. Escolha e preparo da fruta brasileira, acidez e açúcar em equilíbrio, polpa fresca e congelada sem perder sabor. Manga, maracujá, cupuaçu, cajá e mais, com cor e perfume de fruta de verdade em cada saquinho.",
    "autor": "Théo Livreiro",
    "formato": "EPUB + PDF",
    "capa": "capas/geladinhos-de-frutas-brasileiras.svg",
@@ -2363,7 +2412,8 @@
     "PDF",
     "Brinde surpresa: Geladinho Studio em versão offline para usar sem internet."
    ],
-   "codigo": "GEL-0050-Z"
+   "codigo": "GEL-0050-Z",
+   "gancho": "Fruta boa virando geladinho sem gosto é dinheiro jogado fora. Escolha e preparo da fruta brasileira, acidez e açúcar em equilíbrio, polpa fresca e congelada sem perder sabor. Manga, maracujá, cupuaçu, cajá e mais, com cor e perfume de fruta de verdade em cada saquinho."
   },
   {
    "id": "a-ciencia-da-cremosidade",
@@ -2373,7 +2423,7 @@
    "paginas": 31,
    "pagbank": "https://pag.ae/82usNB-CM",
    "sinonimos": "cremosidade textura cristais gelo liga neutra formula geladinho cremoso biblioteca geladinho livro 5 tms-0051-f tms0051f",
-   "descricao": "Por que um geladinho fica cremoso e outro vira gelo: cristais de gelo, açúcar e ponto de congelamento, gordura, proteínas e sólidos totais, liga neutra e estabilizantes, emulsão, velocidade de congelamento, fórmula-base em porcentagens, testes em casa e correção de defeitos.",
+   "descricao": "Por que um geladinho fica cremoso e outro vira pedra de gelo? Cristais de gelo, açúcar, gordura, proteína e ponto de congelamento explicados para você ajustar qualquer receita. Pare de copiar fórmula e comece a criar a sua, com textura de sorvete e custo sob controle.",
    "autor": "Théo Livreiro",
    "formato": "EPUB + PDF",
    "capa": "capas/a-ciencia-da-cremosidade.svg",
@@ -2400,7 +2450,8 @@
     "PDF",
     "Brinde surpresa: Geladinho Studio em versão offline para usar sem internet."
    ],
-   "codigo": "GEL-0051-F"
+   "codigo": "GEL-0051-F",
+   "gancho": "Por que um geladinho fica cremoso e outro vira pedra de gelo? Cristais de gelo, açúcar, gordura, proteína e ponto de congelamento explicados para você ajustar qualquer receita. Pare de copiar fórmula e comece a criar a sua, com textura de sorvete e custo sob controle."
   },
   {
    "id": "decoracao-embalagens-e-apresentacao",
@@ -2410,7 +2461,7 @@
    "paginas": 33,
    "pagbank": "https://pag.ae/82usNB-CM",
    "sinonimos": "decoracao embalagem etiqueta apresentacao saquinho geladinho gourmet vender biblioteca geladinho livro 6 tms-0052-l tms0052l",
-   "descricao": "A aparência que vende: saquinhos, envase limpo e fechamento, etiquetas, identidade visual simples, cores, decoração dentro do saquinho, embalagens especiais e kits para presente, expositores, fotografia com celular, festas temáticas e valorização do preço.",
+   "descricao": "Geladinho gostoso em saquinho mal fechado e sem etiqueta não passa confiança nem sustenta preço. Envase limpo, fechamento, etiquetas, identidade visual simples, cores e decoração dentro do saquinho. Aparência profissional que faz o cliente escolher o seu no meio de dez concorrentes.",
    "autor": "Théo Livreiro",
    "formato": "EPUB + PDF",
    "capa": "capas/decoracao-embalagens-e-apresentacao.svg",
@@ -2437,7 +2488,8 @@
     "PDF",
     "Brinde surpresa: Geladinho Studio em versão offline para usar sem internet."
    ],
-   "codigo": "GEL-0052-L"
+   "codigo": "GEL-0052-L",
+   "gancho": "Geladinho gostoso em saquinho mal fechado e sem etiqueta não passa confiança nem sustenta preço. Envase limpo, fechamento, etiquetas, identidade visual simples, cores e decoração dentro do saquinho. Aparência profissional que faz o cliente escolher o seu no meio de dez concorrentes."
   },
   {
    "id": "como-vender-geladinho-e-ter-lucro",
@@ -2447,7 +2499,7 @@
    "paginas": 40,
    "pagbank": "https://pag.ae/82usNB-CM",
    "sinonimos": "vender geladinho lucro preco custo cardapio whatsapp renda sacole biblioteca geladinho livro 7 tms-0053-r tms0053r",
-   "descricao": "Manual prático para transformar geladinho caseiro em renda: investimento inicial, custo por unidade, preço e margem, cardápio, venda em condomínio, trabalho, rua, WhatsApp e estabelecimentos, promoções, fidelização e controle do dinheiro, com plano de 30 dias.",
+   "descricao": "Vender geladinho e não ver lucro é sinal de preço errado, não de produto ruim. Investimento inicial, custo por unidade, preço, margem, cardápio e venda no bairro, escola e WhatsApp. Manual prático para transformar freezer de casa em renda de verdade, sem achismo.",
    "autor": "Théo Livreiro",
    "formato": "EPUB + PDF",
    "capa": "capas/como-vender-geladinho-e-ter-lucro.svg",
@@ -2478,7 +2530,8 @@
     "PDF",
     "Brinde surpresa: Geladinho Studio em versão offline para usar sem internet."
    ],
-   "codigo": "GEL-0053-R"
+   "codigo": "GEL-0053-R",
+   "gancho": "Vender geladinho e não ver lucro é sinal de preço errado, não de produto ruim. Investimento inicial, custo por unidade, preço, margem, cardápio e venda no bairro, escola e WhatsApp. Manual prático para transformar freezer de casa em renda de verdade, sem achismo."
   },
   {
    "id": "producao-profissional-e-conservacao",
@@ -2488,7 +2541,7 @@
    "paginas": 37,
    "pagbank": "https://pag.ae/82usNB-CM",
    "sinonimos": "producao profissional conservacao higiene lotes freezer rotulagem geladinho biblioteca geladinho livro 8 tms-0054-x tms0054x",
-   "descricao": "Manual de produção profissional de geladinho: higiene, boas práticas, ficha técnica, produção por lotes, envase, congelamento e cadeia do frio, organização do freezer, rotulagem e rastreabilidade, estoque, transporte, alergênicos e controle de qualidade.",
+   "descricao": "Produção cresceu e virou bagunça, perda e medo de fiscalização? Higiene, boas práticas, ficha técnica, lotes, envase, congelamento e validade com processo validado. Organize a produção como profissional, reduza desperdício e venda com segurança para você e para o cliente.",
    "autor": "Théo Livreiro",
    "formato": "EPUB + PDF",
    "capa": "capas/producao-profissional-e-conservacao.svg",
@@ -2519,7 +2572,8 @@
     "PDF",
     "Brinde surpresa: Geladinho Studio em versão offline para usar sem internet."
    ],
-   "codigo": "GEL-0054-X"
+   "codigo": "GEL-0054-X",
+   "gancho": "Produção cresceu e virou bagunça, perda e medo de fiscalização? Higiene, boas práticas, ficha técnica, lotes, envase, congelamento e validade com processo validado. Organize a produção como profissional, reduza desperdício e venda com segurança para você e para o cliente."
   },
   {
    "id": "festas-eventos-e-pequena-fabrica",
@@ -2529,7 +2583,7 @@
    "paginas": 40,
    "pagbank": "https://pag.ae/82usNB-CM",
    "sinonimos": "festas eventos encomendas orcamento pequena fabrica geladinho atacado biblioteca geladinho livro 9 tms-0055-d tms0055d",
-   "descricao": "Guia para vender geladinho em festas infantis, casamentos e eventos corporativos, montar orçamentos e propostas, calcular quantidade por convidado, organizar encomendas grandes e dar os primeiros passos rumo a uma pequena fábrica com layout, equipamentos, equipe, atacado e formalização.",
+   "descricao": "Encomenda grande de festa assusta quem nunca calculou quantidade, custo e prazo. Venda para festa infantil, casamento e empresa com orçamento, proposta e produção planejada — até montar sua pequena fábrica. O passo de quem quer sair do avulso e fechar pedido que paga o mês.",
    "autor": "Théo Livreiro",
    "formato": "EPUB + PDF",
    "capa": "capas/festas-eventos-e-pequena-fabrica.svg",
@@ -2561,7 +2615,8 @@
     "PDF",
     "Brinde surpresa: Geladinho Studio em versão offline para usar sem internet."
    ],
-   "codigo": "GEL-0055-D"
+   "codigo": "GEL-0055-D",
+   "gancho": "Encomenda grande de festa assusta quem nunca calculou quantidade, custo e prazo. Venda para festa infantil, casamento e empresa com orçamento, proposta e produção planejada — até montar sua pequena fábrica. O passo de quem quer sair do avulso e fechar pedido que paga o mês."
   },
   {
    "id": "colecao-biblioteca-geladinho",
@@ -2572,13 +2627,14 @@
    "paginas": 454,
    "pagbank": "https://pag.ae/82uCS8Ab9",
    "sinonimos": "biblioteca geladinho colecao sacole chup-chup dindin gourmet receitas vender tms-0056-j tms0056j",
-   "descricao": "Os 9 livros da Biblioteca do Geladinho em EPUB + PDF + brinde surpresa (Geladinho Studio offline), 136 capítulos e 454 páginas.",
+   "descricao": "Livro solto de geladinho ensina receita, mas não ensina cremosidade, custo, validade nem venda. Os 9 livros completos, 136 capítulos e 454 páginas, vão da primeira base à pequena fábrica, com brinde surpresa. A biblioteca inteira do geladinho brasileiro em até 3x, para dominar o negócio no calor.",
    "autor": "Théo Livreiro",
    "formato": "EPUB + PDF",
    "capa": "capas/o-grande-manual-do-geladinho.svg",
    "pagina": "livros/colecao-biblioteca-geladinho.html",
    "whatsapp": "https://wa.me/5511952542030",
-   "codigo": "GEL-0056-J"
+   "codigo": "GEL-0056-J",
+   "gancho": "Livro solto de geladinho ensina receita, mas não ensina cremosidade, custo, validade nem venda. Os 9 livros completos, 136 capítulos e 454 páginas, vão da primeira base à pequena fábrica, com brinde surpresa. A biblioteca inteira do geladinho brasileiro em até 3x, para dominar o negócio no calor."
   },
   {
    "id": "arroz-sem-segredos",
@@ -2588,7 +2644,7 @@
    "paginas": 28,
    "pagbank": "https://pag.ae/82usNB-CM",
    "sinonimos": "arroz arroz soltinho, quantidade de água arroz, tipos de arroz, arroz empapado, como fazer arroz tms-0057-p tms0057p",
-   "descricao": "O arroz perfeito que ninguém ensina a fazer. Livro 1 da coleção Arroz Sem Segredos: técnicas e receitas em gramas, rendimento, tempo, ponto, erros e variações, fotos internas e conservação segura. EPUB + PDF + brinde, amostra grátis.",
+   "descricao": "Arroz empapado, duro no meio ou sem graça é o erro que estraga o prato inteiro. O arroz perfeito que ninguém ensina: água certa para cada tipo, descanso, tempero e técnica em gramas. Soltinho todo dia, sem depender de panela elétrica nem de sorte. A base que muda sua cozinha diária.",
    "autor": "Théo Livreiro",
    "formato": "EPUB + PDF",
    "capa": "capas/arroz-sem-segredos.svg",
@@ -2613,7 +2669,8 @@
     "Capítulo 11 — Erros comuns e como resgatar a panela",
     "Capítulo 12 — Conservação, sobras e segurança alimentar"
    ],
-   "recebe": "EPUB + PDF + brinde surpresa (Arroz Studio offline)"
+   "recebe": "EPUB + PDF + brinde surpresa (Arroz Studio offline)",
+   "gancho": "Arroz empapado, duro no meio ou sem graça é o erro que estraga o prato inteiro. O arroz perfeito que ninguém ensina: água certa para cada tipo, descanso, tempero e técnica em gramas. Soltinho todo dia, sem depender de panela elétrica nem de sorte. A base que muda sua cozinha diária."
   },
   {
    "id": "receitas-brasileiras-de-arroz",
@@ -2623,7 +2680,7 @@
    "paginas": 31,
    "pagbank": "https://pag.ae/82usNB-CM",
    "sinonimos": "arroz galinhada, arroz carreteiro, baiao de dois, arroz de forno, receitas arroz brasileiro tms-0058-v tms0058v",
-   "descricao": "Do soltinho à galinhada, carreteiro e baião de dois. Livro 2 da coleção Arroz Sem Segredos: técnicas e receitas em gramas, rendimento, tempo, ponto, erros e variações, fotos internas e conservação segura. EPUB + PDF + brinde, amostra grátis.",
+   "descricao": "Arroz branco todo dia cansa a família e sobra na panela. Do soltinho à galinhada, carreteiro e baião de dois: receitas brasileiras com técnica, rendimento e tempero de verdade. Transforme o acompanhamento em prato principal que todo mundo repete — e aproveite o que já tem em casa.",
    "autor": "Théo Livreiro",
    "formato": "EPUB + PDF",
    "capa": "capas/receitas-brasileiras-de-arroz.svg",
@@ -2649,7 +2706,8 @@
     "Capítulo 11 — Arroz de festa e de forno",
     "Capítulo 12 — Sobras que viram prato novo e doces de arroz"
    ],
-   "recebe": "EPUB + PDF + brinde surpresa (Arroz Studio offline)"
+   "recebe": "EPUB + PDF + brinde surpresa (Arroz Studio offline)",
+   "gancho": "Arroz branco todo dia cansa a família e sobra na panela. Do soltinho à galinhada, carreteiro e baião de dois: receitas brasileiras com técnica, rendimento e tempero de verdade. Transforme o acompanhamento em prato principal que todo mundo repete — e aproveite o que já tem em casa."
   },
   {
    "id": "arroz-pelo-mundo",
@@ -2659,7 +2717,7 @@
    "paginas": 30,
    "pagbank": "https://pag.ae/82usNB-CM",
    "sinonimos": "arroz arroz frito, sushi, biryani, paella, risoto, jollof, arroz internacional tms-0059-b tms0059b",
-   "descricao": "Técnicas e tradições do Japão à Espanha. Livro 3 da coleção Arroz Sem Segredos: técnicas e receitas em gramas, rendimento, tempo, ponto, erros e variações, fotos internas e conservação segura. EPUB + PDF + brinde, amostra grátis.",
+   "descricao": "Sushi que desmonta, risoto sem cremosidade e paella sem crosta têm o mesmo motivo: técnica errada para cada grão. Do Japão à Espanha, tradições e métodos explicados para a cozinha brasileira, com medidas em gramas. Viaje pelo mundo sem sair da panela e impressione sem gastar com restaurante.",
    "autor": "Théo Livreiro",
    "formato": "EPUB + PDF",
    "capa": "capas/arroz-pelo-mundo.svg",
@@ -2685,7 +2743,8 @@
     "Capítulo 11 — Américas: encontros no prato",
     "Capítulo 12 — Brasil, doces e o que fica da viagem"
    ],
-   "recebe": "EPUB + PDF + brinde surpresa (Arroz Studio offline)"
+   "recebe": "EPUB + PDF + brinde surpresa (Arroz Studio offline)",
+   "gancho": "Sushi que desmonta, risoto sem cremosidade e paella sem crosta têm o mesmo motivo: técnica errada para cada grão. Do Japão à Espanha, tradições e métodos explicados para a cozinha brasileira, com medidas em gramas. Viaje pelo mundo sem sair da panela e impressione sem gastar com restaurante."
   },
   {
    "id": "arroz-rapido-economico-sem-desperdicio",
@@ -2695,7 +2754,7 @@
    "paginas": 29,
    "pagbank": "https://pag.ae/82usNB-CM",
    "sinonimos": "arroz marmita arroz, congelar arroz, validade arroz cozido, arroz economico, aproveitamento tms-0060-h tms0060h",
-   "descricao": "Marmitas, congelamento e aproveitamento seguro. Livro 4 da coleção Arroz Sem Segredos: técnicas e receitas em gramas, rendimento, tempo, ponto, erros e variações, fotos internas e conservação segura. EPUB + PDF + brinde, amostra grátis.",
+   "descricao": "Arroz sobrando, marmita sem graça e comida jogada fora pesam no bolso todo mês. Marmitas, congelamento seguro e aproveitamento inteligente com técnica e validade certa. Coma bem a semana inteira gastando menos tempo e menos dinheiro, sem risco para a saúde.",
    "autor": "Théo Livreiro",
    "formato": "EPUB + PDF",
    "capa": "capas/arroz-rapido-economico-sem-desperdicio.svg",
@@ -2721,7 +2780,8 @@
     "Capítulo 11 — Sete dias de marmita",
     "Capítulo 12 — Desperdício zero na prática"
    ],
-   "recebe": "EPUB + PDF + brinde surpresa (Arroz Studio offline)"
+   "recebe": "EPUB + PDF + brinde surpresa (Arroz Studio offline)",
+   "gancho": "Arroz sobrando, marmita sem graça e comida jogada fora pesam no bolso todo mês. Marmitas, congelamento seguro e aproveitamento inteligente com técnica e validade certa. Coma bem a semana inteira gastando menos tempo e menos dinheiro, sem risco para a saúde."
   },
   {
    "id": "risotos-paellas-e-arrozes-especiais",
@@ -2731,7 +2791,7 @@
    "paginas": 38,
    "pagbank": "https://pag.ae/82usNB-CM",
    "sinonimos": "arroz risoto cremoso, paella frutos do mar, socarrat, arroz negro, arroz especial tms-0061-n tms0061n",
-   "descricao": "Cremosidade, crosta e apresentação de restaurante. Livro 5 da coleção Arroz Sem Segredos: técnicas e receitas em gramas, rendimento, tempo, ponto, erros e variações, fotos internas e conservação segura. EPUB + PDF + brinde, amostra grátis.",
+   "descricao": "Risoto aguado, paella sem socarrat e arroz especial com cara de comum decepcionam em dia de visita. Cremosidade, crosta e apresentação de restaurante com técnica passo a passo e medidas em gramas. O prato de ocasião especial que você faz em casa e cobra como experiência.",
    "autor": "Théo Livreiro",
    "formato": "EPUB + PDF",
    "capa": "capas/risotos-paellas-e-arrozes-especiais.svg",
@@ -2757,7 +2817,8 @@
     "Capítulo 12 — Erros, resgates, quantidades e serviço",
     "Ficha do livro"
    ],
-   "recebe": "EPUB + PDF + brinde surpresa (Arroz Studio offline)"
+   "recebe": "EPUB + PDF + brinde surpresa (Arroz Studio offline)",
+   "gancho": "Risoto aguado, paella sem socarrat e arroz especial com cara de comum decepcionam em dia de visita. Cremosidade, crosta e apresentação de restaurante com técnica passo a passo e medidas em gramas. O prato de ocasião especial que você faz em casa e cobra como experiência."
   },
   {
    "id": "arroz-doce-sobras-e-negocio",
@@ -2767,7 +2828,7 @@
    "paginas": 33,
    "pagbank": "https://pag.ae/82usNB-CM",
    "sinonimos": "arroz arroz doce cremoso, bolinho de arroz, vender marmita, custo marmita, precificacao tms-0062-t tms0062t",
-   "descricao": "Doces, bolinhos e marmitas para vender. Livro 6 da coleção Arroz Sem Segredos: técnicas e receitas em gramas, rendimento, tempo, ponto, erros e variações, fotos internas e conservação segura. EPUB + PDF + brinde, amostra grátis.",
+   "descricao": "Sobra de arroz virando lixo é lucro escapando da sua cozinha. Arroz doce cremoso, bolinhos, sobras bem aproveitadas e marmitas para vender, com custo e conservação certos. Transforme o que sobra em sobremesa, lanche e até renda extra, sem desperdício.",
    "autor": "Théo Livreiro",
    "formato": "EPUB + PDF",
    "capa": "capas/arroz-doce-sobras-e-negocio.svg",
@@ -2793,7 +2854,8 @@
     "Capítulo 12 — Operação, encomendas e plano de 30 dias",
     "Ficha do livro"
    ],
-   "recebe": "EPUB + PDF + brinde surpresa (Arroz Studio offline)"
+   "recebe": "EPUB + PDF + brinde surpresa (Arroz Studio offline)",
+   "gancho": "Sobra de arroz virando lixo é lucro escapando da sua cozinha. Arroz doce cremoso, bolinhos, sobras bem aproveitadas e marmitas para vender, com custo e conservação certos. Transforme o que sobra em sobremesa, lanche e até renda extra, sem desperdício."
   },
   {
    "id": "colecao-arroz-sem-segredos",
@@ -2804,13 +2866,14 @@
    "paginas": 189,
    "pagbank": "https://pag.ae/82uCS8Ab9",
    "sinonimos": "arroz colecao receitas risoto paella marmita tms-0063-z",
-   "descricao": "Os 6 livros, 189 páginas, EPUB + PDF + brinde.",
+   "descricao": "Arroz é o alimento que você mais faz na vida — e o que mais erra sem perceber. Os 6 livros completos, 189 páginas, cobrem técnica, Brasil, mundo, economia, especiais e negócio, em EPUB + PDF + brinde. Domine o grão de uma vez, em até 3x, e nunca mais sirva arroz empapado.",
    "autor": "Théo Livreiro",
    "formato": "EPUB + PDF",
    "capa": "capas/arroz-sem-segredos.svg",
    "pagina": "livros/colecao-arroz-sem-segredos.html",
    "whatsapp": "https://wa.me/5511952542030",
-   "codigo": "ARZ-0063-Z"
+   "codigo": "ARZ-0063-Z",
+   "gancho": "Arroz é o alimento que você mais faz na vida — e o que mais erra sem perceber. Os 6 livros completos, 189 páginas, cobrem técnica, Brasil, mundo, economia, especiais e negócio, em EPUB + PDF + brinde. Domine o grão de uma vez, em até 3x, e nunca mais sirva arroz empapado."
   }
  ]
 }
