@@ -9,7 +9,7 @@
       "preco": 19.9,
       "paginas": 41,
       "pagbank": "https://pag.ae/82usNB-CM",
-      "sinonimos": "doce chocolate leite condensado festa enrolar vender confeitaria sobremesa",
+      "sinonimos": "doce chocolate leite condensado festa enrolar vender confeitaria sobremesa tms-0001-g tms0001g",
       "descricao": "48 receitas de brigadeiro e doces de leite condensado, com o ponto certo para cobertura, colher, recheio e enrolar.",
       "autor": "Teodoro Machado da Silva",
       "formato": "EPUB + PDF",
@@ -115,7 +115,8 @@
         "EPUB",
         "PDF",
         "Brinde surpresa: Calculadora de Brigadeiros + Brigadeiro Studio em versão offline para usar sem internet."
-      ]
+      ],
+      "codigo": "TMS-0001-G"
     },
     {
       "id": "ovo-sem-misterio",
@@ -124,7 +125,7 @@
       "preco": 19.9,
       "paginas": 33,
       "pagbank": "https://pag.ae/82usP8CHM",
-      "sinonimos": "omelete maionese clara neve gema cafe manha quiche receita facil",
+      "sinonimos": "omelete maionese clara neve gema cafe manha quiche receita facil tms-0002-m tms0002m",
       "descricao": "48 receitas com ovo: gema mole, clara em neve, omeletes, quiche e maionese sem talhar.",
       "autor": "Teodoro Machado da Silva",
       "formato": "EPUB + PDF",
@@ -199,7 +200,8 @@
         "EPUB",
         "PDF",
         "Brinde surpresa: tabela rápida dos pontos da gema e checklist de segurança do ovo, em arquivo para guardar no celular."
-      ]
+      ],
+      "codigo": "TMS-0002-M"
     },
     {
       "id": "sabores-da-bolivia",
@@ -208,7 +210,7 @@
       "preco": 19.9,
       "paginas": 47,
       "pagbank": "https://pag.ae/82usPUGCQ",
-      "sinonimos": "boliviana saltena sopa mani pique macho silpancho majadito andina comida",
+      "sinonimos": "boliviana saltena sopa mani pique macho silpancho majadito andina comida tms-0003-s tms0003s",
       "descricao": "40 receitas tradicionais bolivianas em português: salteña, sopa de maní, pique macho, silpancho e majadito.",
       "autor": "Teodoro Machado da Silva",
       "formato": "EPUB + PDF",
@@ -270,7 +272,8 @@
         "EPUB",
         "PDF",
         "Brinde surpresa: glossário de ingredientes bolivianos e substituições no Brasil, em arquivo para guardar no celular."
-      ]
+      ],
+      "codigo": "TMS-0003-S"
     },
     {
       "id": "ilusoes-de-otica",
@@ -279,7 +282,7 @@
       "preco": 14.9,
       "paginas": 52,
       "pagbank": "https://pag.ae/82usRqCb9",
-      "sinonimos": "olho cerebro visao truque desenho lua cor linha ciencia curiosidade",
+      "sinonimos": "olho cerebro visao truque desenho lua cor linha ciencia curiosidade tms-0004-y tms0004y",
       "descricao": "24 capítulos curtos sobre ilusões clássicas, cores, linhas e por que o cérebro enxerga o que não está lá.",
       "autor": "Teodoro Machado da Silva",
       "formato": "EPUB + PDF",
@@ -344,7 +347,8 @@
         "EPUB",
         "PDF",
         "Brinde surpresa: cartões de truques visuais para mostrar para a família, em arquivo para guardar no celular."
-      ]
+      ],
+      "codigo": "TMS-0004-Y"
     },
     {
       "id": "lugares-estranhos-do-planeta",
@@ -353,7 +357,7 @@
       "preco": 14.9,
       "paginas": 53,
       "pagbank": "https://pag.ae/82usUg49r",
-      "sinonimos": "viagem mundo pripyat lago salar deserto cidade fantasma curiosidade planeta",
+      "sinonimos": "viagem mundo pripyat lago salar deserto cidade fantasma curiosidade planeta tms-0005-e tms0005e",
       "descricao": "24 lugares reais que parecem inventados, da cidade esvaziada ao lago vermelho e à igreja na mina de sal.",
       "autor": "Teodoro Machado da Silva",
       "formato": "EPUB + PDF",
@@ -395,7 +399,8 @@
         "EPUB",
         "PDF",
         "Brinde surpresa: checklist dos 24 lugares para marcar os que você já conhecia, em arquivo para guardar no celular."
-      ]
+      ],
+      "codigo": "TMS-0005-E"
     },
     {
       "id": "quem-nao-sabe-se-lasca",
@@ -404,7 +409,7 @@
       "preco": 19.9,
       "paginas": 79,
       "pagbank": "https://pag.ae/82usS6exQ",
-      "sinonimos": "trabalho direitos salario clt contrato ferias fgts demissao chefe emprego",
+      "sinonimos": "trabalho direitos salario clt contrato ferias fgts demissao chefe emprego tms-0006-k tms0006k",
       "descricao": "Direitos no trabalho em linguagem simples: salário, contrato, férias, FGTS e o que assinar sem cair em armadilha.",
       "autor": "Teodoro Machado da Silva",
       "formato": "EPUB + PDF",
@@ -580,7 +585,8 @@
         "EPUB",
         "PDF",
         "Brinde surpresa: checklist de documentos e registros que protegem o trabalhador, em arquivo para guardar no celular."
-      ]
+      ],
+      "codigo": "TMS-0006-K"
     },
     {
       "id": "o-grande-livro-do-brigadeiro",
@@ -589,7 +595,7 @@
       "preco": 19.9,
       "paginas": 28,
       "pagbank": "https://pag.ae/82usNB-CM",
-      "sinonimos": "historia origem ingredientes leite condensado cacau ponto enrolar tradicional beijinho casadinho tecnica base",
+      "sinonimos": "historia origem ingredientes leite condensado cacau ponto enrolar tradicional beijinho casadinho tecnica base tms-0007-q tms0007q",
       "descricao": "A história do brigadeiro, o papel de cada ingrediente, a panela, o fogo e o ponto exato para colher, enrolar e rechear, com os clássicos de festa e os primeiros gourmet.",
       "autor": "Teodoro Machado da Silva",
       "formato": "EPUB + PDF",
@@ -630,7 +636,8 @@
         "EPUB",
         "PDF",
         "Brinde surpresa: Calculadora de Brigadeiros + Brigadeiro Studio em versão offline para usar sem internet."
-      ]
+      ],
+      "codigo": "TMS-0007-Q"
     },
     {
       "id": "brigadeiros-de-luxo",
@@ -639,7 +646,7 @@
       "preco": 19.9,
       "paginas": 28,
       "pagbank": "https://pag.ae/82usNB-CM",
-      "sinonimos": "luxo gourmet confeito granulado belga ouro prata castanha pistache acabamento cobertura decoracao vitrine",
+      "sinonimos": "luxo gourmet confeito granulado belga ouro prata castanha pistache acabamento cobertura decoracao vitrine tms-0008-w tms0008w",
       "descricao": "Granulado nobre, raspas, castanhas, ouro e prata comestíveis, brilhos e texturas: o acabamento que transforma um brigadeiro comum em doce de vitrine.",
       "autor": "Teodoro Machado da Silva",
       "formato": "EPUB + PDF",
@@ -672,7 +679,8 @@
         "EPUB",
         "PDF",
         "Brinde surpresa: Calculadora de Brigadeiros + Brigadeiro Studio em versão offline para usar sem internet."
-      ]
+      ],
+      "codigo": "TMS-0008-W"
     },
     {
       "id": "a-oficina-do-brigadeiro",
@@ -681,7 +689,7 @@
       "preco": 19.9,
       "paginas": 28,
       "pagbank": "https://pag.ae/82usNB-CM",
-      "sinonimos": "utensilios panela balanca bancada producao equipamentos cozinha profissional organizar encomenda",
+      "sinonimos": "utensilios panela balanca bancada producao equipamentos cozinha profissional organizar encomenda tms-0009-c tms0009c",
       "descricao": "Panelas, espátulas, balança, bancada de enrolar e linha de produção em casa: montar sua oficina gastando pouco e produzir com padrão.",
       "autor": "Teodoro Machado da Silva",
       "formato": "EPUB + PDF",
@@ -725,7 +733,8 @@
         "EPUB",
         "PDF",
         "Brinde surpresa: Calculadora de Brigadeiros + Brigadeiro Studio em versão offline para usar sem internet."
-      ]
+      ],
+      "codigo": "TMS-0009-C"
     },
     {
       "id": "a-arte-de-apresentar-brigadeiros",
@@ -734,7 +743,7 @@
       "preco": 19.9,
       "paginas": 24,
       "pagbank": "https://pag.ae/82usNB-CM",
-      "sinonimos": "forminha embalagem caixa presente transporte mesa doces apresentacao lembrancinha paleta cor",
+      "sinonimos": "forminha embalagem caixa presente transporte mesa doces apresentacao lembrancinha paleta cor tms-0010-f tms0010f",
       "descricao": "Forminha certa para cada tamanho, cores que combinam, caixas de presente, transporte sem amassar e mesa de doces harmoniosa: apresentação que muda o preço.",
       "autor": "Teodoro Machado da Silva",
       "formato": "EPUB + PDF",
@@ -774,7 +783,8 @@
         "EPUB",
         "PDF",
         "Brinde surpresa: Calculadora de Brigadeiros + Brigadeiro Studio em versão offline para usar sem internet."
-      ]
+      ],
+      "codigo": "TMS-0010-F"
     },
     {
       "id": "conservacao-e-validade-do-brigadeiro",
@@ -783,7 +793,7 @@
       "preco": 19.9,
       "paginas": 24,
       "pagbank": "https://pag.ae/82usNB-CM",
-      "sinonimos": "validade conservar geladeira congelar armazenamento higiene seguranca alimentar prazo estragar",
+      "sinonimos": "validade conservar geladeira congelar armazenamento higiene seguranca alimentar prazo estragar tms-0011-l tms0011l",
       "descricao": "Validade sem número mágico: resfriamento, geladeira, congelamento, etiquetas e sinais de deterioração, com higiene e segurança para quem vende.",
       "autor": "Teodoro Machado da Silva",
       "formato": "EPUB + PDF",
@@ -819,7 +829,8 @@
         "EPUB",
         "PDF",
         "Brinde surpresa: Calculadora de Brigadeiros + Brigadeiro Studio em versão offline para usar sem internet."
-      ]
+      ],
+      "codigo": "TMS-0011-L"
     },
     {
       "id": "brigadeiro-da-cozinha-ao-negocio",
@@ -828,7 +839,7 @@
       "preco": 19.9,
       "paginas": 24,
       "pagbank": "https://pag.ae/82usNB-CM",
-      "sinonimos": "negocio vender preco custo lucro encomenda precificacao divulgacao instagram renda confeitaria",
+      "sinonimos": "negocio vender preco custo lucro encomenda precificacao divulgacao instagram renda confeitaria tms-0012-r tms0012r",
       "descricao": "Custo real, custos invisíveis, preço sem achismo, cardápio enxuto, encomendas organizadas e divulgação com o celular para transformar receita em renda.",
       "autor": "Teodoro Machado da Silva",
       "formato": "EPUB + PDF",
@@ -862,7 +873,8 @@
         "EPUB",
         "PDF",
         "Brinde surpresa: Calculadora de Brigadeiros + Brigadeiro Studio em versão offline para usar sem internet."
-      ]
+      ],
+      "codigo": "TMS-0012-R"
     },
     {
       "id": "sabores-de-brigadeiro",
@@ -871,7 +883,7 @@
       "preco": 19.9,
       "paginas": 42,
       "pagbank": "https://pag.ae/82usNB-CM",
-      "sinonimos": "receitas sabores gourmet pistache maracuja morango churros caramelo cafe limao nutella pacoca",
+      "sinonimos": "receitas sabores gourmet pistache maracuja morango churros caramelo cafe limao nutella pacoca tms-0013-x tms0013x",
       "descricao": "Vinte sabores gourmet com medidas e ponto: pistache, maracujá, morango, churros, caramelo salgado, café, limão e mais, sobre uma base perfeita.",
       "autor": "Teodoro Machado da Silva",
       "formato": "EPUB + PDF",
@@ -928,7 +940,8 @@
         "EPUB",
         "PDF",
         "Brinde surpresa: Calculadora de Brigadeiros + Brigadeiro Studio em versão offline para usar sem internet."
-      ]
+      ],
+      "codigo": "TMS-0013-X"
     },
     {
       "id": "brigadeiro-para-festas-e-eventos",
@@ -937,7 +950,7 @@
       "preco": 19.9,
       "paginas": 46,
       "pagbank": "https://pag.ae/82usNB-CM",
-      "sinonimos": "festa casamento aniversario batizado formatura corporativo quantidade convidados evento lembrancinha",
+      "sinonimos": "festa casamento aniversario batizado formatura corporativo quantidade convidados evento lembrancinha tms-0014-d tms0014d",
       "descricao": "Quantidades por pessoa para cada tipo de festa, mesa de doces, lembrancinhas, cronograma de produção, transporte e orçamento sem imprevisto.",
       "autor": "Teodoro Machado da Silva",
       "formato": "EPUB + PDF",
@@ -1012,7 +1025,8 @@
         "EPUB",
         "PDF",
         "Brinde surpresa: Calculadora de Brigadeiros + Brigadeiro Studio em versão offline para usar sem internet."
-      ]
+      ],
+      "codigo": "TMS-0014-D"
     },
     {
       "id": "ciencia-e-arte-do-brigadeiro",
@@ -1021,7 +1035,7 @@
       "preco": 19.9,
       "paginas": 51,
       "pagbank": "https://pag.ae/82usNB-CM",
-      "sinonimos": "ciencia cristalizado acucar emulsao textura pintura decoracao artistico laboratorio defeito",
+      "sinonimos": "ciencia cristalizado acucar emulsao textura pintura decoracao artistico laboratorio defeito tms-0015-j tms0015j",
       "descricao": "O que acontece dentro da panela: açúcar e cristalização, gordura e emulsão, textura e ponto, cor, formatos e decoração artística com testes em casa.",
       "autor": "Teodoro Machado da Silva",
       "formato": "EPUB + PDF",
@@ -1103,7 +1117,8 @@
         "EPUB",
         "PDF",
         "Brinde surpresa: Calculadora de Brigadeiros + Brigadeiro Studio em versão offline para usar sem internet."
-      ]
+      ],
+      "codigo": "TMS-0015-J"
     },
     {
       "id": "colecao-brigadeiro",
@@ -1113,13 +1128,14 @@
       "parcelas": "até 3x",
       "paginas": 295,
       "pagbank": "https://pag.ae/82uvL1b-r",
-      "sinonimos": "colecao pacote 9 livros brigadeiro completo",
+      "sinonimos": "colecao pacote 9 livros brigadeiro completo tms-0016-p tms0016p",
       "descricao": "Os 9 livros da Coleção Brigadeiro em EPUB + PDF.",
       "autor": "Teodoro Machado da Silva",
       "formato": "EPUB + PDF",
       "capa": "capas/o-grande-livro-do-brigadeiro.svg",
       "pagina": "livros/colecao-brigadeiro.html",
-      "whatsapp": "https://wa.me/5511952542030"
+      "whatsapp": "https://wa.me/5511952542030",
+      "codigo": "TMS-0016-P"
     },
     {
       "id": "combo-receitas",
@@ -1128,13 +1144,14 @@
       "preco": 39.9,
       "paginas": 121,
       "pagbank": null,
-      "sinonimos": "combo receitas brigadeiro ovo bolivia pacote",
+      "sinonimos": "combo receitas brigadeiro ovo bolivia pacote tms-0017-v tms0017v",
       "descricao": "Brigadeiro sem Segredo + Ovo sem Mistério + Sabores da Bolívia.",
       "autor": "Teodoro Machado da Silva",
       "formato": "EPUB + PDF",
       "capa": "capas/brigadeiro-sem-segredo.svg",
       "pagina": "livros/combo-receitas.html",
-      "whatsapp": "https://wa.me/5511952542030"
+      "whatsapp": "https://wa.me/5511952542030",
+      "codigo": "TMS-0017-V"
     },
     {
       "id": "recheios-e-interiores-do-brigadeiro",
@@ -1143,7 +1160,7 @@
       "preco": 19.9,
       "paginas": 22,
       "pagbank": "https://pag.ae/82usNB-CM",
-      "sinonimos": "brigadeiro recheado recheio ganache caramelo fruta geleia praline crocante vazamento interior centro",
+      "sinonimos": "brigadeiro recheado recheio ganache caramelo fruta geleia praline crocante vazamento interior centro tms-0018-b tms0018b",
       "descricao": "O interior é a promessa escondida do brigadeiro.",
       "autor": "Teodoro Machado da Silva",
       "formato": "EPUB + PDF",
@@ -1215,7 +1232,8 @@
         "Escolha rápida por situação",
         "Checklist antes de embalar",
         "Registro de teste"
-      ]
+      ],
+      "codigo": "TMS-0018-B"
     },
     {
       "id": "decoracao-avancada-de-brigadeiros",
@@ -1224,7 +1242,7 @@
       "preco": 19.9,
       "paginas": 39,
       "pagbank": "https://pag.ae/82usNB-CM",
-      "sinonimos": "decoracao brigadeiro pintura aveludado espelhado aerografo stencil molde flores escultura vitrine casamento",
+      "sinonimos": "decoracao brigadeiro pintura aveludado espelhado aerografo stencil molde flores escultura vitrine casamento tms-0019-h tms0019h",
       "descricao": "Decoração avançada é design antes da técnica.",
       "autor": "Teodoro Machado da Silva",
       "formato": "EPUB + PDF",
@@ -1291,7 +1309,8 @@
         "Tempo realista de aprendizado",
         "Checklist de decoração antes da caixa",
         "Registro de repertório"
-      ]
+      ],
+      "codigo": "TMS-0019-H"
     },
     {
       "id": "ciencia-profissional-do-brigadeiro",
@@ -1300,7 +1319,7 @@
       "preco": 19.9,
       "paginas": 29,
       "pagbank": "https://pag.ae/82usNB-CM",
-      "sinonimos": "ciencia brigadeiro atividade agua cristalizacao emulsao maillard validade qualidade ficha tecnica defeito acucarou",
+      "sinonimos": "ciencia brigadeiro atividade agua cristalizacao emulsao maillard validade qualidade ficha tecnica defeito acucarou tms-0020-k tms0020k",
       "descricao": "Por que o brigadeiro açucara, separa, vaza, murcha ou perde validade? Neste décimo segundo livro da Coleção Brigadeiro, Teodoro Machado da Silva explica a ciência por trás da panela: atividade de água, açúcares e cristalização, reação de Maillard, caramelização, emulsão e gordura, umidade, evaporação, temperatura e ponto, viscosidade e textura, estabilidade, condensação e defeitos de superfície, vida útil, contaminação e segurança do alimento, substitutos sem açúcar, sem lactose e veganos, padronização, ficha técnica e controle de qualidade.",
       "autor": "Teodoro Machado da Silva",
       "formato": "EPUB + PDF",
@@ -1366,7 +1385,8 @@
         "Registros mínimos de produção",
         "Calibração simples",
         "Regra de decisão segura"
-      ]
+      ],
+      "codigo": "TMS-0020-K"
     },
     {
       "id": "brigadeiros-para-ocasioes-especiais",
@@ -1375,7 +1395,7 @@
       "preco": 19.9,
       "paginas": 40,
       "pagbank": "https://pag.ae/82usNB-CM",
-      "sinonimos": "brigadeiro casamento festa aniversario batizado formatura natal pascoa dia maes namorados lembrancinha mesa doces encomenda",
+      "sinonimos": "brigadeiro casamento festa aniversario batizado formatura natal pascoa dia maes namorados lembrancinha mesa doces encomenda tms-0021-q tms0021q",
       "descricao": "Cada ocasião pede um brigadeiro diferente — e quem entende isso nunca fica sem encomenda.",
       "autor": "Teodoro Machado da Silva",
       "formato": "EPUB + PDF",
@@ -1441,7 +1461,8 @@
         "O pós-festa que gera a próxima encomenda",
         "Passo a passo e dicas práticas",
         "Erros para evitar"
-      ]
+      ],
+      "codigo": "TMS-0021-Q"
     },
     {
       "id": "a-experiencia-sensorial-do-brigadeiro",
@@ -1450,7 +1471,7 @@
       "preco": 19.9,
       "paginas": 39,
       "pagbank": "https://pag.ae/82usNB-CM",
-      "sinonimos": "sensorial degustacao cinco sentidos equilibrio sabores ficha degustacao harmonizacao cafe assinatura provar",
+      "sinonimos": "sensorial degustacao cinco sentidos equilibrio sabores ficha degustacao harmonizacao cafe assinatura provar tms-0022-w tms0022w",
       "descricao": "Ninguém come um brigadeiro só com a boca: os olhos julgam a cor, o nariz capta o aroma, os dedos sentem a firmeza, os ouvidos registram o crocante — e só então a língua confirma.",
       "autor": "Teodoro Machado da Silva",
       "formato": "EPUB + PDF",
@@ -1518,7 +1539,8 @@
         "O provador que você se torna",
         "Passo a passo e dicas práticas",
         "Erros para evitar"
-      ]
+      ],
+      "codigo": "TMS-0022-W"
     },
     {
       "id": "novos-sabores-materiais-e-embalagens-do-brigadeiro",
@@ -1527,7 +1549,7 @@
       "preco": 19.9,
       "paginas": 37,
       "pagbank": "https://pag.ae/82usNB-CM",
-      "sinonimos": "novos sabores brigadeiro brulee coracao liquido vegano proteico embalagem caixa visor ferramentas macarico aerografo materiais",
+      "sinonimos": "novos sabores brigadeiro brulee coracao liquido vegano proteico embalagem caixa visor ferramentas macarico aerografo materiais tms-0023-c tms0023c",
       "descricao": "O brigadeiro ganhou coração líquido, casquinha que estala, camadas, marmorizado, brûlée com maçarico, versões veganas e proteicas, caixas rígidas com visor e ferramentas de confeitaria profissional.",
       "autor": "Teodoro Machado da Silva",
       "formato": "EPUB + PDF",
@@ -1589,7 +1611,8 @@
         "Montar a oficina por etapas",
         "Passo a passo e dicas práticas",
         "Erros para evitar"
-      ]
+      ],
+      "codigo": "TMS-0023-C"
     },
     {
       "id": "colecao-brigadeiro-volume-2",
@@ -1599,13 +1622,14 @@
       "parcelas": "até 3x",
       "paginas": 206,
       "pagbank": "https://pag.ae/82uzWmmB9",
-      "sinonimos": "colecao volume 2 pacote 6 livros brigadeiro recheios decoracao ciencia ocasioes sensorial novos sabores embalagens",
+      "sinonimos": "colecao volume 2 pacote 6 livros brigadeiro recheios decoracao ciencia ocasioes sensorial novos sabores embalagens tms-0024-i tms0024i",
       "descricao": "Os 6 livros do Volume 2 da Coleção Brigadeiro (livros 10 a 15) em EPUB + PDF, por R$ 69,90 em até 3x pelo PagBank.",
       "autor": "Teodoro Machado da Silva",
       "formato": "EPUB + PDF",
       "capa": "capas/recheios-e-interiores-do-brigadeiro.svg",
       "pagina": "livros/colecao-brigadeiro-volume-2.html",
-      "whatsapp": "https://wa.me/5511952542030"
+      "whatsapp": "https://wa.me/5511952542030",
+      "codigo": "TMS-0024-I"
     },
     {
       "id": "biblioteca-mateiro-vol1-fogo",
@@ -1614,14 +1638,15 @@
       "preco": 14.9,
       "paginas": 34,
       "pagbank": null,
-      "sinonimos": "fogueira fogo acampamento pederneira isca lenha brasa cozinhar fogao mateiro bushcraft sobrevivencia mata trilha camping fogueira segura lei ambiental",
+      "sinonimos": "fogueira fogo acampamento pederneira isca lenha brasa cozinhar fogao mateiro bushcraft sobrevivencia mata trilha camping fogueira segura lei ambiental tms-0025-o tms0025o",
       "descricao": "Fogo de acampamento sem improviso e sem incêndio: onde o fogo é permitido no Brasil, como preparar isca e lenha, acender com isqueiro, fósforo e pederneira, montar estruturas, cozinhar na brasa gastando pouco e apagar até ficar frio ao toque.",
       "autor": "Teodoro Machado da Silva",
       "formato": "EPUB + PDF + brinde surpresa",
       "capa": "capas/biblioteca-mateiro-vol1-fogo.svg",
       "pagina": "livros/biblioteca-mateiro-vol1-fogo.html",
       "amostra": "amostras/biblioteca-mateiro-vol1-fogo.html",
-      "whatsapp": "https://wa.me/5511952542030?text=Ol%C3%A1%20Teodoro%2C%20quero%20comprar%20o%20ebook%20Bushcraft%20Brasileiro%3A%20Fogo%20%28Biblioteca%20do%20Mateiro%2C%20volume%201%29%20por%20R%24%2014%2C90.%20Pode%20me%20passar%20como%20pagar%3F"
+      "whatsapp": "https://wa.me/5511952542030?text=Ol%C3%A1%20Teodoro%2C%20quero%20comprar%20o%20ebook%20Bushcraft%20Brasileiro%3A%20Fogo%20%28Biblioteca%20do%20Mateiro%2C%20volume%201%29%20por%20R%24%2014%2C90.%20Pode%20me%20passar%20como%20pagar%3F",
+      "codigo": "TMS-0025-O"
     },
     {
       "id": "biblioteca-mateiro-vol2-agua",
@@ -1630,14 +1655,15 @@
       "preco": 14.9,
       "paginas": 34,
       "pagbank": null,
-      "sinonimos": "agua potavel filtrar purificar ferver rio nascente sede desidratacao filtro acampamento trilha mateiro bushcraft sobrevivencia mata",
+      "sinonimos": "agua potavel filtrar purificar ferver rio nascente sede desidratacao filtro acampamento trilha mateiro bushcraft sobrevivencia mata tms-0026-u tms0026u",
       "descricao": "Água no mato sem mito: planejar quanto levar, ler a paisagem brasileira, escolher fonte, coletar sem contaminar, ferver, filtrar e desinfetar do jeito certo, guardar limpa e agir em emergência de desidratação e diarreia.",
       "autor": "Teodoro Machado da Silva",
       "formato": "EPUB + PDF + brinde surpresa",
       "capa": "capas/biblioteca-mateiro-vol2-agua.svg",
       "pagina": "livros/biblioteca-mateiro-vol2-agua.html",
       "amostra": "amostras/biblioteca-mateiro-vol2-agua.html",
-      "whatsapp": "https://wa.me/5511952542030?text=Ol%C3%A1%20Teodoro%2C%20quero%20comprar%20o%20ebook%20Bushcraft%20Brasileiro%3A%20%C3%81gua%20%28Biblioteca%20do%20Mateiro%2C%20volume%202%29%20por%20R%24%2014%2C90.%20Pode%20me%20passar%20como%20pagar%3F"
+      "whatsapp": "https://wa.me/5511952542030?text=Ol%C3%A1%20Teodoro%2C%20quero%20comprar%20o%20ebook%20Bushcraft%20Brasileiro%3A%20%C3%81gua%20%28Biblioteca%20do%20Mateiro%2C%20volume%202%29%20por%20R%24%2014%2C90.%20Pode%20me%20passar%20como%20pagar%3F",
+      "codigo": "TMS-0026-U"
     },
     {
       "id": "biblioteca-mateiro-vol3-alimentos",
@@ -1646,14 +1672,15 @@
       "preco": 14.9,
       "paginas": 34,
       "pagbank": null,
-      "sinonimos": "comida acampamento frutas nativas jabuticaba gabiroba jatoba pequi plantas comestiveis pesca cozinha campo mateiro bushcraft sobrevivencia mata",
+      "sinonimos": "comida acampamento frutas nativas jabuticaba gabiroba jatoba pequi plantas comestiveis pesca cozinha campo mateiro bushcraft sobrevivencia mata tms-0027-a tms0027a",
       "descricao": "Alimentação de acampamento sem intoxicação: comida de casa como base, regra de ouro da identificação, frutas nativas como jabuticaba, gabiroba, jatobá e pequi, perigos de semelhança, pesca legal, higiene na cozinha de campo e conservação sem geladeira.",
       "autor": "Teodoro Machado da Silva",
       "formato": "EPUB + PDF + brinde surpresa",
       "capa": "capas/biblioteca-mateiro-vol3-alimentos.svg",
       "pagina": "livros/biblioteca-mateiro-vol3-alimentos.html",
       "amostra": "amostras/biblioteca-mateiro-vol3-alimentos.html",
-      "whatsapp": "https://wa.me/5511952542030?text=Ol%C3%A1%20Teodoro%2C%20quero%20comprar%20o%20ebook%20Bushcraft%20Brasileiro%3A%20Alimentos%20%28Biblioteca%20do%20Mateiro%2C%20volume%203%29%20por%20R%24%2014%2C90.%20Pode%20me%20passar%20como%20pagar%3F"
+      "whatsapp": "https://wa.me/5511952542030?text=Ol%C3%A1%20Teodoro%2C%20quero%20comprar%20o%20ebook%20Bushcraft%20Brasileiro%3A%20Alimentos%20%28Biblioteca%20do%20Mateiro%2C%20volume%203%29%20por%20R%24%2014%2C90.%20Pode%20me%20passar%20como%20pagar%3F",
+      "codigo": "TMS-0027-A"
     },
     {
       "id": "biblioteca-mateiro-vol4-animais",
@@ -1662,14 +1689,15 @@
       "preco": 14.9,
       "paginas": 35,
       "pagbank": null,
-      "sinonimos": "fauna animais capivara anta tamandua onca serpente cobra carrapato rastros observar natureza mateiro bushcraft sobrevivencia mata",
+      "sinonimos": "fauna animais capivara anta tamandua onca serpente cobra carrapato rastros observar natureza mateiro bushcraft sobrevivencia mata tms-0028-g tms0028g",
       "descricao": "Fauna brasileira sem perturbação e sem acidente: observar com distância, ler rastros, conviver com capivara, anta, tamanduá, queixada e onça, prevenir picada de serpente, carrapato e mosquito e ajudar animal machucado dentro da lei.",
       "autor": "Teodoro Machado da Silva",
       "formato": "EPUB + PDF + brinde surpresa",
       "capa": "capas/biblioteca-mateiro-vol4-animais.svg",
       "pagina": "livros/biblioteca-mateiro-vol4-animais.html",
       "amostra": "amostras/biblioteca-mateiro-vol4-animais.html",
-      "whatsapp": "https://wa.me/5511952542030?text=Ol%C3%A1%20Teodoro%2C%20quero%20comprar%20o%20ebook%20Bushcraft%20Brasileiro%3A%20Animais%20%28Biblioteca%20do%20Mateiro%2C%20volume%204%29%20por%20R%24%2014%2C90.%20Pode%20me%20passar%20como%20pagar%3F"
+      "whatsapp": "https://wa.me/5511952542030?text=Ol%C3%A1%20Teodoro%2C%20quero%20comprar%20o%20ebook%20Bushcraft%20Brasileiro%3A%20Animais%20%28Biblioteca%20do%20Mateiro%2C%20volume%204%29%20por%20R%24%2014%2C90.%20Pode%20me%20passar%20como%20pagar%3F",
+      "codigo": "TMS-0028-G"
     },
     {
       "id": "biblioteca-mateiro-vol5-abrigos",
@@ -1678,14 +1706,15 @@
       "preco": 14.9,
       "paginas": 38,
       "pagbank": null,
-      "sinonimos": "abrigo lona tarp rede dormir cama elevada chuva frio acampamento selvagem barraca mateiro bushcraft sobrevivencia mata",
+      "sinonimos": "abrigo lona tarp rede dormir cama elevada chuva frio acampamento selvagem barraca mateiro bushcraft sobrevivencia mata tms-0029-m tms0029m",
       "descricao": "Como escolher o lugar certo, montar abrigo de lona, dormir em rede ou cama elevada, isolar o corpo do chão frio e passar a noite seco e seguro no Brasil, respeitando a lei e não deixando rastro.",
       "autor": "Teodoro Machado da Silva",
       "formato": "EPUB + PDF + brinde surpresa",
       "capa": "capas/biblioteca-mateiro-vol5-abrigos.svg",
       "pagina": "livros/biblioteca-mateiro-vol5-abrigos.html",
       "amostra": "amostras/biblioteca-mateiro-vol5-abrigos.html",
-      "whatsapp": "https://wa.me/5511952542030?text=Ol%C3%A1%20Teodoro%2C%20quero%20comprar%20o%20ebook%20Abrigos%20na%20Mata%20%28Biblioteca%20do%20Mateiro%2C%20volume%205%29%20por%20R%24%2014%2C90.%20Pode%20me%20passar%20como%20pagar%3F"
+      "whatsapp": "https://wa.me/5511952542030?text=Ol%C3%A1%20Teodoro%2C%20quero%20comprar%20o%20ebook%20Abrigos%20na%20Mata%20%28Biblioteca%20do%20Mateiro%2C%20volume%205%29%20por%20R%24%2014%2C90.%20Pode%20me%20passar%20como%20pagar%3F",
+      "codigo": "TMS-0029-M"
     },
     {
       "id": "biblioteca-mateiro-vol6-orientacao",
@@ -1694,14 +1723,15 @@
       "preco": 14.9,
       "paginas": 34,
       "pagbank": null,
-      "sinonimos": "orientacao bussola mapa azimute cruzeiro do sul perdido trilha navegacao terrestre gps mateiro bushcraft sobrevivencia mata",
+      "sinonimos": "orientacao bussola mapa azimute cruzeiro do sul perdido trilha navegacao terrestre gps mateiro bushcraft sobrevivencia mata tms-0030-p tms0030p",
       "descricao": "Orientação prática para o hemisfério sul: sol do meio-dia ao norte, bússola e azimute, mapa topográfico, Cruzeiro do Sul, neblina, rio como guia e o que fazer ao perceber que está perdido — com celular como apoio, não como única esperança.",
       "autor": "Teodoro Machado da Silva",
       "formato": "EPUB + PDF + brinde surpresa",
       "capa": "capas/biblioteca-mateiro-vol6-orientacao.svg",
       "pagina": "livros/biblioteca-mateiro-vol6-orientacao.html",
       "amostra": "amostras/biblioteca-mateiro-vol6-orientacao.html",
-      "whatsapp": "https://wa.me/5511952542030?text=Ol%C3%A1%20Teodoro%2C%20quero%20comprar%20o%20ebook%20Orienta%C3%A7%C3%A3o%20sem%20se%20Perder%20%28Biblioteca%20do%20Mateiro%2C%20volume%206%29%20por%20R%24%2014%2C90.%20Pode%20me%20passar%20como%20pagar%3F"
+      "whatsapp": "https://wa.me/5511952542030?text=Ol%C3%A1%20Teodoro%2C%20quero%20comprar%20o%20ebook%20Orienta%C3%A7%C3%A3o%20sem%20se%20Perder%20%28Biblioteca%20do%20Mateiro%2C%20volume%206%29%20por%20R%24%2014%2C90.%20Pode%20me%20passar%20como%20pagar%3F",
+      "codigo": "TMS-0030-P"
     },
     {
       "id": "biblioteca-mateiro-vol7-gambiarras",
@@ -1710,14 +1740,15 @@
       "preco": 14.9,
       "paginas": 34,
       "pagbank": null,
-      "sinonimos": "gambiarra improviso invencao fogareiro lata corda fibra reparo faca voce mesmo diy acampamento mateiro bushcraft sobrevivencia mata",
+      "sinonimos": "gambiarra improviso invencao fogareiro lata corda fibra reparo faca voce mesmo diy acampamento mateiro bushcraft sobrevivencia mata tms-0031-v tms0031v",
       "descricao": "Fogareiro de lata, suporte de panela, colher de madeira, corda de fibra, coletor de chuva, cozinha de acampamento e reparos de campo, com teste de carga, higiene, limites do filtro improvisado e a lista do que nunca improvisar.",
       "autor": "Teodoro Machado da Silva",
       "formato": "EPUB + PDF + brinde surpresa",
       "capa": "capas/biblioteca-mateiro-vol7-gambiarras.svg",
       "pagina": "livros/biblioteca-mateiro-vol7-gambiarras.html",
       "amostra": "amostras/biblioteca-mateiro-vol7-gambiarras.html",
-      "whatsapp": "https://wa.me/5511952542030?text=Ol%C3%A1%20Teodoro%2C%20quero%20comprar%20o%20ebook%20Gambiarras%20Inteligentes%20%28Biblioteca%20do%20Mateiro%2C%20volume%207%29%20por%20R%24%2014%2C90.%20Pode%20me%20passar%20como%20pagar%3F"
+      "whatsapp": "https://wa.me/5511952542030?text=Ol%C3%A1%20Teodoro%2C%20quero%20comprar%20o%20ebook%20Gambiarras%20Inteligentes%20%28Biblioteca%20do%20Mateiro%2C%20volume%207%29%20por%20R%24%2014%2C90.%20Pode%20me%20passar%20como%20pagar%3F",
+      "codigo": "TMS-0031-V"
     },
     {
       "id": "biblioteca-mateiro-vol8-ferramentas",
@@ -1726,14 +1757,15 @@
       "preco": 14.9,
       "paginas": 34,
       "pagbank": null,
-      "sinonimos": "faca facao machado machadinha serra afiacao pedra entalhe ferramentas mateiro bushcraft sobrevivencia mata",
+      "sinonimos": "faca facao machado machadinha serra afiacao pedra entalhe ferramentas mateiro bushcraft sobrevivencia mata tms-0032-b tms0032b",
       "descricao": "Kit enxuto de ferramentas de mata: faca, facão brasileiro, machadinha, serra dobrável, afiação em pedra, entalhe seguro, manutenção contra ferrugem, transporte responsável e primeiros cuidados com corte.",
       "autor": "Teodoro Machado da Silva",
       "formato": "EPUB + PDF + brinde surpresa",
       "capa": "capas/biblioteca-mateiro-vol8-ferramentas.svg",
       "pagina": "livros/biblioteca-mateiro-vol8-ferramentas.html",
       "amostra": "amostras/biblioteca-mateiro-vol8-ferramentas.html",
-      "whatsapp": "https://wa.me/5511952542030?text=Ol%C3%A1%20Teodoro%2C%20quero%20comprar%20o%20ebook%20Ferramentas%20do%20Mateiro%20%28Biblioteca%20do%20Mateiro%2C%20volume%208%29%20por%20R%24%2014%2C90.%20Pode%20me%20passar%20como%20pagar%3F"
+      "whatsapp": "https://wa.me/5511952542030?text=Ol%C3%A1%20Teodoro%2C%20quero%20comprar%20o%20ebook%20Ferramentas%20do%20Mateiro%20%28Biblioteca%20do%20Mateiro%2C%20volume%208%29%20por%20R%24%2014%2C90.%20Pode%20me%20passar%20como%20pagar%3F",
+      "codigo": "TMS-0032-B"
     },
     {
       "id": "biblioteca-mateiro-vol9-sabedoria-indigena",
@@ -1742,14 +1774,15 @@
       "preco": 14.9,
       "paginas": 20,
       "pagbank": null,
-      "sinonimos": "indigena povos originarios floresta manejo reciprocidade cultura natureza brasil mateiro bushcraft sobrevivencia mata",
+      "sinonimos": "indigena povos originarios floresta manejo reciprocidade cultura natureza brasil mateiro bushcraft sobrevivencia mata tms-0033-h tms0033h",
       "descricao": "O que os povos originários ensinam sobre viver com a floresta — com respeito, sem apropriação: observar antes de agir, manejar enriquecendo, comer, beber, abrigar-se e aprender sem apropriar.",
       "autor": "Teodoro Machado da Silva",
       "formato": "EPUB + PDF + brinde surpresa",
       "capa": "capas/biblioteca-mateiro-vol9-sabedoria-indigena.svg",
       "pagina": "livros/biblioteca-mateiro-vol9-sabedoria-indigena.html",
       "amostra": "amostras/biblioteca-mateiro-vol9-sabedoria-indigena.html",
-      "whatsapp": "https://wa.me/5511952542030?text=Ol%C3%A1%20Teodoro%2C%20quero%20comprar%20o%20ebook%20Sabedoria%20Ind%C3%ADgena%20%28Biblioteca%20do%20Mateiro%2C%20volume%209%29%20por%20R%24%2014%2C90.%20Pode%20me%20passar%20como%20pagar%3F"
+      "whatsapp": "https://wa.me/5511952542030?text=Ol%C3%A1%20Teodoro%2C%20quero%20comprar%20o%20ebook%20Sabedoria%20Ind%C3%ADgena%20%28Biblioteca%20do%20Mateiro%2C%20volume%209%29%20por%20R%24%2014%2C90.%20Pode%20me%20passar%20como%20pagar%3F",
+      "codigo": "TMS-0033-H"
     },
     {
       "id": "biblioteca-mateiro-vol10-primeiros-socorros",
@@ -1758,14 +1791,15 @@
       "preco": 14.9,
       "paginas": 20,
       "pagbank": null,
-      "sinonimos": "primeiros socorros resgate sangramento fratura picada cobra torniquete rcp emergencia mateiro bushcraft sobrevivencia mata trilha",
+      "sinonimos": "primeiros socorros resgate sangramento fratura picada cobra torniquete rcp emergencia mateiro bushcraft sobrevivencia mata trilha tms-0034-n tms0034n",
       "descricao": "Prevenir, reconhecer e agir com calma até o resgate chegar: plano de saída, kit essencial, sangramento, fraturas, picadas, calor e desidratação, RCP básica, sinalização e espera inteligente.",
       "autor": "Teodoro Machado da Silva",
       "formato": "EPUB + PDF + brinde surpresa",
       "capa": "capas/biblioteca-mateiro-vol10-primeiros-socorros.svg",
       "pagina": "livros/biblioteca-mateiro-vol10-primeiros-socorros.html",
       "amostra": "amostras/biblioteca-mateiro-vol10-primeiros-socorros.html",
-      "whatsapp": "https://wa.me/5511952542030?text=Ol%C3%A1%20Teodoro%2C%20quero%20comprar%20o%20ebook%20Primeiros%20Socorros%20na%20Mata%20%28Biblioteca%20do%20Mateiro%2C%20volume%2010%29%20por%20R%24%2014%2C90.%20Pode%20me%20passar%20como%20pagar%3F"
+      "whatsapp": "https://wa.me/5511952542030?text=Ol%C3%A1%20Teodoro%2C%20quero%20comprar%20o%20ebook%20Primeiros%20Socorros%20na%20Mata%20%28Biblioteca%20do%20Mateiro%2C%20volume%2010%29%20por%20R%24%2014%2C90.%20Pode%20me%20passar%20como%20pagar%3F",
+      "codigo": "TMS-0034-N"
     },
     {
       "id": "biblioteca-mateiro-vol11-psicologia-da-mata",
@@ -1774,14 +1808,15 @@
       "preco": 14.9,
       "paginas": 20,
       "pagbank": null,
-      "sinonimos": "psicologia medo panico mente calma solidao decisao grupo trilha natureza mateiro bushcraft sobrevivencia mata",
+      "sinonimos": "psicologia medo panico mente calma solidao decisao grupo trilha natureza mateiro bushcraft sobrevivencia mata tms-0035-t tms0035t",
       "descricao": "Mente calma, medo sob controle e decisões boas longe da cidade: pânico, solidão, cansaço, grupo e liderança, atenção plena na trilha, frustração e plano B.",
       "autor": "Teodoro Machado da Silva",
       "formato": "EPUB + PDF + brinde surpresa",
       "capa": "capas/biblioteca-mateiro-vol11-psicologia-da-mata.svg",
       "pagina": "livros/biblioteca-mateiro-vol11-psicologia-da-mata.html",
       "amostra": "amostras/biblioteca-mateiro-vol11-psicologia-da-mata.html",
-      "whatsapp": "https://wa.me/5511952542030?text=Ol%C3%A1%20Teodoro%2C%20quero%20comprar%20o%20ebook%20Psicologia%20da%20Mata%20%28Biblioteca%20do%20Mateiro%2C%20volume%2011%29%20por%20R%24%2014%2C90.%20Pode%20me%20passar%20como%20pagar%3F"
+      "whatsapp": "https://wa.me/5511952542030?text=Ol%C3%A1%20Teodoro%2C%20quero%20comprar%20o%20ebook%20Psicologia%20da%20Mata%20%28Biblioteca%20do%20Mateiro%2C%20volume%2011%29%20por%20R%24%2014%2C90.%20Pode%20me%20passar%20como%20pagar%3F",
+      "codigo": "TMS-0035-T"
     },
     {
       "id": "biblioteca-mateiro-vol12-misterios-da-floresta",
@@ -1790,14 +1825,15 @@
       "preco": 14.9,
       "paginas": 20,
       "pagbank": null,
-      "sinonimos": "lendas folclore curupira caipora boto misterios floresta noite sons natureza mateiro bushcraft sobrevivencia mata",
+      "sinonimos": "lendas folclore curupira caipora boto misterios floresta noite sons natureza mateiro bushcraft sobrevivencia mata tms-0036-z tms0036z",
       "descricao": "Lendas, sons da noite e fenômenos reais — com encantamento e pé no chão: curupira e caipora, luzes que fogem, pegadas, ruínas e terra preta, boto e mãe-d'água, com crédito às tradições e explicação científica.",
       "autor": "Teodoro Machado da Silva",
       "formato": "EPUB + PDF + brinde surpresa",
       "capa": "capas/biblioteca-mateiro-vol12-misterios-da-floresta.svg",
       "pagina": "livros/biblioteca-mateiro-vol12-misterios-da-floresta.html",
       "amostra": "amostras/biblioteca-mateiro-vol12-misterios-da-floresta.html",
-      "whatsapp": "https://wa.me/5511952542030?text=Ol%C3%A1%20Teodoro%2C%20quero%20comprar%20o%20ebook%20Mist%C3%A9rios%20da%20Floresta%20%28Biblioteca%20do%20Mateiro%2C%20volume%2012%29%20por%20R%24%2014%2C90.%20Pode%20me%20passar%20como%20pagar%3F"
+      "whatsapp": "https://wa.me/5511952542030?text=Ol%C3%A1%20Teodoro%2C%20quero%20comprar%20o%20ebook%20Mist%C3%A9rios%20da%20Floresta%20%28Biblioteca%20do%20Mateiro%2C%20volume%2012%29%20por%20R%24%2014%2C90.%20Pode%20me%20passar%20como%20pagar%3F",
+      "codigo": "TMS-0036-Z"
     },
     {
       "id": "colecao-biblioteca-mateiro",
@@ -1806,13 +1842,14 @@
       "preco": 99.9,
       "paginas": 357,
       "pagbank": null,
-      "sinonimos": "colecao completa 12 volumes biblioteca mateiro bushcraft sobrevivencia mata acampamento fogo agua alimentos animais abrigos orientacao gambiarras ferramentas indigena socorros psicologia misterios",
+      "sinonimos": "colecao completa 12 volumes biblioteca mateiro bushcraft sobrevivencia mata acampamento fogo agua alimentos animais abrigos orientacao gambiarras ferramentas indigena socorros psicologia misterios tms-0037-f tms0037f",
       "descricao": "Os 12 volumes da Biblioteca do Mateiro em EPUB + PDF + brinde: fogo, água, alimentos, animais, abrigos, orientação, gambiarras, ferramentas, sabedoria indígena, primeiros socorros, psicologia e mistérios. 357 páginas por R$ 99,90 (avulsos somam R$ 178,80), entrega pelo WhatsApp.",
       "autor": "Teodoro Machado da Silva",
       "formato": "EPUB + PDF + brinde surpresa",
       "capa": "capas/biblioteca-mateiro-vol1-fogo.svg",
       "pagina": "livros/colecao-biblioteca-mateiro.html",
-      "whatsapp": "https://wa.me/5511952542030?text=Ol%C3%A1%20Teodoro%2C%20quero%20comprar%20a%20Cole%C3%A7%C3%A3o%20Biblioteca%20do%20Mateiro%20completa%20%2812%20volumes%29%20por%20R%24%2099%2C90.%20Pode%20me%20passar%20como%20pagar%3F"
+      "whatsapp": "https://wa.me/5511952542030?text=Ol%C3%A1%20Teodoro%2C%20quero%20comprar%20a%20Cole%C3%A7%C3%A3o%20Biblioteca%20do%20Mateiro%20completa%20%2812%20volumes%29%20por%20R%24%2099%2C90.%20Pode%20me%20passar%20como%20pagar%3F",
+      "codigo": "TMS-0037-F"
     }
   ]
 }
