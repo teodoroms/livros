@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mateiro Inteligente grátis — fogo, água, abrigo, nós, kit e sobrevivência no mato</title>
+<meta name="description" content="Sistema grátis no celular com 12 módulos: fogo seguro, água potável, gambiarras, animais perigosos, abrigos, orientação pelo Cruzeiro do Sul, nós, kit mateiro, mitos, simulador de decisões e diário com backup. Sem cadastro.">
+<link rel="canonical" href="https://teodoroms.github.io/livros/venda-manual/mateiro-inteligente/">
+<meta name="author" content="Teodoro Machado da Silva">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Livros do Teodoro">
+<meta property="og:title" content="Mateiro Inteligente grátis — sobrevivência e vida no mato no celular">
+<meta property="og:description" content="Fogo, água, gambiarras, animais, abrigos, orientação, nós, kit, mitos e simulador de decisões. 12 módulos grátis, dados salvos no seu aparelho.">
+<meta property="og:url" content="https://teodoroms.github.io/livros/venda-manual/mateiro-inteligente/">
+<meta property="og:image" content="https://teodoroms.github.io/livros/venda-manual/mateiro-inteligente/imagens/banner.svg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Mateiro Inteligente grátis">
+<meta name="twitter:description" content="12 módulos de vida no mato e sobrevivência: fogo, água, abrigo, orientação, nós, kit, mitos e simulador.">
+<meta name="twitter:image" content="https://teodoroms.github.io/livros/venda-manual/mateiro-inteligente/imagens/banner.svg">
+<link rel="stylesheet" href="estilo.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Mateiro Inteligente","applicationCategory":"EducationalApplication","operatingSystem":"Web","inLanguage":"pt-BR","url":"https://teodoroms.github.io/livros/venda-manual/mateiro-inteligente/","offers":{"@type":"Offer","price":"0","priceCurrency":"BRL"},"author":{"@type":"Person","name":"Teodoro Machado da Silva"},"description":"Sistema grátis com 12 módulos de vida no mato e sobrevivência para o Brasil: fogo seguro, água potável, gambiarras, animais perigosos e primeiros socorros, abrigos, orientação por bússola e Cruzeiro do Sul, nós, montagem de kit, mitos perigosos, simulador de decisões e diário com backup.","featureList":["Fogo seguro: tipos de fogueira, isca e lenha molhada","Água: tratamento, calculadora de litros e fontes","Gambiarras com garrafa PET, lata, lona e corda","Animais perigosos do Brasil e o que fazer em picadas","Abrigos de lona, rede e material natural","Orientação no hemisfério sul: sol, sombra e Cruzeiro do Sul","Nós passo a passo: laís de guia, oito, volta do fiel, prusik","Kit mateiro com checklist e calculadora de peso","Quiz de mitos de sobrevivência","Simulador de decisões com cenários","Diário de mato, favoritos e backup em arquivo"]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"O que fazer se eu me perder no mato?","acceptedAnswer":{"@type":"Answer","text":"Pare, respire e pense (regra STOP). Não ande sem rumo: quem procura você procura perto de onde você foi visto por último. Faça sinais sonoros com apito (3 apitos), monte abrigo, cuide da água e só ande com direção certa e marcando o caminho."}},
+{"@type":"Question","name":"Como purificar água no mato?","acceptedAnswer":{"@type":"Answer","text":"Ferva em ebulição forte por 1 minuto, ou filtre e desinfete com cloro seguindo o rótulo do produto, ou use filtro portátil próprio. Pano e filtro de garrafa PET só tiram a sujeira visível — não eliminam micróbios."}},
+{"@type":"Question","name":"Picada de cobra: o que fazer?","acceptedAnswer":{"@type":"Answer","text":"Não corte, não chupe, não faça torniquete e não passe nada no local. Imobilize o membro, tire anéis e pulseiras, mantenha a pessoa calma e leve ao hospital o mais rápido possível. Se for seguro, fotografe a cobra de longe."}},
+{"@type":"Question","name":"Como achar o sul pelo Cruzeiro do Sul?","acceptedAnswer":{"@type":"Answer","text":"Prolongue a haste maior da cruz (da estrela de cima até a de baixo) cerca de 4,5 vezes o seu tamanho: o ponto alcançado, descendo até o horizonte, indica o sul. No Brasil o sol do meio-dia fica para o norte."}},
+{"@type":"Question","name":"O Mateiro Inteligente é grátis e precisa de cadastro?","acceptedAnswer":{"@type":"Answer","text":"É grátis, sem cadastro. Suas listas, diário e pontos ficam salvos no seu próprio aparelho e você pode exportar um backup em arquivo quando quiser."}}]}
+</script>
+</head>
+<body>
+<div class="topo-fixo">
+<header class="topo">
+  <button id="btnMenu" class="menu-btn" aria-label="Abrir menu de módulos" aria-expanded="false" aria-controls="menu">☰</button>
+  <div class="marca"><strong>🌿 Mateiro Inteligente</strong><span>fogo • água • abrigo • orientação • nós • kit</span></div>
+  <a class="topo-link" href="../">Loja de livros</a>
+</header>
+<div class="barra-busca" role="search">
+  <input id="busca" type="search" placeholder="Buscar: cobra, fogueira, nó, água, lona..." aria-label="Buscar no Mateiro Inteligente">
+  <button id="btnBusca" type="button">Buscar</button>
+</div>
+<nav id="barraModulos" class="barra-modulos" aria-label="Módulos — toque para abrir"></nav>
+<nav id="menu" class="menu" aria-label="Menu de módulos do Mateiro Inteligente"></nav>
+</div>
+
+<main>
+<section class="secao ativa" id="sec-inicio">
+  <div class="hero">
+    <img src="imagens/banner.svg" alt="Acampamento mateiro ao amanhecer no cerrado brasileiro, com barraca, rede e fogueira cercada de pedras" fetchpriority="high">
+    <div class="hero-txt">
+      <h1>Mateiro Inteligente</h1>
+      <p>Central grátis de vida no mato e sobrevivência pensada para o Brasil — cerrado, mata atlântica, caatinga, pampa e Amazônia. Aprenda, monte seu kit, teste decisões no simulador e guarde seu diário. Sem cadastro: tudo fica salvo neste aparelho.</p>
+      <div class="acoes">
+        <button class="acao" data-ir="simulador">▶ Testar no simulador</button>
+        <button class="acao claro" data-ir="kit">Montar meu kit</button>
+        <button class="acao claro" data-ir="mitos">Quiz de mitos</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="alerta vermelho"><strong>Emergência de verdade?</strong> Ligue <strong>193</strong> (Bombeiros), <strong>192</strong> (SAMU) ou <strong>190</strong> (Polícia). Este sistema ensina e ajuda a se preparar — não substitui socorro, médico nem treinamento presencial.</div>
+
+  <section class="cartao">
+    <h2>12 módulos</h2>
+    <p class="dica">Toque em um módulo — todos também ficam na barra do topo e no menu ☰. Use a busca para achar qualquer assunto, mesmo escrevendo sem acento ou com erro.</p>
+    <div id="modulos" class="grade-modulos"></div>
+  </section>
+
+  <section class="cartao">
+    <h2>As regras que salvam</h2>
+    <div class="grade">
+      <div class="mini"><span class="etiqueta perigo">Regra STOP</span><h3>Perdeu-se? Pare primeiro</h3><p><strong>S</strong>ente e pare de andar. <strong>T</strong>ranquilize-se: respire devagar. <strong>O</strong>bserve: água, abrigo, sinais, onde você veio. <strong>P</strong>laneje antes de dar o próximo passo. Quem anda em pânico se perde mais.</p></div>
+      <div class="mini"><span class="etiqueta ambar">Regra dos 3</span><h3>Prioridade na ordem certa</h3><p>Em geral: minutos sem ar, horas exposto ao frio/calor extremo sem abrigo, dias sem água, semanas sem comida. Por isso abrigo e água vêm antes de procurar comida.</p></div>
+      <div class="mini"><span class="etiqueta">Antes de sair</span><h3>Avise alguém</h3><p>Conte para onde vai, por qual trilha e quando volta. Leve apito, lanterna, água, capa de chuva e celular carregado. A maioria dos resgates começa com um aviso desses.</p></div>
+      <div class="mini"><span class="etiqueta azul">Sinal de socorro</span><h3>Três de qualquer coisa</h3><p>3 apitos, 3 gritos, 3 fogueiras em triângulo, 3 piscadas de lanterna: três repetições são o sinal universal de pedido de ajuda. Apito alcança muito mais longe que a voz.</p></div>
+    </div>
+    <div id="resumoProgresso"></div>
+  </section>
+
+  <section class="cartao">
+    <h2>Perguntas frequentes</h2>
+    <details><summary>O que fazer se eu me perder no mato?</summary><p>Pare, respire e pense (regra STOP). Não ande sem rumo: quem procura você procura perto de onde você foi visto por último. Apite 3 vezes de tempos em tempos, monte abrigo, cuide da água e só ande com direção certa, marcando o caminho para poder voltar.</p></details>
+    <details><summary>Como purificar água no mato?</summary><p>Ferva em ebulição forte por 1 minuto, ou filtre e desinfete com cloro seguindo o rótulo, ou use filtro portátil próprio. Pano e filtro de garrafa PET só tiram a sujeira visível — não eliminam micróbios. Veja o módulo Água.</p></details>
+    <details><summary>Picada de cobra: o que fazer?</summary><p>Não corte, não chupe, não faça torniquete e não passe nada no local. Imobilize o membro, tire anéis e pulseiras, mantenha a calma e leve ao hospital o mais rápido possível. Veja o módulo Animais.</p></details>
+    <details><summary>Como achar o sul pelo Cruzeiro do Sul?</summary><p>Prolongue a haste maior da cruz cerca de 4,5 vezes o tamanho dela; descendo desse ponto até o horizonte, você acha o sul. No Brasil, o sol do meio-dia fica para o norte — o contrário dos filmes do hemisfério norte.</p></details>
+    <details><summary>Meus dados ficam onde?</summary><p>No seu próprio aparelho (navegador). Nada é enviado para servidor. No módulo Meu Mato você exporta um backup em arquivo e importa de volta quando trocar de celular.</p></details>
+  </section>
+</section>
+
+<div id="buscaResultado"></div>
+<div id="secoes"></div>
+</main>
+
+<footer class="rodape">
+  <p><strong>Mateiro Inteligente</strong> — por Teodoro Machado da Silva · grátis, sem cadastro, dados só no seu aparelho.</p>
+  <p>Conteúdo educativo. Respeite a lei: não faça fogo onde é proibido, não cace nem capture animais silvestres, não coma planta que você não conhece com certeza. Emergência: 193 Bombeiros · 192 SAMU · 190 Polícia.</p>
+  <p><a href="../">← Voltar para a loja de livros</a> · <a href="../brigadeiro-studio/">Brigadeiro Studio</a> · <a href="../calculadora-brigadeiros/">Calculadora de Brigadeiros</a></p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

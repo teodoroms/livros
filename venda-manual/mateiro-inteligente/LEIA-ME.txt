@@ -1,0 +1,14 @@
+MATEIRO INTELIGENTE — sistema grátis no celular
+================================================
+Publicado em: https://teodoroms.github.io/livros/venda-manual/mateiro-inteligente/
+
+12 módulos: Início, Fogo, Água, Gambiarras, Animais, Abrigos, Orientação,
+Nós, Kit Mateiro, Mitos (quiz), Simulador de decisões e Meu Mato
+(diário, progresso e backup).
+
+- Módulos fixos na barra do topo e no menu ☰; busca no topo sem acento.
+- Dados (listas, kit, diário, pontos) ficam salvos no aparelho
+  (localStorage). Backup: Meu Mato > Exportar/Importar arquivo.
+- Funciona offline depois de baixar o ZIP: abra o index.html no celular.
+- Conteúdo educativo: emergência 193 (Bombeiros), 192 (SAMU), 190.
+Por Teodoro Machado da Silva.

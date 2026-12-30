@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620" role="img"><defs>
+<linearGradient id="ceu" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bfe3f2"/><stop offset=".6" stop-color="#fdf3d8"/><stop offset="1" stop-color="#ffe9bd"/></linearGradient>
+<linearGradient id="ceuNoite" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b2545"/><stop offset=".7" stop-color="#14532d"/><stop offset="1" stop-color="#1b4332"/></linearGradient>
+<linearGradient id="chao" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7fb069"/><stop offset="1" stop-color="#386641"/></linearGradient>
+<linearGradient id="madeira" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8a5a33"/><stop offset=".5" stop-color="#b07d4f"/><stop offset="1" stop-color="#7c4a21"/></linearGradient>
+<linearGradient id="lona" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2d6a4f"/><stop offset="1" stop-color="#1b4332"/></linearGradient>
+<linearGradient id="lonaAzul" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a86c8"/><stop offset="1" stop-color="#1d5c8f"/></linearGradient>
+<radialGradient id="sol"><stop offset="0" stop-color="#fff3b0"/><stop offset=".6" stop-color="#ffd60a"/><stop offset="1" stop-color="#ffaa00" stop-opacity=".2"/></radialGradient>
+<filter id="sombra" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="6" stdDeviation="6" flood-opacity=".28"/></filter>
+</defs><rect width="1000" height="620" fill="url(#ceu)"/>
+<rect width="1000" height="620" fill="#e9dcc3"/>
+<rect x="36" y="36" width="928" height="548" rx="30" fill="#f7efdb" filter="url(#sombra)"/>
+<text x="500" y="92" text-anchor="middle" font-family="Verdana" font-size="34" font-weight="bold" fill="#14532d">Kit mateiro organizado</text>
+<g filter="url(#sombra)"><path d="M150 170 q90-46 180 0 l22 300 q-112 44-224 0z" fill="#2d6a4f"/><rect x="196" y="250" width="88" height="110" rx="22" fill="#40916c"/><rect x="196" y="250" width="88" height="30" rx="15" fill="#1b4332"/><path d="M185 170 q55-58 110 0" stroke="#1b4332" stroke-width="16" fill="none"/></g>
+<g filter="url(#sombra)"><rect x="198.9" y="513" width="82.19999999999999" height="30" rx="15" fill="#fffdf5" opacity=".96"/><text x="240" y="534" text-anchor="middle" font-family="Verdana,sans-serif" font-size="15" font-weight="bold" fill="#14532d">Mochila</text></g>
+<g filter="url(#sombra)"><rect x="430" y="190" width="54" height="150" rx="24" fill="#3a86c8"/><rect x="446" y="158" width="22" height="36" rx="8" fill="#1d5c8f"/><path d="M430 260 h54" stroke="#caf0f8" stroke-width="8"/></g>
+<g filter="url(#sombra)"><rect x="428.8" y="513" width="56.4" height="30" rx="15" fill="#fffdf5" opacity=".96"/><text x="457" y="534" text-anchor="middle" font-family="Verdana,sans-serif" font-size="15" font-weight="bold" fill="#14532d">Água</text></g>
+<g filter="url(#sombra)"><rect x="540" y="210" width="96" height="34" rx="10" fill="url(#madeira)"/><path d="M636 210 L760 192 L742 244 L636 244z" fill="#ced4da" stroke="#868e96" stroke-width="4"/></g>
+<g filter="url(#sombra)"><rect x="611.8" y="283" width="56.4" height="30" rx="15" fill="#fffdf5" opacity=".96"/><text x="640" y="304" text-anchor="middle" font-family="Verdana,sans-serif" font-size="15" font-weight="bold" fill="#14532d">Faca</text></g>
+<g filter="url(#sombra)"><circle cx="470" cy="430" r="52" fill="none" stroke="#c1440e" stroke-width="17"/><circle cx="470" cy="430" r="28" fill="none" stroke="#e76f51" stroke-width="13"/></g>
+<g filter="url(#sombra)"><rect x="437.5" y="513" width="65.0" height="30" rx="15" fill="#fffdf5" opacity=".96"/><text x="470" y="534" text-anchor="middle" font-family="Verdana,sans-serif" font-size="15" font-weight="bold" fill="#14532d">Corda</text></g>
+<g filter="url(#sombra)"><rect x="600" y="380" width="120" height="84" rx="16" fill="#ffffff" stroke="#d00000" stroke-width="5"/><path d="M648 398 h24 v20 h28 v24 h-28 v20 h-24 v-20 h-28 v-24 h28z" fill="#d00000"/></g>
+<g filter="url(#sombra)"><rect x="571.6" y="513" width="176.79999999999998" height="30" rx="15" fill="#fffdf5" opacity=".96"/><text x="660" y="534" text-anchor="middle" font-family="Verdana,sans-serif" font-size="15" font-weight="bold" fill="#14532d">Primeiros socorros</text></g>
+<g filter="url(#sombra)"><rect x="790" y="180" width="34" height="110" rx="14" fill="#343a40"/><circle cx="807" cy="168" r="34" fill="url(#sol)"/><rect x="782" y="286" width="50" height="20" rx="9" fill="#ffd60a"/></g>
+<g filter="url(#sombra)"><rect x="761.6" y="333" width="90.8" height="30" rx="15" fill="#fffdf5" opacity=".96"/><text x="807" y="354" text-anchor="middle" font-family="Verdana,sans-serif" font-size="15" font-weight="bold" fill="#14532d">Lanterna</text></g>
+<g filter="url(#sombra)"><circle cx="820" cy="450" r="48" fill="#fffdf5" stroke="#b07d4f" stroke-width="11"/><path d="M820 414 L834 450 L820 462 L806 450z" fill="#d00000"/><path d="M820 486 L834 450 L820 438 L806 450z" fill="#386641"/></g>
+<g filter="url(#sombra)"><rect x="778.9" y="513" width="82.19999999999999" height="30" rx="15" fill="#fffdf5" opacity=".96"/><text x="820" y="534" text-anchor="middle" font-family="Verdana,sans-serif" font-size="15" font-weight="bold" fill="#14532d">Bússola</text></g></svg>
