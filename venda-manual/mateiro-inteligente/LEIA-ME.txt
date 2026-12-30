@@ -11,4 +11,4 @@ Nós, Kit Mateiro, Mitos (quiz), Simulador de decisões e Meu Mato
   (localStorage). Backup: Meu Mato > Exportar/Importar arquivo.
 - Funciona offline depois de baixar o ZIP: abra o index.html no celular.
 - Conteúdo educativo: emergência 193 (Bombeiros), 192 (SAMU), 190.
-Por Teodoro Machado da Silva.
+Por Théo Livreiro.

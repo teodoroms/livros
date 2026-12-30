@@ -27,7 +27,7 @@ function validade(){const d=new Date($('#dataPrep').value+'T12:00');if(isNaN(d))
 function dados(k){try{return JSON.parse(localStorage.getItem('arroz-'+k)||'[]')}catch(e){return[]}}
 function mostrar(k){const el=$('#lista-'+k);if(el)el.innerHTML=dados(k).map(x=>`<p>• ${x}</p>`).join('')}
 function salvar(k){const txt=k==='encomendas'?`${$('#cli').value} — ${$('#ped').value} — ${fmt(+$('#val').value||0)}`:`${$('#item').value} — ${$('#qtd').value}`;const a=dados(k);a.push(txt);localStorage.setItem('arroz-'+k,JSON.stringify(a));mostrar(k)}
-function etiqueta(){$('#rEtiq').innerHTML=`<strong>${$('#prod').value}</strong><br>Teodoro Machado da Silva<br>Validade: ${$('#valid').value?new Date($('#valid').value+'T12:00').toLocaleDateString('pt-BR'):''}<br>Conservar refrigerado. Reaquecer uma vez.`}
+function etiqueta(){$('#rEtiq').innerHTML=`<strong>${$('#prod').value}</strong><br>Théo Livreiro<br>Validade: ${$('#valid').value?new Date($('#valid').value+'T12:00').toLocaleDateString('pt-BR'):''}<br>Conservar refrigerado. Reaquecer uma vez.`}
 function cardapio(){navigator.clipboard&&navigator.clipboard.writeText('🍚 Cardápio\n'+$('#pratos').value);$('#rCard').textContent='Cardápio copiado. Cole no WhatsApp.'}
 function backup(){const b=new Blob([JSON.stringify({encomendas:dados('encomendas'),estoque:dados('estoque')})],{type:'application/json'});const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='arroz-studio-backup.json';a.click()}
 function importar(i){i.files[0].text().then(t=>{const d=JSON.parse(t);localStorage.setItem('arroz-encomendas',JSON.stringify(d.encomendas||[]));localStorage.setItem('arroz-estoque',JSON.stringify(d.estoque||[]));mostrar('encomendas');mostrar('estoque')})}

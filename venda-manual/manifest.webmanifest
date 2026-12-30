@@ -1,7 +1,7 @@
 {
- "name": "Livros do Teodoro",
- "short_name": "Livros Teodoro",
- "description": "Ebooks de Teodoro Machado da Silva: receitas, brigadeiro, geladinho, bushcraft e curiosidades. EPUB + PDF direto do autor.",
+ "name": "Livraria do Théo",
+ "short_name": "Livraria do Théo",
+ "description": "Théo Livreiro: receitas, brigadeiro, geladinho, bushcraft e curiosidades. EPUB + PDF direto do autor.",
  "lang": "pt-BR",
  "start_url": "./index.html",
  "scope": "./",
