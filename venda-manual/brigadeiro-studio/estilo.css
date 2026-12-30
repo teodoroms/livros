@@ -1,0 +1,61 @@
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:#fff8f1;color:#33231a;line-height:1.5}
+img{max-width:100%;height:auto;display:block}
+a{color:#8a4b12}
+.topo{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:12px;padding:10px 14px;background:#fff;border-bottom:1px solid #f0ddc9}
+.topo strong{display:block;font-size:1.05rem}
+.topo span{display:block;font-size:.78rem;color:#8a6a55}
+.topo-link{margin-left:auto;font-weight:700;text-decoration:none;background:#fff1e2;padding:8px 12px;border-radius:999px}
+.menu-btn{font-size:1.3rem;background:#fff1e2;border:1px solid #ecc9a8;border-radius:10px;padding:4px 12px;cursor:pointer}
+.menu{display:none;position:sticky;top:57px;z-index:19;background:#fff;border-bottom:1px solid #f0ddc9;padding:8px 14px}
+.menu.aberto{display:grid;grid-template-columns:1fr 1fr;gap:4px}
+.menu button{text-align:left;background:none;border:0;padding:10px;border-radius:8px;font-size:1rem;cursor:pointer}
+.menu button:hover{background:#fff1e2}
+main{max-width:980px;margin:0 auto;padding:14px}
+.hero{background:#fff;border:1px solid #f0ddc9;border-radius:18px;overflow:hidden;margin-bottom:14px}
+.hero img{width:100%;aspect-ratio:21/10;object-fit:cover}
+.hero-txt{padding:16px}
+h1{margin:0 0 8px;font-size:1.9rem}
+h2{margin:0 0 10px;font-size:1.35rem}
+h3{margin:16px 0 4px}
+.cartao{background:#fff;border:1px solid #f0ddc9;border-radius:18px;padding:16px;margin-bottom:14px}
+.dica{color:#8a6a55;font-size:.92rem}
+.acoes{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+button,.botao{background:#7a3f0e;color:#fff;border:1px solid #7a3f0e;border-radius:999px;padding:10px 16px;font-size:.98rem;font-weight:700;cursor:pointer;text-decoration:none;display:inline-block}
+button.claro,.botao.claro{background:#fff1e2;color:#7a3f0e;border-color:#ecc9a8}
+button.perigo{background:#fff;color:#a11;border-color:#e5b4b4;padding:6px 12px;font-size:.88rem}
+button.mini{padding:6px 12px;font-size:.88rem}
+.grade-resumo{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px}
+.resumo-item{background:#fff8f1;border:1px solid #f0ddc9;border-radius:14px;padding:12px}
+.resumo-item b{display:block;font-size:1.35rem}
+.resumo-item span{color:#8a6a55;font-size:.85rem}
+.alerta{background:#fff3cd;border:1px solid #ecd28a;border-radius:12px;padding:10px 12px;margin-top:10px}
+.alerta.ruim{background:#fde8e8;border-color:#efb3b3}
+.grade-modulos{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.modulo{text-align:left;background:#fff8f1;color:#33231a;border:1px solid #f0ddc9;border-radius:14px;padding:14px;font-weight:400}
+.modulo b{display:block;font-size:1rem;color:#7a3f0e}
+.modulo span{font-size:.85rem;color:#8a6a55}
+.modulo.ativo{outline:2px solid #7a3f0e}
+form.grade{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px;margin:12px 0}
+label{display:block;font-size:.88rem;font-weight:700;color:#6b4a33}
+input,select,textarea{width:100%;margin-top:4px;padding:10px;border:1px solid #dfc3a6;border-radius:10px;font-size:1rem;background:#fff;color:#33231a}
+textarea{min-height:70px}
+.lista{display:grid;gap:10px;margin-top:12px}
+.item{border:1px solid #f0ddc9;border-radius:14px;padding:12px;background:#fffdfa}
+.item h3{margin:0 0 4px;font-size:1.05rem}
+.item p{margin:2px 0;font-size:.93rem}
+.item .acoes{margin-top:8px}
+.selo{display:inline-block;background:#fff1e2;border:1px solid #ecc9a8;border-radius:999px;padding:1px 10px;font-size:.8rem;font-weight:700}
+.selo.verde{background:#e6f6e6;border-color:#a9d8a9}
+.selo.vermelho{background:#fde8e8;border-color:#efb3b3}
+.foto-modulo{width:100%;aspect-ratio:21/9;object-fit:cover;border-radius:14px;margin-bottom:12px}
+.etiqueta{border:2px dashed #b98a5e;border-radius:12px;padding:14px;text-align:center;background:#fff}
+.etiqueta b{font-size:1.2rem}
+.barra{height:14px;background:#f0ddc9;border-radius:999px;overflow:hidden}
+.barra i{display:block;height:100%;background:#7a3f0e}
+table{width:100%;border-collapse:collapse;font-size:.93rem}
+th,td{border-bottom:1px solid #f0ddc9;padding:8px;text-align:left}
+footer{text-align:center;padding:20px;color:#8a6a55;font-size:.9rem}
+@media(max-width:560px){.menu.aberto{grid-template-columns:1fr}h1{font-size:1.55rem}.hero img{aspect-ratio:16/10}}
+@media print{body{background:#fff}.topo,.menu,.hero,#painel,.grade-modulos,footer,.acoes{display:none!important}.cartao{border:0}}

@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Brigadeiro Studio grátis — receitas, produção, estoque, encomendas e vendas</title>
+<meta name="description" content="Sistema grátis para quem faz brigadeiro para vender: receitas, ponto perfeito, produção, decoração, estoque, validade, encomendas, clientes, financeiro, etiquetas, catálogo e marketing. Funciona no celular, dados salvos no aparelho com backup.">
+<link rel="canonical" href="https://teodoroms.github.io/livros/venda-manual/brigadeiro-studio/">
+<meta name="author" content="Teodoro Machado da Silva">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Brigadeiro Studio grátis">
+<meta property="og:description" content="Receitas, produção, estoque, validade, encomendas, clientes, financeiro e catálogo em um só lugar.">
+<meta property="og:url" content="https://teodoroms.github.io/livros/venda-manual/brigadeiro-studio/">
+<meta property="og:image" content="https://teodoroms.github.io/livros/venda-manual/brigadeiro-studio/imagens/banner.svg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="estilo.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Brigadeiro Studio","applicationCategory":"BusinessApplication","operatingSystem":"Web","inLanguage":"pt-BR","offers":{"@type":"Offer","price":"0","priceCurrency":"BRL"},"author":{"@type":"Person","name":"Teodoro Machado da Silva"},"description":"Sistema grátis de receitas, produção, estoque, validade, encomendas, clientes, financeiro, etiquetas, catálogo e marketing para brigadeiros."}
+</script>
+</head>
+<body>
+<header class="topo">
+  <button id="btnMenu" class="menu-btn" aria-label="Abrir menu" aria-expanded="false">☰</button>
+  <div><strong>Brigadeiro Studio</strong><span>produção • estoque • vendas</span></div>
+  <a class="topo-link" href="../calculadora-brigadeiros/">Calculadora</a>
+</header>
+<nav id="menu" class="menu" aria-label="Módulos do Brigadeiro Studio"></nav>
+<main>
+  <section class="hero">
+    <img src="imagens/banner.svg" alt="Bandeja de brigadeiros gourmet variados" fetchpriority="high">
+    <div class="hero-txt">
+      <h1>Brigadeiro Studio</h1>
+      <p>Central grátis para quem faz brigadeiro em casa ou vende profissionalmente. Seus dados ficam salvos neste aparelho — faça backup de vez em quando.</p>
+      <div class="acoes">
+        <button data-ir="encomendas">Nova encomenda</button>
+        <a class="botao claro" href="../calculadora-brigadeiros/">Calculadora de custo e lucro</a>
+        <a class="botao claro" href="../livros/colecao-brigadeiro.html">Coleção de livros</a>
+      </div>
+    </div>
+  </section>
+  <section id="painel" class="cartao">
+    <h2>Resumo de hoje</h2>
+    <div id="resumo" class="grade-resumo"></div>
+    <div id="alertas"></div>
+  </section>
+  <section class="cartao">
+    <h2>Módulos</h2>
+    <p class="dica">Toque em um módulo. Tudo funciona sem cadastro.</p>
+    <div id="modulos" class="grade-modulos"></div>
+  </section>
+  <section id="area" class="cartao" aria-live="polite"></section>
+  <section class="cartao">
+    <h2>Backup dos seus dados</h2>
+    <p>Exporte um arquivo e guarde no WhatsApp, e-mail ou nuvem. Para voltar, importe o mesmo arquivo.</p>
+    <div class="acoes">
+      <button id="btnExportar">Exportar backup</button>
+      <label class="botao claro arquivo">Importar backup<input id="inpImportar" type="file" accept="application/json,.json" hidden></label>
+      <button id="btnExemplo" class="claro">Carregar exemplos</button>
+    </div>
+    <p id="msgBackup" class="dica"></p>
+  </section>
+  <section class="cartao faq">
+    <h2>Perguntas frequentes</h2>
+    <h3>O Brigadeiro Studio é grátis?</h3><p>Sim. Sem cadastro, sem mensalidade.</p>
+    <h3>Onde ficam meus dados?</h3><p>No navegador do seu celular ou computador. Por isso o backup é importante: se limpar o navegador, os dados somem.</p>
+    <h3>Ele calcula custo e preço do cento?</h3><p>Isso fica na <a href="../calculadora-brigadeiros/">Calculadora de Brigadeiros</a>, feita só para isso.</p>
+    <h3>Funciona para confeitaria profissional?</h3><p>Sim: produção, estoque, validade, encomendas, clientes, financeiro e etiquetas foram pensados para quem vende.</p>
+  </section>
+</main>
+<footer><p>Brigadeiro Studio — Teodoro Machado da Silva • <a href="../">Loja de ebooks</a> • <a href="../calculadora-brigadeiros/">Calculadora grátis</a></p></footer>
+<script src="app.js"></script>
+</body>
+</html>
