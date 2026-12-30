@@ -27,9 +27,6 @@ document.querySelectorAll(".filtros button[data-cat]").forEach(function(b){b.add
  document.querySelectorAll(".filtros button[data-cat]").forEach(function(x){x.classList.remove("ativo");});
  b.classList.add("ativo");categoria=b.dataset.cat;aplicar();});});
 
- if(v==="maior")ordenados.sort(function(a,b){return b.dataset.preco-a.dataset.preco;});
- if(v==="nome")ordenados.sort(function(a,b){return a.dataset.titulo.localeCompare(b.dataset.titulo,"pt-BR");});
- ordenados.forEach(function(c){grid.appendChild(c);});});
 var inicial=new URLSearchParams(location.search).get("q");if(inicial)input.value=inicial;
 aplicar();
 })();

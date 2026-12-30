@@ -3,26 +3,26 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Brigadeiro Studio grátis — receitas, produção, estoque, encomendas e vendas</title>
-<meta name="description" content="Sistema grátis para quem faz brigadeiro para vender: receitas, ponto perfeito, produção, decoração, estoque, validade, encomendas, clientes, financeiro, etiquetas, catálogo e marketing. Funciona no celular, dados salvos no aparelho com backup.">
+<title>Brigadeiro Studio grátis — Designer, Lab, Encyclopedia, receitas e vendas</title>
+<meta name="description" content="Grátis, 16 módulos no celular: Brigadeiro Designer, Lab de testes de receitas, Encyclopedia, receitas, produção, estoque, encomendas, financeiro e catálogo. Dados salvos no aparelho, com backup.">
 <link rel="canonical" href="https://teodoroms.github.io/livros/venda-manual/brigadeiro-studio/">
 <meta name="author" content="Teodoro Machado da Silva">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Brigadeiro Studio grátis">
-<meta property="og:description" content="Receitas, produção, estoque, validade, encomendas, clientes, financeiro e catálogo em um só lugar.">
+<meta property="og:description" content="Crie no Brigadeiro Designer, teste receitas no Brigadeiro Lab, consulte a Encyclopedia e cuide de produção, estoque, encomendas e vendas em um só lugar.">
 <meta property="og:url" content="https://teodoroms.github.io/livros/venda-manual/brigadeiro-studio/">
 <meta property="og:image" content="https://teodoroms.github.io/livros/venda-manual/brigadeiro-studio/imagens/banner.svg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="estilo.css">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebApplication","name":"Brigadeiro Studio","applicationCategory":"BusinessApplication","operatingSystem":"Web","inLanguage":"pt-BR","offers":{"@type":"Offer","price":"0","priceCurrency":"BRL"},"author":{"@type":"Person","name":"Teodoro Machado da Silva"},"description":"Sistema grátis de receitas, produção, estoque, validade, encomendas, clientes, financeiro, etiquetas, catálogo e marketing para brigadeiros."}
+{"@context":"https://schema.org","@type":"WebApplication","name":"Brigadeiro Studio","applicationCategory":"BusinessApplication","operatingSystem":"Web","inLanguage":"pt-BR","offers":{"@type":"Offer","price":"0","priceCurrency":"BRL"},"author":{"@type":"Person","name":"Teodoro Machado da Silva"},"description":"Sistema grátis com 16 módulos para brigadeiros: Designer de combinações, Lab de testes de receitas, Encyclopedia de ingredientes, utensílios, técnicas e conservação, receitas, produção, estoque, validade, encomendas, clientes, financeiro, etiquetas, catálogo e marketing.","featureList":["Brigadeiro Designer: massa, recheio, cobertura, cor, forminha e caixa","Brigadeiro Lab: testes e comparações de receitas","Brigadeiro Encyclopedia: busca de ingredientes, utensílios, técnicas e conservação","Receitas e ponto perfeito","Produção, estoque e validade","Encomendas, clientes e financeiro","Etiquetas, catálogo e marketing","Backup dos dados em arquivo"]}
 </script>
 </head>
 <body>
 <div class="topo-fixo">
 <header class="topo">
   <button id="btnMenu" class="menu-btn" aria-label="Abrir menu de módulos" aria-expanded="false" aria-controls="menu">☰</button>
-  <div><strong>Brigadeiro Studio</strong><span>produção • estoque • vendas</span></div>
+  <div><strong>Brigadeiro Studio</strong><span>criar • testar • produzir • vender</span></div>
   <a class="topo-link" href="../calculadora-brigadeiros/">Calculadora</a>
 </header>
 <nav id="barraModulos" class="barra-modulos" aria-label="Módulos — toque para abrir"></nav>
@@ -33,17 +33,18 @@
     <img src="imagens/banner.svg" alt="Bandeja de brigadeiros gourmet variados" fetchpriority="high">
     <div class="hero-txt">
       <h1>Brigadeiro Studio</h1>
-      <p>Central grátis para quem faz brigadeiro em casa ou vende profissionalmente. Seus dados ficam salvos neste aparelho — faça backup de vez em quando.</p>
+      <p>Central grátis para quem faz brigadeiro em casa ou vende profissionalmente: crie combinações no Designer, teste receitas no Lab, consulte a Encyclopedia e cuide de produção, estoque e vendas. Seus dados ficam salvos neste aparelho — faça backup de vez em quando.</p>
       <div class="acoes">
-        <button data-ir="encomendas">Nova encomenda</button>
+        <button data-ir="designer">Criar no Designer</button>
+        <button class="claro" data-ir="encomendas">Nova encomenda</button>
         <a class="botao claro" href="../calculadora-brigadeiros/">Calculadora de custo e lucro</a>
         <a class="botao claro" href="../livros/colecao-brigadeiro.html">Coleção de livros</a>
       </div>
     </div>
   </section>
   <section class="cartao" id="secao-modulos">
-    <h2>Módulos</h2>
-    <p class="dica">Toque em um módulo — eles também ficam na barra do topo e no menu ☰. Tudo funciona sem cadastro.</p>
+    <h2>16 módulos</h2>
+    <p class="dica">Toque em um módulo — todos também ficam na barra do topo e no menu ☰. Tudo funciona sem cadastro, direto no celular.</p>
     <div id="modulos" class="grade-modulos"></div>
   </section>
   <section id="painel" class="cartao">
@@ -53,8 +54,22 @@
   </section>
   <section id="area" class="cartao" aria-live="polite"></section>
   <section class="cartao">
+    <h2>Novos módulos para criar e aprender</h2>
+    <h3>Brigadeiro Designer</h3>
+    <p>Combine massa, recheio, cobertura, cor, forminha, caixa, peso e ocasião, veja a prévia na tela e salve suas criações. A descrição sai pronta para copiar ou enviar ao catálogo.</p>
+    <h3>Brigadeiro Lab</h3>
+    <p>Teste duas versões da mesma receita lado a lado — sabor, textura e ponto, aparência, rendimento e custo — e registre qual venceu, a conclusão e o próximo passo.</p>
+    <h3>Brigadeiro Encyclopedia</h3>
+    <p>Busque ingredientes, utensílios, técnicas e conservação com dicas práticas e cuidados, e marque seus favoritos para consultar depois.</p>
+    <div class="acoes">
+      <button class="claro" data-ir="designer">Abrir o Designer</button>
+      <button class="claro" data-ir="lab">Abrir o Lab</button>
+      <button class="claro" data-ir="encyclopedia">Abrir a Encyclopedia</button>
+    </div>
+  </section>
+  <section class="cartao">
     <h2>Backup dos seus dados</h2>
-    <p>Exporte um arquivo e guarde no WhatsApp, e-mail ou nuvem. Para voltar, importe o mesmo arquivo.</p>
+    <p>Exporte um arquivo e guarde no WhatsApp, e-mail ou nuvem. Para voltar, importe o mesmo arquivo. O backup inclui receitas, criações do Designer, testes do Lab, favoritos da Encyclopedia, estoque, encomendas e todo o resto.</p>
     <div class="acoes">
       <button id="btnExportar">Exportar backup</button>
       <label class="botao claro arquivo">Importar backup<input id="inpImportar" type="file" accept="application/json,.json" hidden></label>
@@ -68,6 +83,9 @@
     <h3>Onde ficam meus dados?</h3><p>No navegador do seu celular ou computador. Por isso o backup é importante: se limpar o navegador, os dados somem.</p>
     <h3>Ele calcula custo e preço do cento?</h3><p>Isso fica na <a href="../calculadora-brigadeiros/">Calculadora de Brigadeiros</a>, feita só para isso.</p>
     <h3>Funciona para confeitaria profissional?</h3><p>Sim: produção, estoque, validade, encomendas, clientes, financeiro e etiquetas foram pensados para quem vende.</p>
+    <h3>Como crio um sabor novo de brigadeiro?</h3><p>No Brigadeiro Designer: escolha massa, recheio, cobertura, cor, forminha e caixa, veja a prévia e salve a criação para testar depois no Brigadeiro Lab.</p>
+    <h3>Como sei qual versão da receita ficou melhor?</h3><p>No Brigadeiro Lab você dá notas para as versões A e B em sabor, textura, aparência, rendimento e custo, e o módulo mostra a média e qual venceu.</p>
+    <h3>Onde tiro dúvidas de ingrediente, técnica e conservação?</h3><p>Na Brigadeiro Encyclopedia: busque por nome ou filtre por ingredientes, utensílios, técnicas e conservação.</p>
   </section>
 </main>
 <footer><p>Brigadeiro Studio — Teodoro Machado da Silva • <a href="../">Loja de ebooks</a> • <a href="../calculadora-brigadeiros/">Calculadora grátis</a></p></footer>
