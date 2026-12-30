@@ -257,6 +257,21 @@
       "capa": "capas/o-grande-livro-do-brigadeiro.svg",
       "pagina": "livros/colecao-brigadeiro.html",
       "whatsapp": "https://wa.me/5511952542030"
+    },
+    {
+      "id": "combo-receitas",
+      "titulo": "Combo 3 Receitas",
+      "categoria": "Receitas",
+      "preco": 39.9,
+      "paginas": 121,
+      "pagbank": null,
+      "sinonimos": "combo receitas brigadeiro ovo bolivia pacote",
+      "descricao": "Brigadeiro sem Segredo + Ovo sem Mistério + Sabores da Bolívia.",
+      "autor": "Teodoro Machado da Silva",
+      "formato": "EPUB + PDF",
+      "capa": "capas/brigadeiro-sem-segredo.svg",
+      "pagina": "livros/combo-receitas.html",
+      "whatsapp": "https://wa.me/5511952542030"
     }
   ]
 }

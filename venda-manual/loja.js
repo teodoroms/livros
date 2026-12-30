@@ -4,7 +4,7 @@ var menuBtn=document.querySelector(".menu-btn"),menu=document.querySelector(".me
 if(menuBtn&&menu){menuBtn.addEventListener("click",function(){var aberto=menu.classList.toggle("aberto");menuBtn.setAttribute("aria-expanded",aberto);});}
 function norm(s){return (s||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"");}
 function dist(a,b){if(Math.abs(a.length-b.length)>2)return 99;var d=[],i,j;for(i=0;i<=b.length;i++)d[i]=[i];for(j=0;j<=a.length;j++)d[0][j]=j;for(i=1;i<=b.length;i++)for(j=1;j<=a.length;j++)d[i][j]=Math.min(d[i-1][j]+1,d[i][j-1]+1,d[i-1][j-1]+(a[i-1]===b[j-1]?0:1));return d[b.length][a.length];}
-var input=document.getElementById("busca"),grid=document.getElementById("grade"),res=document.getElementById("resultado"),ordem=document.getElementById("ordem");
+var input=document.getElementById("busca"),grid=document.getElementById("grade"),res=document.getElementById("resultado");
 if(!input||!grid)return;
 var cards=[].slice.call(grid.querySelectorAll(".card")),categoria="todas";
 function casa(card,q){
@@ -26,9 +26,7 @@ input.addEventListener("input",aplicar);
 document.querySelectorAll(".filtros button[data-cat]").forEach(function(b){b.addEventListener("click",function(){
  document.querySelectorAll(".filtros button[data-cat]").forEach(function(x){x.classList.remove("ativo");});
  b.classList.add("ativo");categoria=b.dataset.cat;aplicar();});});
-if(ordem)ordem.addEventListener("change",function(){
- var v=ordem.value,ordenados=cards.slice();
- if(v==="menor")ordenados.sort(function(a,b){return a.dataset.preco-b.dataset.preco;});
+
  if(v==="maior")ordenados.sort(function(a,b){return b.dataset.preco-a.dataset.preco;});
  if(v==="nome")ordenados.sort(function(a,b){return a.dataset.titulo.localeCompare(b.dataset.titulo,"pt-BR");});
  ordenados.forEach(function(c){grid.appendChild(c);});});

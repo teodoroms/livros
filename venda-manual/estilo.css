@@ -32,7 +32,7 @@ header,main,footer{max-width:1050px;margin:auto;padding:16px 14px}
 .hero{display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:26px;align-items:start}
 .hero img{width:100%;border-radius:16px;aspect-ratio:5/8;object-fit:cover}
 .hero h1{font-size:clamp(28px,6vw,46px);line-height:1.08;margin:0 0 6px;overflow-wrap:break-word}
-@media(max-width:700px){.hero{grid-template-columns:120px minmax(0,1fr);gap:14px}.hero .price{font-size:24px}.marca{display:none}.banner img{aspect-ratio:16/10}}
+@media(max-width:700px){.hero{grid-template-columns:120px minmax(0,1fr);gap:14px}.hero .price{font-size:24px}.marca{font-size:15px}.banner img{aspect-ratio:16/10}}
 details{background:#fff;border:1px solid #ead9bd;border-radius:14px;padding:12px 16px;margin:12px 0}
 summary{font-weight:700;cursor:pointer;font-size:17px}
 .amostra{font-family:Georgia,serif;font-size:17px}.amostra p{margin:0 0 14px}
@@ -45,3 +45,17 @@ small{color:#665}ul{padding-left:20px}li{margin:4px 0}.crumb{font-size:15px}
 .price.grande small{font-size:1rem;font-weight:400}
 .btn.destaque{font-size:1.15rem;padding:16px 22px;background:#b3541e}
 .colecao-cta{background:#fdf3e7;border:1px solid #e8c39a;border-radius:10px;padding:12px}
+
+/* Ajustes avaliação 30/12: marca visível e cartões compactos no celular */
+@media(max-width:700px){
+ .topbar-in{flex-wrap:wrap;padding:9px 12px}.marca{display:block;flex:1}.busca{order:3;flex-basis:100%}
+ .grid{grid-template-columns:1fr;gap:12px}
+ .card{display:grid;grid-template-columns:92px minmax(0,1fr);column-gap:12px;padding:12px;border-radius:16px}
+ .card img{grid-row:1/7;width:92px;height:147px;aspect-ratio:5/8;border-radius:10px}
+ .card .cat,.card h2,.card p,.card .meta,.card .price{grid-column:2;min-width:0}
+ .card h2{font-size:18px;margin:2px 0}.card p{font-size:14px;line-height:1.35;margin:3px 0}
+ .card .meta{font-size:12px}.card .price{font-size:22px;margin:3px 0}
+ .card .btn{grid-column:1/-1;padding:12px;font-size:16px;margin-top:10px}
+ .banner img{aspect-ratio:16/9}.filtros select{display:none}
+}
+.combo-capas{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.combo-capas img{border-radius:12px;aspect-ratio:5/8;object-fit:cover;width:100%}
