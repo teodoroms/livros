@@ -90,3 +90,4 @@ label.botao.arquivo{margin:0}
   body.imprimindo-cardapio #mod-cardapio{display:block}
   #mod-etiquetas .grade2,#mod-cardapio .grade2,#mod-cardapio .foto-modulo{display:none}
 }
+.resultado{background:#fff7ed;border:1px solid #fed7aa;border-radius:14px;padding:12px;margin-top:10px}.barra-modulos{scrollbar-width:none}

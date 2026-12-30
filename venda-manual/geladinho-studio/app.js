@@ -16,7 +16,7 @@ const linkWhats = (fone, texto) => {
   return "https://wa.me/" + d + (texto ? "?text=" + encodeURIComponent(texto) : "");
 };
 
-let dados = { lotes: [], estoque: [], encomendas: [], clientes: [], cardapio: [], marca: "" };
+let dados = { lotes: [], estoque: [], encomendas: [], clientes: [], cardapio: [], marca: "", laboratorio: [], planos: [], qualidade: [], fornecedores: [], financeiro: [] };
 try {
   const salvo = JSON.parse(localStorage.getItem(CHAVE) || "null");
   if (salvo && typeof salvo === "object") dados = Object.assign(dados, salvo);
@@ -39,7 +39,19 @@ const MODULOS = [
   ["etiquetas", "🏷️", "Etiquetas"],
   ["cardapio", "📖", "Cardápio"],
   ["conservacao", "❄️", "Conservação"],
-  ["problemas", "🛠️", "Problemas"]
+  ["problemas", "🛠️", "Problemas"],
+  ["rendimento", "🥤", "Rendimento"],
+  ["compras", "🛒", "Lote e compras"],
+  ["atacado", "🎉", "Atacado e festas"],
+  ["perdas", "📉", "Lucro e perdas"],
+  ["laboratorio", "🧪", "Laboratório"],
+  ["planejador", "🗓️", "Planejador"],
+  ["qualidade", "✅", "Qualidade"],
+  ["fornecedores", "🏪", "Fornecedores"],
+  ["financeiro", "💰", "Financeiro"],
+  ["revendedores", "🤝", "Revendedores"],
+  ["tecnica", "🔬", "Técnica"],
+  ["resultados", "📊", "Resultados"]
 ];
 function irPara(id) {
   const alvo = document.getElementById("mod-" + id);
@@ -460,3 +472,43 @@ function iniciar() {
   renderEncomendas(); renderClientes(); renderCardapio();
 }
 iniciar();
+
+/* ---------- Geladinho Master ---------- */
+function masterCalc(){
+ const v=id=>num(document.getElementById(id));
+ const un=Math.floor(v('renLitros')*1000*(1-v('renPerda')/100)/Math.max(1,v('renMl')));
+ $('#renRes').innerHTML=`<p>Rende <span class="grande">${un} geladinhos</span></p><p>Separe ${Math.ceil(un*(1+v('renReserva')/100))} saquinhos, etiquetas e lacres.</p>`;
+ const rec=v('comQtd')/Math.max(1,v('comRende'));
+ $('#comRes').innerHTML=`<p><strong>${rec.toFixed(1)} receitas</strong></p><p>Leite ${ (rec*v('comLeite')).toFixed(1)} L · condensado ${Math.ceil(rec*v('comCond'))} latas · creme ${Math.ceil(rec*v('comCreme'))} · fruta ${(rec*v('comFruta')).toFixed(1)} kg · saquinhos ${Math.ceil(v('comQtd')*1.05)}</p>`;
+ const precoAta=v('ataPreco')*(1-v('ataDesc')/100);
+ $('#ataRes').innerHTML=`<p>Atacado: <span class="grande">${BRL(precoAta)}</span> cada · total ${BRL(precoAta*v('ataQtd'))} · lucro ${BRL((precoAta-v('ataCusto'))*v('ataQtd'))}</p><p>Festa: sugerido <strong>${Math.ceil(v('ataConv')*v('ataPor')*1.1)} unidades</strong> (com 10% reserva).</p>`;
+ const vendidos=Math.max(0,v('perProd')-v('perPerd')), energiaDia=v('perW')/1000*v('perH')*v('perTarifa');
+ const lucro=vendidos*v('perPreco')-v('perProd')*v('perCusto');
+ $('#perRes').innerHTML=`<p>Lucro do lote: <span class="grande">${BRL(lucro)}</span> · perda ${BRL(v('perPerd')*v('perCusto'))}</p><p>Energia estimada ${BRL(energiaDia)}/dia, ${BRL(energiaDia*30)}/mês. Equilíbrio mensal: <strong>${v('perPreco')>v('perCusto')?Math.ceil((v('perFixo')+energiaDia*30)/(v('perPreco')-v('perCusto'))):'—'} unidades</strong>.</p>`;
+ const dev=Math.max(0,v('revEnv')-v('revVend')), bruto=v('revVend')*v('revPreco');
+ $('#revRes').innerHTML=`<p>Devolver <strong>${dev}</strong> · acerto <span class="grande">${BRL(bruto*(1-v('revCom')/100))}</span></p>`;
+ const tot=Math.max(1,v('tecTotal'));
+ $('#tecRes').innerHTML=`<p>Açúcar ${(v('tecAcucar')/tot*100).toFixed(1)}% · gordura ${(v('tecGordura')/tot*100).toFixed(1)}% · sólidos ${(v('tecSolidos')/tot*100).toFixed(1)}%</p><p>Recheio total ${(v('tecUn')*v('tecRecheio')/1000).toFixed(2)} kg · cada camada ≈ ${Math.round(tot/Math.max(1,v('tecCamadas')))} g por receita · fruta aproveitável ${(v('tecFruta')*v('tecAprov')/100).toFixed(2)} kg.</p>`;
+ const entradas=dados.financeiro.filter(x=>x.tipo==='entrada').reduce((a,x)=>a+x.valor,0), saidas=dados.financeiro.filter(x=>x.tipo==='saida').reduce((a,x)=>a+x.valor,0);
+ $('#finRes').innerHTML=`<p>Entradas ${BRL(entradas)} · saídas ${BRL(saidas)} · saldo <span class="grande">${BRL(entradas-saidas)}</span></p>`;
+ $('#painelRes').innerHTML=`<p><strong>${dados.lotes.length}</strong> lotes · <strong>${dados.encomendas.length}</strong> encomendas · <strong>${dados.clientes.length}</strong> clientes · <strong>${dados.cardapio.length}</strong> sabores no cardápio · saldo ${BRL(entradas-saidas)}</p>`;
+ $('#arteVisual').innerHTML=`<h3>${esc($('#arteTexto').value)}</h3><p class="grande">${esc($('#artePreco').value)}</p><p>${esc(dados.marca||'Geladinho Master')}</p>`;
+}
+document.addEventListener('input',e=>{if(e.target.closest('#mod-rendimento,#mod-compras,#mod-atacado,#mod-perdas,#mod-revendedores,#mod-tecnica,#mod-resultados'))masterCalc();});
+function listaSimples(chave,el,fmt){const a=dados[chave]||[];$(el).innerHTML=a.length?a.slice().reverse().map(x=>`<div class="item">${fmt(x)}</div>`).join(''):'<p class="vazio">Nada registrado ainda.</p>';}
+function renderMaster(){
+ listaSimples('laboratorio','#labLista',x=>`<strong>${esc(x.nome)}</strong> · nota ${x.nota}<br>${esc(x.obs)}`);
+ listaSimples('planos','#plaLista',x=>`<strong>${esc(x.sabor)}</strong> · ${x.qtd} un. · ${fmtData(x.data)}<br>${esc(x.etapa)}`);
+ listaSimples('qualidade','#quaLista',x=>`<strong>${esc(x.lote)}</strong> · ${x.temp}°C · ${esc(x.defeito)} · nota ${x.nota}`);
+ listaSimples('fornecedores','#forLista',x=>`<strong>${esc(x.nome)}</strong> · ${esc(x.prod)} · ${BRL(x.preco)} ${x.fone?`<br><a href="${linkWhats(x.fone,'Olá! Quero cotar '+x.prod)}" target="_blank" rel="noopener">WhatsApp</a>`:''}`);
+ listaSimples('financeiro','#finLista',x=>`${x.tipo==='entrada'?'＋':'－'} <strong>${BRL(x.valor)}</strong> · ${esc(x.desc)}`);
+ masterCalc();
+}
+$('#labAdd').onclick=()=>{if(!$('#labNome').value.trim())return alert('Informe o teste.');dados.laboratorio.push({nome:$('#labNome').value,nota:num($('#labNota')),obs:$('#labObs').value});salvar();renderMaster();};
+$('#plaAdd').onclick=()=>{dados.planos.push({sabor:$('#plaSabor').value,qtd:num($('#plaQtd')),data:$('#plaData').value||hojeISO(),etapa:$('#plaEtapa').value});salvar();renderMaster();};
+$('#quaAdd').onclick=()=>{dados.qualidade.push({lote:$('#quaLote').value,temp:num($('#quaTemp')),defeito:$('#quaDefeito').value,nota:num($('#quaNota'))});salvar();renderMaster();};
+$('#forAdd').onclick=()=>{dados.fornecedores.push({nome:$('#forNome').value,prod:$('#forProd').value,preco:num($('#forPreco')),fone:$('#forFone').value});salvar();renderMaster();};
+$('#finAdd').onclick=()=>{dados.financeiro.push({desc:$('#finDesc').value,valor:num($('#finValor')),tipo:$('#finTipo').value});salvar();renderMaster();};
+$('#ataWhats').onclick=()=>window.open('https://wa.me/?text='+encodeURIComponent($('#ataRes').innerText),'_blank');
+$('#arteCopiar').onclick=()=>navigator.clipboard&&navigator.clipboard.writeText($('#arteTexto').value+' '+$('#artePreco').value);
+renderMaster();
