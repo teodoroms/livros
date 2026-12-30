@@ -59,3 +59,5 @@ small{color:#665}ul{padding-left:20px}li{margin:4px 0}.crumb{font-size:15px}
  .banner img{aspect-ratio:16/9}.filtros select{display:none}
 }
 .combo-capas{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.combo-capas img{border-radius:12px;aspect-ratio:5/8;object-fit:cover;width:100%}
+
+.recebe{border:2px solid #1b7a43;background:#f2fbf5}.assuntos ul{columns:1}.assuntos li{margin:.35em 0}@media(min-width:700px){.assuntos ul{columns:2}}
