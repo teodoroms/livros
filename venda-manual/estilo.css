@@ -75,3 +75,14 @@ a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{o
 .filtros button[aria-pressed="true"]{background:#087f3f;color:#fff;border-color:#087f3f;font-weight:800}
 .vol-nav{line-height:2}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+
+.menu details.submenu{border-top:1px solid #f0e2c8}
+.menu summary{padding:13px 6px;font-weight:800;cursor:pointer;list-style:none}
+.menu summary::-webkit-details-marker{display:none}
+.menu summary::after{content:" ▸";color:#087f3f}
+.menu details[open] summary::after{content:" ▾"}
+.menu details a{padding-left:22px;border-top:1px dashed #f0e2c8;font-weight:600}
+.arvore,.arvore ul{list-style:none;padding-left:18px}
+.arvore>li{margin:14px 0}.arvore li{margin:6px 0}
+.arvore details summary{font-weight:800;cursor:pointer;padding:6px 0}
+.contato-teaser{text-align:center}
