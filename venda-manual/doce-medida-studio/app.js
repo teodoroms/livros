@@ -1,0 +1,6 @@
+const $=id=>document.getElementById(id);function show(id){document.querySelectorAll("section[data-m]").forEach(s=>s.style.display=s.dataset.m==id?"block":"none")}
+function escala(){let f=+$("fator").value||1;$("outEscala").textContent="Multiplique cada ingrediente por "+f.toFixed(2)}
+function custo(){let c=+$("custo").value||0,m=+$("margem").value||100;$("outCusto").textContent="Preço sugerido: R$ "+(c*(1+m/100)).toFixed(2).replace(".",",")}
+function calda(){let t=+$("temp").value;$("outCalda").textContent=t<105?"Calda leve":t<115?"Fio fino/médio":t<125?"Bala mole":t<145?"Bala dura":t<165?"Caramelo claro":"Caramelo escuro — cuidado"}
+function validade(){let d=new Date($("fab").value);d.setDate(d.getDate()+(+$("dias").value||3));$("outVal").textContent="Validade estimada: "+d.toLocaleDateString("pt-BR")}
+function compras(){let n=+$("receitas").value||1;$("outCompras").textContent="Para "+n+" receita(s): leite condensado "+(395*n)+" g, açúcar "+(200*n)+" g, farinha "+(250*n)+" g (ajuste à sua receita)."}
