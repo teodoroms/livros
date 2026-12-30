@@ -10,7 +10,8 @@
 <body><div class="topbar"><div class="topbar-in"><button class="menu-btn" aria-label="Abrir menu" aria-expanded="false">☰</button><a class="marca" href="../index.html">Livros do Teodoro</a>
 <form class="busca" action="../index.html" method="get" role="search"><input id="busca" name="q" type="search" placeholder="Buscar livro, receita, tema..." aria-label="Buscar na loja"><button type="submit">Buscar</button></form></div>
 <nav class="menu" aria-label="Menu da loja"><a href="../index.html">Todos os livros</a><a href="colecao-brigadeiro.html">Coleção Brigadeiro — 9 livros</a><a href="../calculadora-brigadeiros/">Calculadora de brigadeiros grátis</a>
-<a href="../brigadeiro-studio/">Brigadeiro Studio grátis — 16 módulos</a><a href="https://wa.me/5511952542030">WhatsApp do autor</a></nav></div>
+<a href="../brigadeiro-studio/">Brigadeiro Studio grátis — 16 módulos</a><a href="#sac">SAC — dúvidas, reclamações e sugestões</a>
+<a href="https://wa.me/5511952542030">WhatsApp do autor</a></nav></div>
 <main><p class="crumb"><a href="../index.html">← Todos os livros</a></p><h1>Combo 3 Receitas</h1>
 <p class="sub">Três cozinhas numa compra só, direto do autor.</p>
 <div class="combo-capas"><img src="../capas/brigadeiro-sem-segredo.svg" alt="Capa de Brigadeiro sem Segredo"><img src="../capas/ovo-sem-misterio.svg" alt="Capa de Ovo sem Mistério"><img src="../capas/sabores-da-bolivia.svg" alt="Capa de Sabores da Bolívia"></div>
@@ -18,17 +19,20 @@
 <p>121 páginas no total, EPUB + PDF dos três livros, entrega pelo WhatsApp em até 24h após confirmar o pagamento. 7 dias para desistir (CDC, art. 49).</p>
 <p class="price grande">R$ 39,90 <small>em vez de R$ 59,70 separados</small></p>
 <p><strong>Link de pagamento do combo em preparação.</strong> Quer garantir pelo mesmo preço? Chame no WhatsApp.</p>
-<a class="btn" data-medicao="clique-combo-whatsapp" href="https://wa.me/5511952542030?text=Quero%20o%20Combo%203%20Receitas%20por%20R%24%2039%2C90">Pedir o combo no WhatsApp</a></section><section class="box recebe"><h2>O que você recebe no combo</h2><ul><li><strong>3 livros em EPUB</strong> — letra ajustável no celular</li><li><strong>3 livros em PDF</strong> — abre em qualquer aparelho</li><li><strong>Brinde surpresa: Calculadora de Brigadeiros + Brigadeiro Studio offline, tabela do ovo e glossário boliviano</strong></li><li>Entrega pelo WhatsApp em até 24h após a confirmação</li><li>7 dias para desistir (CDC, art. 49)</li></ul></section><section class="box assuntos"><h2>Todos os assuntos do combo</h2><ul><li><a href="brigadeiro-sem-segredo.html">Brigadeiro sem Segredo</a> — 92 assuntos listados na página do livro</li><li><a href="ovo-sem-misterio.html">Ovo sem Mistério</a> — 61 assuntos listados na página do livro</li><li><a href="sabores-da-bolivia.html">Sabores da Bolívia</a> — 48 assuntos listados na página do livro</li></ul><p>Clique em cada livro para ver a lista completa, assunto por assunto.</p></section><p class="aviso-auto"><strong>Novidade em breve:</strong> a entrega do livro será automatizada. Por enquanto, o envio é feito pelo autor no WhatsApp, em até 24h após a confirmação do pagamento.</p><section class="box formulario" id="enviar-comprovante"><h2>Já pagou? Preencha e envie pelo WhatsApp</h2>
-<p>Preencha aqui, toque no botão e o WhatsApp abre com a mensagem pronta para o autor. Aí é só anexar a foto do comprovante na conversa e enviar.</p>
-<form id="form-comprovante">
+<a class="btn" data-medicao="clique-combo-whatsapp" href="https://wa.me/5511952542030?text=Quero%20o%20Combo%203%20Receitas%20por%20R%24%2039%2C90">Pedir o combo no WhatsApp</a></section><section class="box recebe"><h2>O que você recebe no combo</h2><ul><li><strong>3 livros em EPUB</strong> — letra ajustável no celular</li><li><strong>3 livros em PDF</strong> — abre em qualquer aparelho</li><li><strong>Brinde surpresa: Calculadora de Brigadeiros + Brigadeiro Studio offline, tabela do ovo e glossário boliviano</strong></li><li>Entrega pelo WhatsApp em até 24h após a confirmação</li><li>7 dias para desistir (CDC, art. 49)</li></ul></section><section class="box assuntos"><h2>Todos os assuntos do combo</h2><ul><li><a href="brigadeiro-sem-segredo.html">Brigadeiro sem Segredo</a> — 92 assuntos listados na página do livro</li><li><a href="ovo-sem-misterio.html">Ovo sem Mistério</a> — 61 assuntos listados na página do livro</li><li><a href="sabores-da-bolivia.html">Sabores da Bolívia</a> — 48 assuntos listados na página do livro</li></ul><p>Clique em cada livro para ver a lista completa, assunto por assunto.</p></section><p class="aviso-auto"><strong>Novidade em breve:</strong> a entrega do livro será automatizada. Por enquanto, o envio é feito pelo autor no WhatsApp, em até 24h após a confirmação do pagamento.</p><section class="box formulario" id="sac"><span id="enviar-comprovante"></span><h2>SAC — fale com o autor</h2>
+<p>Dúvida, reclamação, sugestão ou comprovante de pagamento: preencha aqui, toque no botão e o WhatsApp abre com a mensagem pronta para o autor. Se for comprovante, anexe a foto na conversa e envie.</p>
+<form id="form-sac">
 <label for="fc-nome">Seu nome</label><input id="fc-nome" name="nome" required autocomplete="name" placeholder="Ex.: Maria Silva">
-<label for="fc-livro">Livro comprado</label><input id="fc-livro" name="livro" required value="Combo 3 Receitas" readonly>
+<label for="fc-tipo">Tipo de mensagem</label><select id="fc-tipo" name="tipo"><option value="comprovante">Comprovante de pagamento</option><option value="duvida">Dúvida</option><option value="reclamacao">Reclamação</option><option value="sugestao">Sugestão</option></select>
+<label for="fc-livro">Livro ou assunto</label><input id="fc-livro" name="livro" value="Combo 3 Receitas" placeholder="Ex.: Brigadeiro sem Segredo">
+<label for="fc-msg">Sua mensagem</label><textarea id="fc-msg" name="mensagem" rows="3" placeholder="Escreva aqui sua dúvida, reclamação ou sugestão"></textarea>
+<div id="campos-pagamento">
 <label for="fc-forma">Forma de pagamento</label><select id="fc-forma" name="forma"><option>Pix</option><option>Cartão de crédito</option><option>Cartão de débito</option><option>Boleto</option><option>Outro</option></select>
 <label for="fc-valor">Valor pago (R$)</label><input id="fc-valor" name="valor" inputmode="decimal" placeholder="Ex.: 19,90">
 <label for="fc-data">Data do pagamento</label><input id="fc-data" name="data" type="date">
-<label for="fc-obs">Observação (opcional)</label><textarea id="fc-obs" name="obs" rows="2" placeholder="Ex.: paguei pelo Pix da minha filha"></textarea>
+</div>
 <button type="submit">Enviar para o WhatsApp do autor</button>
 <p><small>Nunca envie senha nem dados do cartão. O pagamento é conferido no painel do PagBank antes do envio do livro.</small></p>
 </form></section>
 <script src="../formulario.js" defer></script></main>
-<footer><p>© 2026 Teodoro Machado da Silva.</p></footer><script src="../loja.js" defer></script><script src="../medicao.js" defer></script></body></html>
+<footer><p>© 2026 Teodoro Machado da Silva.</p><p class="sac-rodape"><a href="#sac">SAC — dúvidas, reclamações, sugestões e comprovante</a> · <a href="https://wa.me/5511952542030">WhatsApp do autor</a></p></footer><script src="../loja.js" defer></script><script src="../medicao.js" defer></script></body></html>
