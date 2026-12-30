@@ -7,52 +7,73 @@
 <meta property="og:type" content="website"><meta property="og:locale" content="pt_BR">
 <meta property="og:site_name" content="Ebooks de Teodoro Machado da Silva">
 <meta property="og:title" content="Ebooks de Teodoro Machado da Silva — receitas, curiosidades e trabalho"><meta property="og:description" content="Compre direto do autor: receitas, cozinha boliviana, ilusões de ótica, lugares estranhos e direitos no trabalho. EPUB + PDF, entrega pelo WhatsApp em até 24h, 7 dias para desistir.">
-<meta property="og:url" content="https://teodoroms.github.io/livros/venda-manual/"><meta property="og:image" content="https://teodoroms.github.io/livros/venda-manual/capas/brigadeiro-sem-segredo.svg">
+<meta property="og:url" content="https://teodoroms.github.io/livros/venda-manual/"><meta property="og:image" content="https://teodoroms.github.io/livros/venda-manual/banner.svg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Ebooks de Teodoro Machado da Silva — receitas, curiosidades e trabalho"><meta name="twitter:description" content="Compre direto do autor: receitas, cozinha boliviana, ilusões de ótica, lugares estranhos e direitos no trabalho. EPUB + PDF, entrega pelo WhatsApp em até 24h, 7 dias para desistir.">
-<meta name="twitter:image" content="https://teodoroms.github.io/livros/venda-manual/capas/brigadeiro-sem-segredo.svg">
-<link rel="stylesheet" href="../estilo.css">
+<meta name="twitter:image" content="https://teodoroms.github.io/livros/venda-manual/banner.svg">
+<link rel="stylesheet" href="estilo.css">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "name": "Ebooks de Teodoro Machado da Silva", "itemListElement": [{"@type": "ListItem", "position": 1, "url": "https://teodoroms.github.io/livros/venda-manual/livros/brigadeiro-sem-segredo.html", "name": "Brigadeiro sem Segredo"}, {"@type": "ListItem", "position": 2, "url": "https://teodoroms.github.io/livros/venda-manual/livros/ovo-sem-misterio.html", "name": "Ovo sem Mistério"}, {"@type": "ListItem", "position": 3, "url": "https://teodoroms.github.io/livros/venda-manual/livros/sabores-da-bolivia.html", "name": "Sabores da Bolívia"}, {"@type": "ListItem", "position": 4, "url": "https://teodoroms.github.io/livros/venda-manual/livros/ilusoes-de-otica.html", "name": "Ilusões de Ótica"}, {"@type": "ListItem", "position": 5, "url": "https://teodoroms.github.io/livros/venda-manual/livros/lugares-estranhos-do-planeta.html", "name": "Lugares Estranhos do Planeta"}, {"@type": "ListItem", "position": 6, "url": "https://teodoroms.github.io/livros/venda-manual/livros/quem-nao-sabe-se-lasca.html", "name": "Quem Não Sabe, Se Lasca"}]}</script>
 </head><body>
-<header class="top"><h1>Ebooks de Teodoro Machado da Silva</h1>
-<p class="sub">Direto do autor, sem intermediário. Escolha o livro, veja a amostra, pague pelo PagBank e receba <strong>EPUB + PDF</strong> no WhatsApp.</p>
-<div class="chips"><span class="chip">Entrega em até 24h após confirmar</span><span class="chip">7 dias para desistir (CDC, art. 49)</span><span class="chip">Pix, boleto ou cartão</span></div></header>
-<main><section class="grid" aria-label="Livros à venda"><article class="card">
+<div class="topbar"><div class="topbar-in">
+<button class="menu-btn" aria-label="Abrir menu" aria-expanded="false">☰</button>
+<a class="marca" href="index.html">Livros do Teodoro</a>
+<form class="busca" action="index.html" method="get" role="search"><input id="busca" name="q" type="search" placeholder="Buscar livro, receita, tema..." aria-label="Buscar na loja"><button type="submit">Buscar</button></form>
+</div><nav class="menu" aria-label="Menu da loja">
+<a href="index.html">Todos os livros</a>
+<a href="index.html?q=receita">Receitas</a>
+<a href="index.html?q=bolivia">Bolívia</a>
+<a href="index.html?q=curiosidade">Curiosidades</a>
+<a href="index.html?q=trabalho">Trabalho e direitos</a>
+<a href="index.html#como-comprar">Como comprar</a>
+<a href="https://wa.me/5511952542030">WhatsApp do autor</a>
+</nav></div>
+<section class="banner"><img src="banner.svg" alt="Mesa com brigadeiros, salteña boliviana, livro aberto e quadro do Salar de Uyuni" width="1280" height="549" fetchpriority="high">
+<div class="banner-txt"><h1>Ebooks de Teodoro Machado da Silva</h1><p>Direto do autor, sem intermediário. EPUB + PDF no seu WhatsApp.</p></div></section>
+<header><div class="chips"><span class="chip">Entrega em até 24h após confirmar</span><span class="chip">7 dias para desistir (CDC, art. 49)</span><span class="chip">Pix, boleto ou cartão</span></div>
+<div class="filtros" aria-label="Filtrar livros">
+<button type="button" data-cat="todas" class="ativo">Todos</button>
+<button type="button" data-cat="receitas">Receitas</button>
+<button type="button" data-cat="bolivia">Bolívia</button>
+<button type="button" data-cat="curiosidades">Curiosidades</button>
+<button type="button" data-cat="trabalho">Trabalho</button>
+<select id="ordem" aria-label="Ordenar livros"><option value="">Ordenar</option><option value="menor">Menor preço</option><option value="maior">Maior preço</option><option value="nome">Nome A-Z</option></select>
+</div><p id="resultado" aria-live="polite"></p></header>
+<main><section class="grid" id="grade" aria-label="Livros à venda"><article class="card" data-categoria="receitas" data-preco="19.90" data-titulo="Brigadeiro sem Segredo" data-busca="Brigadeiro sem Segredo Receitas e confeitaria doce chocolate leite condensado festa enrolar vender confeitaria sobremesa 48 receitas de brigadeiro e doces de leite condensado, com o ponto certo para cobertura, colher, recheio e enrolar.">
 <img src="capas/brigadeiro-sem-segredo.svg" alt="Capa do ebook Brigadeiro sem Segredo, de Teodoro Machado da Silva" width="480" height="768" loading="eager" decoding="async">
 <p class="cat">Receitas e confeitaria</p><h2>Brigadeiro sem Segredo</h2>
 <p>Brigadeiro mole demais, duro demais ou açucarado? O problema quase sempre é o ponto — e ponto se aprende. São 48 receitas originais de brigadeiro e doces de leite condensado, com m…</p>
 <p class="meta">41 páginas · EPUB + PDF · entrega pelo WhatsApp</p>
 <p class="price">R$ 19,90</p>
 <a class="btn" href="livros/brigadeiro-sem-segredo.html">Ver amostra e comprar</a></article>
-<article class="card">
+<article class="card" data-categoria="receitas" data-preco="19.90" data-titulo="Ovo sem Mistério" data-busca="Ovo sem Mistério Receitas fáceis omelete maionese clara neve gema cafe manha quiche receita facil 48 receitas com ovo: gema mole, clara em neve, omeletes, quiche e maionese sem talhar.">
 <img src="capas/ovo-sem-misterio.svg" alt="Capa do ebook Ovo sem Mistério, de Teodoro Machado da Silva" width="480" height="768" loading="eager" decoding="async">
 <p class="cat">Receitas fáceis</p><h2>Ovo sem Mistério</h2>
 <p>Gema mole, clara em neve e maionese sem talhar deixam de ser sorte quando você entende o ponto. São 48 receitas com medidas e tempos de referência: café da manhã, omeletes, quiche,…</p>
 <p class="meta">33 páginas · EPUB + PDF · entrega pelo WhatsApp</p>
 <p class="price">R$ 19,90</p>
 <a class="btn" href="livros/ovo-sem-misterio.html">Ver amostra e comprar</a></article>
-<article class="card">
+<article class="card" data-categoria="bolivia" data-preco="19.90" data-titulo="Sabores da Bolívia" data-busca="Sabores da Bolívia Cozinha boliviana boliviana saltena sopa mani pique macho silpancho majadito andina comida 40 receitas tradicionais bolivianas em português: salteña, sopa de maní, pique macho, silpancho e majadito.">
 <img src="capas/sabores-da-bolivia.svg" alt="Capa do ebook Sabores da Bolívia, de Teodoro Machado da Silva" width="480" height="768" loading="lazy" decoding="async">
 <p class="cat">Cozinha boliviana</p><h2>Sabores da Bolívia</h2>
 <p>Salteña suculenta, sopa de maní, pique macho, silpancho e majadito numa viagem pela cozinha boliviana. São 40 receitas tradicionais reescritas em português, com medidas, história, …</p>
 <p class="meta">47 páginas · EPUB + PDF · entrega pelo WhatsApp</p>
 <p class="price">R$ 19,90</p>
 <a class="btn" href="livros/sabores-da-bolivia.html">Ver amostra e comprar</a></article>
-<article class="card">
+<article class="card" data-categoria="curiosidades" data-preco="14.90" data-titulo="Ilusões de Ótica" data-busca="Ilusões de Ótica Curiosidades e ciência olho cerebro visao truque desenho lua cor linha ciencia curiosidade 24 capítulos curtos sobre ilusões clássicas, cores, linhas e por que o cérebro enxerga o que não está lá.">
 <img src="capas/ilusoes-de-otica.svg" alt="Capa do ebook Ilusões de Ótica, de Teodoro Machado da Silva" width="480" height="768" loading="lazy" decoding="async">
 <p class="cat">Curiosidades e ciência</p><h2>Ilusões de Ótica</h2>
 <p>Linhas iguais que parecem diferentes, cores idênticas que mudam conforme o fundo e a Lua gigante que encolhe ao subir no céu. Em 24 capítulos curtos, você passeia pelas ilusões clá…</p>
 <p class="meta">52 páginas · EPUB + PDF · entrega pelo WhatsApp</p>
 <p class="price">R$ 14,90</p>
 <a class="btn" href="livros/ilusoes-de-otica.html">Ver amostra e comprar</a></article>
-<article class="card">
+<article class="card" data-categoria="curiosidades" data-preco="14.90" data-titulo="Lugares Estranhos do Planeta" data-busca="Lugares Estranhos do Planeta Curiosidades e viagem viagem mundo pripyat lago salar deserto cidade fantasma curiosidade planeta 24 lugares reais que parecem inventados, da cidade esvaziada ao lago vermelho e à igreja na mina de sal.">
 <img src="capas/lugares-estranhos-do-planeta.svg" alt="Capa do ebook Lugares Estranhos do Planeta, de Teodoro Machado da Silva" width="480" height="768" loading="lazy" decoding="async">
 <p class="cat">Curiosidades e viagem</p><h2>Lugares Estranhos do Planeta</h2>
 <p>Uma cidade esvaziada numa única tarde, um lago vermelho, dunas com lagoas de chuva e uma igreja dentro de uma mina de sal. São 24 lugares reais que parecem inventados — Pripyat, Ha…</p>
 <p class="meta">53 páginas · EPUB + PDF · entrega pelo WhatsApp</p>
 <p class="price">R$ 14,90</p>
 <a class="btn" href="livros/lugares-estranhos-do-planeta.html">Ver amostra e comprar</a></article>
-<article class="card">
+<article class="card" data-categoria="trabalho" data-preco="19.90" data-titulo="Quem Não Sabe, Se Lasca" data-busca="Quem Não Sabe, Se Lasca Trabalho e direitos trabalho direitos salario clt contrato ferias fgts demissao chefe emprego Direitos no trabalho em linguagem simples: salário, contrato, férias, FGTS e o que assinar sem cair em armadilha.">
 <img src="capas/quem-nao-sabe-se-lasca.svg" alt="Capa do ebook Quem Não Sabe, Se Lasca, de Teodoro Machado da Silva" width="480" height="768" loading="lazy" decoding="async">
 <p class="cat">Trabalho e direitos</p><h2>Quem Não Sabe, Se Lasca</h2>
 <p>Quem não conhece os próprios direitos descobre depois: quando o salário vem menor, quando assina papel sem entender ou quando uma conversa bonita empurra uma responsabilidade que n…</p>
@@ -68,9 +89,9 @@
 <p><strong>Arrependimento:</strong> compra online tem <strong>7 dias corridos</strong> para desistir, conforme o art. 49 do Código de Defesa do Consumidor. É só chamar no WhatsApp que o reembolso é feito pelo mesmo meio de pagamento.</p>
 <p><small>Nunca envie senha nem dados do cartão. O pagamento é feito só na página do PagBank.</small></p>
 </section>
-<section class="box"><h2>Como comprar</h2><ol>
+<section class="box" id="como-comprar"><h2>Como comprar</h2><ol>
 <li>Abra o livro e leia a amostra grátis.</li>
 <li>Toque em <strong>Comprar pelo PagBank</strong> e pague (Pix, boleto ou cartão).</li>
 <li>Envie o comprovante pelo WhatsApp <a href="https://wa.me/5511952542030">+55 11 95254-2030</a>.</li>
 <li>O pagamento é conferido no painel e o EPUB + PDF chegam no seu WhatsApp.</li></ol></section>
-</main><footer><p>© 2026 Teodoro Machado da Silva. Texto e imagens produzidos com auxílio de inteligência artificial e revisados pelo autor.</p></footer></body></html>
+</main><footer><p>© 2026 Teodoro Machado da Silva. Texto e imagens produzidos com auxílio de inteligência artificial e revisados pelo autor.</p></footer><script src="loja.js" defer></script></body></html>
