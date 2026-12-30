@@ -67,3 +67,11 @@ small{color:#665}ul{padding-left:20px}li{margin:4px 0}.crumb{font-size:15px}
 .aviso-auto{background:#fff7e6;border:1px solid #ead9bd;border-radius:14px;padding:12px 14px;margin:14px 0}
 
 .sac-rodape{margin-top:10px}.sac-rodape a{font-weight:700}
+
+/* Biblioteca do Mateiro + acessibilidade (2026-12-30) */
+.skip{position:absolute;left:-9999px;top:0;background:#241a12;color:#fff;padding:10px 16px;z-index:99;border-radius:0 0 12px 0}
+.skip:focus{left:0}
+a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #0b6e3a;outline-offset:2px}
+.filtros button[aria-pressed="true"]{background:#087f3f;color:#fff;border-color:#087f3f;font-weight:800}
+.vol-nav{line-height:2}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}

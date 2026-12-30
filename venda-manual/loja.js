@@ -24,8 +24,10 @@ function aplicar(){
 }
 input.addEventListener("input",aplicar);
 document.querySelectorAll(".filtros button[data-cat]").forEach(function(b){b.addEventListener("click",function(){
- document.querySelectorAll(".filtros button[data-cat]").forEach(function(x){x.classList.remove("ativo");});
- b.classList.add("ativo");categoria=b.dataset.cat;aplicar();});});
+ document.querySelectorAll(".filtros button[data-cat]").forEach(function(x){x.classList.remove("ativo");x.setAttribute("aria-pressed","false");});
+ b.classList.add("ativo");b.setAttribute("aria-pressed","true");categoria=b.dataset.cat;aplicar();});});
+document.addEventListener("keydown",function(e){if(e.key==="Escape"&&menu&&menu.classList.contains("aberto")){menu.classList.remove("aberto");if(menuBtn)menuBtn.setAttribute("aria-expanded","false");}
+if(e.key==="/"&&input&&document.activeElement!==input&&!/INPUT|TEXTAREA/.test(document.activeElement.tagName)){e.preventDefault();input.focus();}});
 
 var inicial=new URLSearchParams(location.search).get("q");if(inicial)input.value=inicial;
 aplicar();
