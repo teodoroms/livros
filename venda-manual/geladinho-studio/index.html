@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Geladinho Studio grátis — calculadora de custo, sabores, produção, estoque e encomendas</title>
+<meta name="description" content="Sistema grátis no celular para quem faz e vende geladinho gourmet, sacolé e chup-chup: calculadora de custo e preço, escalar receita, sabores e combinações, produção e lotes, estoque, validade, encomendas, clientes no WhatsApp, etiquetas, cardápio, conservação e solução de problemas. Sem cadastro, dados salvos no aparelho com backup.">
+<meta name="keywords" content="geladinho gourmet, sacolé, chup-chup, calculadora geladinho, custo geladinho, preço de venda geladinho, sabores de geladinho, produção de geladinho, estoque, validade, encomendas, cardápio geladinho, etiqueta geladinho">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://teodoroms.github.io/livros/venda-manual/geladinho-studio/">
+<meta name="author" content="Teodoro Machado da Silva">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Geladinho Studio">
+<meta property="og:title" content="Geladinho Studio grátis — do custo à venda do seu geladinho">
+<meta property="og:description" content="12 módulos no celular: calculadora de custo e preço, sabores, produção, estoque, validade, encomendas, clientes, etiquetas e cardápio. Grátis, sem cadastro.">
+<meta property="og:url" content="https://teodoroms.github.io/livros/venda-manual/geladinho-studio/">
+<meta property="og:image" content="https://teodoroms.github.io/livros/venda-manual/geladinho-studio/imagens/banner.svg">
+<meta property="og:image:alt" content="Geladinhos gourmet coloridos em saquinhos sobre gelo">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Geladinho Studio grátis">
+<meta name="twitter:description" content="Calculadora de custo, sabores, produção, estoque, validade, encomendas e cardápio para geladinho gourmet, sacolé e chup-chup.">
+<meta name="twitter:image" content="https://teodoroms.github.io/livros/venda-manual/geladinho-studio/imagens/banner.svg">
+<meta name="theme-color" content="#fff7ed">
+<link rel="icon" href="imagens/banner.svg">
+<link rel="stylesheet" href="estilo.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Geladinho Studio","url":"https://teodoroms.github.io/livros/venda-manual/geladinho-studio/","applicationCategory":"BusinessApplication","operatingSystem":"Web","inLanguage":"pt-BR","browserRequirements":"Requires JavaScript","offers":{"@type":"Offer","price":"0","priceCurrency":"BRL"},"author":{"@type":"Person","name":"Teodoro Machado da Silva"},"description":"Sistema grátis com 12 módulos para geladinho gourmet, sacolé e chup-chup: calculadora de custo e preço, escalar receita, sabores e combinações, produção e lotes, estoque, validade, encomendas, clientes no WhatsApp, etiquetas, cardápio, conservação e solução de problemas.","featureList":["Calculadora de custo e preço de venda","Escalar receita por quantidade ou volume","Sabores e combinações que vendem","Produção e controle de lotes","Estoque de ingredientes e saquinhos","Validade e alerta de vencimento","Encomendas com sinal e entrega","Clientes com botão de WhatsApp","Etiquetas para imprimir","Cardápio para compartilhar","Conservação e congelamento","Problemas comuns e soluções","Backup dos dados em arquivo"]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"O Geladinho Studio é grátis mesmo?","acceptedAnswer":{"@type":"Answer","text":"Sim. Todos os 12 módulos são grátis, sem cadastro e sem mensalidade. É só abrir no celular e usar."}},
+{"@type":"Question","name":"Onde ficam meus dados de estoque, encomendas e clientes?","acceptedAnswer":{"@type":"Answer","text":"Os dados ficam salvos no seu próprio aparelho, no navegador. Use o botão de exportar backup de vez em quando e guarde o arquivo; se trocar de celular, importe o backup no aparelho novo."}},
+{"@type":"Question","name":"Como calculo o preço de venda do geladinho?","acceptedAnswer":{"@type":"Answer","text":"Some o custo dos ingredientes da receita, divida pela quantidade de geladinhos, acrescente saquinho, energia e sua mão de obra, e aplique a margem de lucro desejada. A calculadora do Geladinho Studio faz essa conta automaticamente."}},
+{"@type":"Question","name":"Quanto tempo o geladinho dura no freezer?","acceptedAnswer":{"@type":"Answer","text":"Bem fechado e mantido congelado sem descongelar, o geladinho caseiro mantém boa qualidade por cerca de 30 a 60 dias. O módulo de validade ajuda a controlar a data de cada lote."}},
+{"@type":"Question","name":"Funciona para sacolé e chup-chup também?","acceptedAnswer":{"@type":"Answer","text":"Sim. Geladinho, sacolé, chup-chup, dindin e flau são o mesmo produto com nomes diferentes por região; todos os módulos servem para qualquer um deles."}}
+]}
+</script>
+</head>
+<body>
+<div class="topo-fixo">
+  <header class="topo">
+    <button id="btnMenu" class="menu-btn" aria-label="Abrir menu de módulos" aria-expanded="false" aria-controls="menu">☰</button>
+    <div class="marca"><strong>Geladinho Studio</strong><span>calcular • produzir • vender</span></div>
+    <a class="topo-link" href="../">Loja</a>
+  </header>
+  <nav id="barraModulos" class="barra-modulos" aria-label="Módulos — toque para abrir"></nav>
+  <nav id="menu" class="menu" aria-label="Menu de módulos do Geladinho Studio"></nav>
+</div>
+
+<main>
+  <section class="hero">
+    <img src="imagens/banner.svg" alt="Geladinhos gourmet coloridos em saquinhos transparentes sobre gelo picado" fetchpriority="high" width="1536" height="864">
+    <div class="hero-txt">
+      <h1>Geladinho Studio</h1>
+      <p>Central grátis para quem faz e vende <strong>geladinho gourmet, sacolé e chup-chup</strong>: descubra o custo real, acerte o preço, organize produção, estoque, validade e encomendas — tudo no celular, sem cadastro. Seus dados ficam salvos neste aparelho; faça backup de vez em quando.</p>
+      <div class="acoes">
+        <button data-ir="calculadora">Calcular custo e preço</button>
+        <button class="claro" data-ir="encomendas">Nova encomenda</button>
+        <a class="botao claro" href="../calculadora-brigadeiros/">Calculadora de brigadeiros</a>
+        <a class="botao claro" href="../">Loja de livros</a>
+        <a class="botao claro" href="../livros/colecao-biblioteca-geladinho.html">Biblioteca do Geladinho — 9 livros</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="cartao" id="secao-modulos">
+    <h2>12 módulos</h2>
+    <p class="dica">Toque em um módulo — todos também ficam na barra fixa do topo e no menu ☰.</p>
+    <div id="modulos" class="grade-modulos"></div>
+  </section>
+
+  <!-- 1 CALCULADORA -->
+  <section class="cartao modulo" id="mod-calculadora">
+    <h2>🧮 Calculadora de custo e preço</h2>
+    <p class="dica">Informe os ingredientes de <strong>uma receita</strong>. O custo por geladinho e o preço sugerido aparecem na hora.</p>
+    <div id="calcIngredientes"></div>
+    <button class="claro" id="calcAdd">+ Adicionar ingrediente</button>
+    <div class="grade2">
+      <label>Rende quantos geladinhos?<input id="calcRendimento" type="number" inputmode="numeric" min="1" value="20"></label>
+      <label>Saquinho + elástico (R$ por unidade)<input id="calcSaquinho" type="number" inputmode="decimal" step="0.01" min="0" value="0.10"></label>
+      <label>Energia + gás da receita (R$)<input id="calcEnergia" type="number" inputmode="decimal" step="0.01" min="0" value="1.50"></label>
+      <label>Sua mão de obra na receita (R$)<input id="calcMaoObra" type="number" inputmode="decimal" step="0.01" min="0" value="10"></label>
+      <label>Margem de lucro desejada (%)<input id="calcMargem" type="number" inputmode="numeric" min="0" value="100"></label>
+      <label>Preço que você cobra hoje (R$)<input id="calcPrecoAtual" type="number" inputmode="decimal" step="0.01" min="0" value="4"></label>
+    </div>
+    <div class="resultado" id="calcResultado" aria-live="polite"></div>
+  </section>
+
+  <!-- 2 ESCALAR -->
+  <section class="cartao modulo" id="mod-escalar">
+    <h2>📏 Escalar receita</h2>
+    <p class="dica">Receita base rende <input class="inline" id="escBaseRende" type="number" inputmode="numeric" min="1" value="20"> geladinhos de <input class="inline" id="escBaseMl" type="number" inputmode="numeric" min="1" value="100"> ml. Quero fazer <input class="inline" id="escQuero" type="number" inputmode="numeric" min="1" value="100"> geladinhos.</p>
+    <div id="escIngredientes"></div>
+    <button class="claro" id="escAdd">+ Adicionar ingrediente</button>
+    <div class="resultado" id="escResultado" aria-live="polite"></div>
+  </section>
+
+  <!-- 3 SABORES -->
+  <section class="cartao modulo" id="mod-sabores">
+    <h2>🍓 Sabores e combinações</h2>
+    <img class="foto-modulo" src="imagens/sabores.svg" alt="Ingredientes frescos para geladinho: morango, maracujá, coco, manga e hortelã" loading="lazy" width="1024" height="1024">
+    <p class="dica">Toque em um sabor para ver a base, o toque especial e a combinação que vende. Use a busca para filtrar.</p>
+    <label>Buscar sabor<input id="saborBusca" type="search" placeholder="Ex.: maracujá, chocolate, ninho…"></label>
+    <div id="listaSabores" class="lista-sabores"></div>
+    <div class="resultado" id="saborDetalhe" aria-live="polite"></div>
+  </section>
+
+  <!-- 4 PRODUÇÃO -->
+  <section class="cartao modulo" id="mod-producao">
+    <h2>🏭 Produção e lotes</h2>
+    <img class="foto-modulo" src="imagens/producao.svg" alt="Produção caseira de geladinhos com jarra medidora, funil e saquinhos alinhados" loading="lazy" width="1024" height="1024">
+    <div class="grade2">
+      <label>Sabor<input id="loteSabor" type="text" placeholder="Ex.: Morango com leite ninho"></label>
+      <label>Quantidade feita<input id="loteQtd" type="number" inputmode="numeric" min="1" value="50"></label>
+      <label>Data de produção<input id="loteData" type="date"></label>
+      <label>Validade (dias)<input id="loteValidadeDias" type="number" inputmode="numeric" min="1" value="45"></label>
+    </div>
+    <button id="loteAdd">Registrar lote</button>
+    <div id="listaLotes"></div>
+  </section>
+
+  <!-- 5 ESTOQUE -->
+  <section class="cartao modulo" id="mod-estoque">
+    <h2>📦 Estoque</h2>
+    <div class="grade2">
+      <label>Item<input id="estNome" type="text" placeholder="Ex.: Leite condensado 395g"></label>
+      <label>Quantidade<input id="estQtd" type="number" inputmode="decimal" step="any" min="0" value="1"></label>
+      <label>Unidade
+        <select id="estUnidade"><option>un</option><option>kg</option><option>g</option><option>L</option><option>ml</option><option>pacote</option><option>caixa</option></select>
+      </label>
+      <label>Avisar quando chegar em<input id="estMinimo" type="number" inputmode="decimal" step="any" min="0" value="2"></label>
+    </div>
+    <button id="estAdd">Adicionar ao estoque</button>
+    <div id="listaEstoque"></div>
+  </section>
+
+  <!-- 6 VALIDADE -->
+  <section class="cartao modulo" id="mod-validade">
+    <h2>⏳ Validade</h2>
+    <p class="dica">Situação de cada lote produzido, do mais urgente para o mais tranquilo. Venda primeiro o que vence antes (primeiro que entra, primeiro que sai).</p>
+    <div id="listaValidade"></div>
+  </section>
+
+  <!-- 7 ENCOMENDAS -->
+  <section class="cartao modulo" id="mod-encomendas">
+    <h2>📋 Encomendas</h2>
+    <div class="grade2">
+      <label>Cliente<input id="encCliente" type="text" placeholder="Nome"></label>
+      <label>WhatsApp (com DDD)<input id="encFone" type="tel" inputmode="tel" placeholder="Ex.: 51 99999-9999"></label>
+      <label>Pedido<input id="encPedido" type="text" placeholder="Ex.: 30 morango + 20 maracujá"></label>
+      <label>Valor total (R$)<input id="encValor" type="number" inputmode="decimal" step="0.01" min="0" value="0"></label>
+      <label>Sinal recebido (R$)<input id="encSinal" type="number" inputmode="decimal" step="0.01" min="0" value="0"></label>
+      <label>Entrega<input id="encEntrega" type="datetime-local"></label>
+    </div>
+    <button id="encAdd">Salvar encomenda</button>
+    <div id="listaEncomendas"></div>
+  </section>
+
+  <!-- 8 CLIENTES -->
+  <section class="cartao modulo" id="mod-clientes">
+    <h2>💬 Clientes no WhatsApp</h2>
+    <div class="grade2">
+      <label>Nome<input id="cliNome" type="text" placeholder="Nome do cliente"></label>
+      <label>WhatsApp (com DDD)<input id="cliFone" type="tel" inputmode="tel" placeholder="Ex.: 51 99999-9999"></label>
+      <label>Sabor favorito<input id="cliSabor" type="text" placeholder="Ex.: Paçoca"></label>
+      <label>Observação<input id="cliObs" type="text" placeholder="Ex.: compra toda sexta"></label>
+    </div>
+    <button id="cliAdd">Salvar cliente</button>
+    <label>Mensagem pronta para enviar
+      <textarea id="cliMensagem" rows="3">Oi! Hoje tem geladinho fresquinho 🍓 Quer que eu reserve os seus? É só responder aqui.</textarea>
+    </label>
+    <div id="listaClientes"></div>
+  </section>
+
+  <!-- 9 ETIQUETAS -->
+  <section class="cartao modulo" id="mod-etiquetas">
+    <h2>🏷️ Etiquetas</h2>
+    <p class="dica">Preencha, gere a folha e imprima (ou salve em PDF pelo botão de imprimir do celular).</p>
+    <div class="grade2">
+      <label>Sua marca<input id="etqMarca" type="text" placeholder="Ex.: Geladinhos da Ana"></label>
+      <label>Sabor<input id="etqSabor" type="text" placeholder="Ex.: Morango gourmet"></label>
+      <label>Preço (R$)<input id="etqPreco" type="number" inputmode="decimal" step="0.01" min="0" value="4"></label>
+      <label>Quantidade de etiquetas<input id="etqQtd" type="number" inputmode="numeric" min="1" max="60" value="24"></label>
+      <label>Fabricação<input id="etqFab" type="date"></label>
+      <label>Validade<input id="etqVal" type="date"></label>
+    </div>
+    <div class="acoes">
+      <button id="etqGerar">Gerar etiquetas</button>
+      <button class="claro" id="etqImprimir">Imprimir folha</button>
+    </div>
+    <div id="folhaEtiquetas" class="folha-etiquetas"></div>
+  </section>
+
+  <!-- 10 CARDÁPIO -->
+  <section class="cartao modulo" id="mod-cardapio">
+    <h2>📖 Cardápio</h2>
+    <img class="foto-modulo" src="imagens/venda.svg" alt="Caixa térmica cheia de geladinhos coloridos sobre gelo para venda" loading="lazy" width="1024" height="1024">
+    <div class="grade2">
+      <label>Sabor<input id="carSabor" type="text" placeholder="Ex.: Maracujá cremoso"></label>
+      <label>Preço (R$)<input id="carPreco" type="number" inputmode="decimal" step="0.01" min="0" value="4"></label>
+      <label>Descrição curta<input id="carDesc" type="text" placeholder="Ex.: com polpa natural"></label>
+      <label>Sua marca (topo do cardápio)<input id="carMarca" type="text" placeholder="Ex.: Geladinhos da Ana"></label>
+    </div>
+    <button id="carAdd">Adicionar sabor ao cardápio</button>
+    <div id="cardapioVisual" class="cardapio-visual"></div>
+    <div class="acoes">
+      <button class="claro" id="carCopiar">Copiar cardápio em texto</button>
+      <button class="claro" id="carWhats">Enviar pelo WhatsApp</button>
+      <button class="claro" id="carImprimir">Imprimir cardápio</button>
+    </div>
+  </section>
+
+  <!-- 11 CONSERVAÇÃO -->
+  <section class="cartao modulo" id="mod-conservacao">
+    <h2>❄️ Conservação</h2>
+    <ul class="lista-guia">
+      <li><strong>Congele rápido:</strong> saquinhos deitados em camada única nas primeiras horas; depois empilhe. Congelamento lento forma cristais grandes e deixa o geladinho aguado.</li>
+      <li><strong>Temperatura:</strong> freezer a −18&nbsp;°C ou menos. Evite abrir toda hora nos dias de produção.</li>
+      <li><strong>Validade prática:</strong> 30 a 60 dias com boa qualidade, bem fechado e sem descongelar. Depois disso perde textura e sabor, mesmo sem estragar de imediato.</li>
+      <li><strong>Nunca recongele</strong> geladinho que derreteu: descarte ou consuma na hora, se ainda estiver frio e dentro do prazo.</li>
+      <li><strong>Transporte e venda:</strong> caixa térmica com gelo ou placas reutilizáveis; na rua, abra só para pegar o pedido e mantenha à sombra.</li>
+      <li><strong>Organização:</strong> separe por sabor e lote, com a data visível. Venda primeiro o lote mais antigo.</li>
+      <li><strong>Higiene:</strong> mãos, funil, jarra e bancada limpos; saquinhos guardados em pote fechado, longe de produtos de limpeza.</li>
+      <li><strong>Base cremosa:</strong> leite, leite condensado e creme de leite dão textura macia; base só de água e suco fica mais dura e cristaliza mais.</li>
+    </ul>
+  </section>
+
+  <!-- 12 PROBLEMAS -->
+  <section class="cartao modulo" id="mod-problemas">
+    <h2>🛠️ Problemas e soluções</h2>
+    <div id="listaProblemas"></div>
+  </section>
+
+  <!-- BACKUP -->
+  <section class="cartao" id="secao-backup">
+    <h2>💾 Backup dos seus dados</h2>
+    <p class="dica">Estoque, lotes, encomendas, clientes e cardápio ficam salvos neste aparelho. Exporte o backup de vez em quando e guarde o arquivo (WhatsApp para você mesmo, e-mail ou nuvem). Ao trocar de celular, importe aqui.</p>
+    <div class="acoes">
+      <button id="btnExportar">Exportar backup</button>
+      <label class="botao claro arquivo">Importar backup<input id="inputImportar" type="file" accept="application/json,.json" hidden></label>
+    </div>
+    <p class="dica" id="backupStatus" aria-live="polite"></p>
+  </section>
+
+  <!-- FAQ -->
+  <section class="cartao" id="secao-faq">
+    <h2>Perguntas frequentes</h2>
+    <details><summary>O Geladinho Studio é grátis mesmo?</summary><p>Sim. Todos os 12 módulos são grátis, sem cadastro e sem mensalidade. É só abrir no celular e usar.</p></details>
+    <details><summary>Onde ficam meus dados de estoque, encomendas e clientes?</summary><p>Os dados ficam salvos no seu próprio aparelho, no navegador. Use o botão de exportar backup de vez em quando e guarde o arquivo; se trocar de celular, importe o backup no aparelho novo.</p></details>
+    <details><summary>Como calculo o preço de venda do geladinho?</summary><p>Some o custo dos ingredientes da receita, divida pela quantidade de geladinhos, acrescente saquinho, energia e sua mão de obra, e aplique a margem de lucro desejada. A calculadora do Geladinho Studio faz essa conta automaticamente.</p></details>
+    <details><summary>Quanto tempo o geladinho dura no freezer?</summary><p>Bem fechado e mantido congelado sem descongelar, o geladinho caseiro mantém boa qualidade por cerca de 30 a 60 dias. O módulo de validade ajuda a controlar a data de cada lote.</p></details>
+    <details><summary>Funciona para sacolé e chup-chup também?</summary><p>Sim. Geladinho, sacolé, chup-chup, dindin e flau são o mesmo produto com nomes diferentes por região; todos os módulos servem para qualquer um deles.</p></details>
+  </section>
+
+  <footer class="rodape">
+    <p><strong>Geladinho Studio</strong> — feito por Teodoro Machado da Silva.</p>
+    <p><a href="../">Loja de livros</a> · <a href="../calculadora-brigadeiros/">Calculadora de brigadeiros</a> · <a href="../brigadeiro-studio/">Brigadeiro Studio</a></p>
+  </footer>
+</main>
+<script src="app.js" defer></script>
+</body>
+</html>
