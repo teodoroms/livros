@@ -177,7 +177,9 @@ const CONS={
 let atual="receitas";
 function abrir(mod,rolar=true){
  atual=mod;
- document.querySelectorAll(".modulo").forEach(b=>b.classList.toggle("ativo",b.dataset.mod===mod));
+ document.querySelectorAll("[data-mod]").forEach(b=>b.classList.toggle("ativo",b.dataset.mod===mod));
+ const barra=$("#barraModulos"),chip=barra&&barra.querySelector(`[data-mod="${mod}"]`);
+ if(barra&&chip)barra.scrollTo({left:chip.offsetLeft-barra.clientWidth/2+chip.offsetWidth/2,behavior:"smooth"});
  $("#area").innerHTML=TELAS[mod]();
  ligar(mod);
  if(rolar)$("#area").scrollIntoView({behavior:"smooth",block:"start"});
@@ -209,9 +211,10 @@ function ligar(mod){
 }
 
 $("#modulos").innerHTML=MODULOS.map(m=>`<button class="modulo" data-mod="${m[0]}"><b>${esc(m[1])}</b><span>${esc(m[2])}</span></button>`).join("");
-$("#menu").innerHTML=MODULOS.map(m=>`<button data-mod="${m[0]}">${esc(m[1])}</button>`).join("")+
- `<button data-ir-link="../calculadora-brigadeiros/">Calculadora de custo</button><button data-ir-link="../">Loja de ebooks</button>`;
-document.querySelectorAll("[data-mod]").forEach(b=>b.onclick=()=>{$("#menu").classList.remove("aberto");abrir(b.dataset.mod);});
+$("#barraModulos").innerHTML=MODULOS.map(m=>`<button class="chip" data-mod="${m[0]}">${esc(m[1])}</button>`).join("");
+$("#menu").innerHTML=`<div class="menu-titulo">Módulos</div>`+MODULOS.map(m=>`<button data-mod="${m[0]}">${esc(m[1])}</button>`).join("")+
+ `<div class="menu-titulo">Mais</div><button data-ir-link="../calculadora-brigadeiros/">Calculadora de custo</button><button data-ir-link="../livros/colecao-brigadeiro.html">Coleção de livros</button><button data-ir-link="../">Loja de ebooks</button>`;
+document.querySelectorAll("[data-mod]").forEach(b=>b.onclick=()=>{$("#menu").classList.remove("aberto");$("#btnMenu").setAttribute("aria-expanded","false");abrir(b.dataset.mod);});
 document.querySelectorAll("[data-ir]").forEach(b=>b.onclick=()=>abrir(b.dataset.ir));
 document.querySelectorAll("[data-ir-link]").forEach(b=>b.onclick=()=>location.href=b.dataset.irLink);
 $("#btnMenu").onclick=()=>{const m=$("#menu");m.classList.toggle("aberto");$("#btnMenu").setAttribute("aria-expanded",m.classList.contains("aberto"));};

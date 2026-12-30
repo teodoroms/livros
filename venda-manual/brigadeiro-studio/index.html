@@ -19,12 +19,15 @@
 </script>
 </head>
 <body>
+<div class="topo-fixo">
 <header class="topo">
-  <button id="btnMenu" class="menu-btn" aria-label="Abrir menu" aria-expanded="false">☰</button>
+  <button id="btnMenu" class="menu-btn" aria-label="Abrir menu de módulos" aria-expanded="false" aria-controls="menu">☰</button>
   <div><strong>Brigadeiro Studio</strong><span>produção • estoque • vendas</span></div>
   <a class="topo-link" href="../calculadora-brigadeiros/">Calculadora</a>
 </header>
-<nav id="menu" class="menu" aria-label="Módulos do Brigadeiro Studio"></nav>
+<nav id="barraModulos" class="barra-modulos" aria-label="Módulos — toque para abrir"></nav>
+<nav id="menu" class="menu" aria-label="Menu de módulos do Brigadeiro Studio"></nav>
+</div>
 <main>
   <section class="hero">
     <img src="imagens/banner.svg" alt="Bandeja de brigadeiros gourmet variados" fetchpriority="high">
@@ -38,15 +41,15 @@
       </div>
     </div>
   </section>
+  <section class="cartao" id="secao-modulos">
+    <h2>Módulos</h2>
+    <p class="dica">Toque em um módulo — eles também ficam na barra do topo e no menu ☰. Tudo funciona sem cadastro.</p>
+    <div id="modulos" class="grade-modulos"></div>
+  </section>
   <section id="painel" class="cartao">
     <h2>Resumo de hoje</h2>
     <div id="resumo" class="grade-resumo"></div>
     <div id="alertas"></div>
-  </section>
-  <section class="cartao">
-    <h2>Módulos</h2>
-    <p class="dica">Toque em um módulo. Tudo funciona sem cadastro.</p>
-    <div id="modulos" class="grade-modulos"></div>
   </section>
   <section id="area" class="cartao" aria-live="polite"></section>
   <section class="cartao">
