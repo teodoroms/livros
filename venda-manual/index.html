@@ -35,7 +35,7 @@
 </nav></div>
 <section class="banner"><img src="banner.svg" alt="Mesa com brigadeiros, salteña boliviana, livro aberto e quadro do Salar de Uyuni" width="1280" height="549" fetchpriority="high">
 <div class="banner-txt"><h1>Ebooks de Teodoro Machado da Silva</h1><p>Direto do autor, sem intermediário. EPUB + PDF no seu WhatsApp.</p></div></section>
-<header><div class="chips"><span class="chip">Entrega em até 24h após confirmar</span><span class="chip">7 dias para desistir (CDC, art. 49)</span><span class="chip">Pix, boleto ou cartão</span></div>
+<header><div class="chips"><span class="chip">Entrega em até 24h após confirmar</span><span class="chip">7 dias para desistir (CDC, art. 49)</span><span class="chip">Pix, boleto ou cartão</span></div><p class="aviso-auto"><strong>Novidade em breve:</strong> a entrega do livro será automatizada. Por enquanto, o envio é feito pelo autor no WhatsApp, em até 24h após a confirmação do pagamento.</p>
 <div class="filtros" aria-label="Filtrar livros">
 <button type="button" data-cat="todas" class="ativo">Todos</button>
 <button type="button" data-cat="brigadeiro">Coleção Brigadeiro</button>
@@ -227,4 +227,16 @@
 <li>Toque em <strong>Comprar pelo PagBank</strong> e pague (Pix, boleto ou cartão).</li>
 <li>Envie o comprovante pelo WhatsApp <a href="https://wa.me/5511952542030">+55 11 95254-2030</a>.</li>
 <li>O pagamento é conferido no painel e o EPUB + PDF chegam no seu WhatsApp.</li></ol></section>
-</main><footer><p>© 2026 Teodoro Machado da Silva. Texto e imagens produzidos com auxílio de inteligência artificial e revisados pelo autor.</p></footer><script src="loja.js" defer></script><script src="medicao.js" defer></script></body></html>
+<section class="box formulario" id="enviar-comprovante"><h2>Já pagou? Preencha e envie pelo WhatsApp</h2>
+<p>Preencha aqui, toque no botão e o WhatsApp abre com a mensagem pronta para o autor. Aí é só anexar a foto do comprovante na conversa e enviar.</p>
+<form id="form-comprovante">
+<label for="fc-nome">Seu nome</label><input id="fc-nome" name="nome" required autocomplete="name" placeholder="Ex.: Maria Silva">
+<label for="fc-livro">Livro comprado</label><input id="fc-livro" name="livro" required value="">
+<label for="fc-forma">Forma de pagamento</label><select id="fc-forma" name="forma"><option>Pix</option><option>Cartão de crédito</option><option>Cartão de débito</option><option>Boleto</option><option>Outro</option></select>
+<label for="fc-valor">Valor pago (R$)</label><input id="fc-valor" name="valor" inputmode="decimal" placeholder="Ex.: 19,90">
+<label for="fc-data">Data do pagamento</label><input id="fc-data" name="data" type="date">
+<label for="fc-obs">Observação (opcional)</label><textarea id="fc-obs" name="obs" rows="2" placeholder="Ex.: paguei pelo Pix da minha filha"></textarea>
+<button type="submit">Enviar para o WhatsApp do autor</button>
+<p><small>Nunca envie senha nem dados do cartão. O pagamento é conferido no painel do PagBank antes do envio do livro.</small></p>
+</form></section>
+<script src="formulario.js" defer></script></main><footer><p>© 2026 Teodoro Machado da Silva. Texto e imagens produzidos com auxílio de inteligência artificial e revisados pelo autor.</p></footer><script src="loja.js" defer></script><script src="medicao.js" defer></script></body></html>
