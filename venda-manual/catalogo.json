@@ -116,7 +116,7 @@
     "PDF",
     "Brinde surpresa: Calculadora de Brigadeiros + Brigadeiro Studio em versão offline para usar sem internet."
    ],
-   "codigo": "TMS-0001-G"
+   "codigo": "BRG-0001-G"
   },
   {
    "id": "ovo-sem-misterio",
@@ -201,7 +201,7 @@
     "PDF",
     "Brinde surpresa: tabela rápida dos pontos da gema e checklist de segurança do ovo, em arquivo para guardar no celular."
    ],
-   "codigo": "TMS-0002-M"
+   "codigo": "OVO-0002-M"
   },
   {
    "id": "sabores-da-bolivia",
@@ -273,7 +273,7 @@
     "PDF",
     "Brinde surpresa: glossário de ingredientes bolivianos e substituições no Brasil, em arquivo para guardar no celular."
    ],
-   "codigo": "TMS-0003-S"
+   "codigo": "BOL-0003-S"
   },
   {
    "id": "ilusoes-de-otica",
@@ -348,7 +348,7 @@
     "PDF",
     "Brinde surpresa: cartões de truques visuais para mostrar para a família, em arquivo para guardar no celular."
    ],
-   "codigo": "TMS-0004-Y"
+   "codigo": "ILU-0004-Y"
   },
   {
    "id": "lugares-estranhos-do-planeta",
@@ -400,7 +400,7 @@
     "PDF",
     "Brinde surpresa: checklist dos 24 lugares para marcar os que você já conhecia, em arquivo para guardar no celular."
    ],
-   "codigo": "TMS-0005-E"
+   "codigo": "LUG-0005-E"
   },
   {
    "id": "quem-nao-sabe-se-lasca",
@@ -586,7 +586,7 @@
     "PDF",
     "Brinde surpresa: checklist de documentos e registros que protegem o trabalhador, em arquivo para guardar no celular."
    ],
-   "codigo": "TMS-0006-K"
+   "codigo": "QNS-0006-K"
   },
   {
    "id": "o-grande-livro-do-brigadeiro",
@@ -637,7 +637,7 @@
     "PDF",
     "Brinde surpresa: Calculadora de Brigadeiros + Brigadeiro Studio em versão offline para usar sem internet."
    ],
-   "codigo": "TMS-0007-Q"
+   "codigo": "BRG-0007-Q"
   },
   {
    "id": "brigadeiros-de-luxo",
@@ -680,7 +680,7 @@
     "PDF",
     "Brinde surpresa: Calculadora de Brigadeiros + Brigadeiro Studio em versão offline para usar sem internet."
    ],
-   "codigo": "TMS-0008-W"
+   "codigo": "BRG-0008-W"
   },
   {
    "id": "a-oficina-do-brigadeiro",
@@ -734,7 +734,7 @@
     "PDF",
     "Brinde surpresa: Calculadora de Brigadeiros + Brigadeiro Studio em versão offline para usar sem internet."
    ],
-   "codigo": "TMS-0009-C"
+   "codigo": "BRG-0009-C"
   },
   {
    "id": "a-arte-de-apresentar-brigadeiros",
@@ -784,7 +784,7 @@
     "PDF",
     "Brinde surpresa: Calculadora de Brigadeiros + Brigadeiro Studio em versão offline para usar sem internet."
    ],
-   "codigo": "TMS-0010-F"
+   "codigo": "BRG-0010-F"
   },
   {
    "id": "conservacao-e-validade-do-brigadeiro",
@@ -830,7 +830,7 @@
     "PDF",
     "Brinde surpresa: Calculadora de Brigadeiros + Brigadeiro Studio em versão offline para usar sem internet."
    ],
-   "codigo": "TMS-0011-L"
+   "codigo": "BRG-0011-L"
   },
   {
    "id": "brigadeiro-da-cozinha-ao-negocio",
@@ -874,7 +874,7 @@
     "PDF",
     "Brinde surpresa: Calculadora de Brigadeiros + Brigadeiro Studio em versão offline para usar sem internet."
    ],
-   "codigo": "TMS-0012-R"
+   "codigo": "BRG-0012-R"
   },
   {
    "id": "sabores-de-brigadeiro",
@@ -941,7 +941,7 @@
     "PDF",
     "Brinde surpresa: Calculadora de Brigadeiros + Brigadeiro Studio em versão offline para usar sem internet."
    ],
-   "codigo": "TMS-0013-X"
+   "codigo": "BRG-0013-X"
   },
   {
    "id": "brigadeiro-para-festas-e-eventos",
@@ -1026,7 +1026,7 @@
     "PDF",
     "Brinde surpresa: Calculadora de Brigadeiros + Brigadeiro Studio em versão offline para usar sem internet."
    ],
-   "codigo": "TMS-0014-D"
+   "codigo": "BRG-0014-D"
   },
   {
    "id": "ciencia-e-arte-do-brigadeiro",
@@ -1118,7 +1118,7 @@
     "PDF",
     "Brinde surpresa: Calculadora de Brigadeiros + Brigadeiro Studio em versão offline para usar sem internet."
    ],
-   "codigo": "TMS-0015-J"
+   "codigo": "BRG-0015-J"
   },
   {
    "id": "colecao-brigadeiro",
@@ -1135,7 +1135,7 @@
    "capa": "capas/o-grande-livro-do-brigadeiro.svg",
    "pagina": "livros/colecao-brigadeiro.html",
    "whatsapp": "https://wa.me/5511952542030",
-   "codigo": "TMS-0016-P"
+   "codigo": "BRG-0016-P"
   },
   {
    "id": "combo-receitas",
@@ -1151,7 +1151,7 @@
    "capa": "capas/brigadeiro-sem-segredo.svg",
    "pagina": "livros/combo-receitas.html",
    "whatsapp": "https://wa.me/5511952542030",
-   "codigo": "TMS-0017-V"
+   "codigo": "REC-0017-V"
   },
   {
    "id": "recheios-e-interiores-do-brigadeiro",
@@ -1233,7 +1233,7 @@
     "Checklist antes de embalar",
     "Registro de teste"
    ],
-   "codigo": "TMS-0018-B"
+   "codigo": "BRG-0018-B"
   },
   {
    "id": "decoracao-avancada-de-brigadeiros",
@@ -1310,7 +1310,7 @@
     "Checklist de decoração antes da caixa",
     "Registro de repertório"
    ],
-   "codigo": "TMS-0019-H"
+   "codigo": "BRG-0019-H"
   },
   {
    "id": "ciencia-profissional-do-brigadeiro",
@@ -1386,7 +1386,7 @@
     "Calibração simples",
     "Regra de decisão segura"
    ],
-   "codigo": "TMS-0020-K"
+   "codigo": "BRG-0020-K"
   },
   {
    "id": "brigadeiros-para-ocasioes-especiais",
@@ -1462,7 +1462,7 @@
     "Passo a passo e dicas práticas",
     "Erros para evitar"
    ],
-   "codigo": "TMS-0021-Q"
+   "codigo": "BRG-0021-Q"
   },
   {
    "id": "a-experiencia-sensorial-do-brigadeiro",
@@ -1540,7 +1540,7 @@
     "Passo a passo e dicas práticas",
     "Erros para evitar"
    ],
-   "codigo": "TMS-0022-W"
+   "codigo": "BRG-0022-W"
   },
   {
    "id": "novos-sabores-materiais-e-embalagens-do-brigadeiro",
@@ -1612,7 +1612,7 @@
     "Passo a passo e dicas práticas",
     "Erros para evitar"
    ],
-   "codigo": "TMS-0023-C"
+   "codigo": "BRG-0023-C"
   },
   {
    "id": "colecao-brigadeiro-volume-2",
@@ -1629,7 +1629,7 @@
    "capa": "capas/recheios-e-interiores-do-brigadeiro.svg",
    "pagina": "livros/colecao-brigadeiro-volume-2.html",
    "whatsapp": "https://wa.me/5511952542030",
-   "codigo": "TMS-0024-I"
+   "codigo": "BRG-0024-I"
   },
   {
    "id": "biblioteca-mateiro-vol1-fogo",
@@ -1646,7 +1646,7 @@
    "pagina": "livros/biblioteca-mateiro-vol1-fogo.html",
    "amostra": "amostras/biblioteca-mateiro-vol1-fogo.html",
    "whatsapp": "https://wa.me/5511952542030?text=Ol%C3%A1%20Théo%2C%20quero%20comprar%20o%20ebook%20Bushcraft%20Brasileiro%3A%20Fogo%20%28Biblioteca%20do%20Mateiro%2C%20volume%201%29%20por%20R%24%2014%2C90.%20Pode%20me%20passar%20como%20pagar%3F",
-   "codigo": "TMS-0025-O"
+   "codigo": "MAT-0025-O"
   },
   {
    "id": "biblioteca-mateiro-vol2-agua",
@@ -1663,7 +1663,7 @@
    "pagina": "livros/biblioteca-mateiro-vol2-agua.html",
    "amostra": "amostras/biblioteca-mateiro-vol2-agua.html",
    "whatsapp": "https://wa.me/5511952542030?text=Ol%C3%A1%20Théo%2C%20quero%20comprar%20o%20ebook%20Bushcraft%20Brasileiro%3A%20%C3%81gua%20%28Biblioteca%20do%20Mateiro%2C%20volume%202%29%20por%20R%24%2014%2C90.%20Pode%20me%20passar%20como%20pagar%3F",
-   "codigo": "TMS-0026-U"
+   "codigo": "MAT-0026-U"
   },
   {
    "id": "biblioteca-mateiro-vol3-alimentos",
@@ -1680,7 +1680,7 @@
    "pagina": "livros/biblioteca-mateiro-vol3-alimentos.html",
    "amostra": "amostras/biblioteca-mateiro-vol3-alimentos.html",
    "whatsapp": "https://wa.me/5511952542030?text=Ol%C3%A1%20Théo%2C%20quero%20comprar%20o%20ebook%20Bushcraft%20Brasileiro%3A%20Alimentos%20%28Biblioteca%20do%20Mateiro%2C%20volume%203%29%20por%20R%24%2014%2C90.%20Pode%20me%20passar%20como%20pagar%3F",
-   "codigo": "TMS-0027-A"
+   "codigo": "MAT-0027-A"
   },
   {
    "id": "biblioteca-mateiro-vol4-animais",
@@ -1697,7 +1697,7 @@
    "pagina": "livros/biblioteca-mateiro-vol4-animais.html",
    "amostra": "amostras/biblioteca-mateiro-vol4-animais.html",
    "whatsapp": "https://wa.me/5511952542030?text=Ol%C3%A1%20Théo%2C%20quero%20comprar%20o%20ebook%20Bushcraft%20Brasileiro%3A%20Animais%20%28Biblioteca%20do%20Mateiro%2C%20volume%204%29%20por%20R%24%2014%2C90.%20Pode%20me%20passar%20como%20pagar%3F",
-   "codigo": "TMS-0028-G"
+   "codigo": "MAT-0028-G"
   },
   {
    "id": "biblioteca-mateiro-vol5-abrigos",
@@ -1714,7 +1714,7 @@
    "pagina": "livros/biblioteca-mateiro-vol5-abrigos.html",
    "amostra": "amostras/biblioteca-mateiro-vol5-abrigos.html",
    "whatsapp": "https://wa.me/5511952542030?text=Ol%C3%A1%20Théo%2C%20quero%20comprar%20o%20ebook%20Abrigos%20na%20Mata%20%28Biblioteca%20do%20Mateiro%2C%20volume%205%29%20por%20R%24%2014%2C90.%20Pode%20me%20passar%20como%20pagar%3F",
-   "codigo": "TMS-0029-M"
+   "codigo": "MAT-0029-M"
   },
   {
    "id": "biblioteca-mateiro-vol6-orientacao",
@@ -1731,7 +1731,7 @@
    "pagina": "livros/biblioteca-mateiro-vol6-orientacao.html",
    "amostra": "amostras/biblioteca-mateiro-vol6-orientacao.html",
    "whatsapp": "https://wa.me/5511952542030?text=Ol%C3%A1%20Théo%2C%20quero%20comprar%20o%20ebook%20Orienta%C3%A7%C3%A3o%20sem%20se%20Perder%20%28Biblioteca%20do%20Mateiro%2C%20volume%206%29%20por%20R%24%2014%2C90.%20Pode%20me%20passar%20como%20pagar%3F",
-   "codigo": "TMS-0030-P"
+   "codigo": "MAT-0030-P"
   },
   {
    "id": "biblioteca-mateiro-vol7-gambiarras",
@@ -1748,7 +1748,7 @@
    "pagina": "livros/biblioteca-mateiro-vol7-gambiarras.html",
    "amostra": "amostras/biblioteca-mateiro-vol7-gambiarras.html",
    "whatsapp": "https://wa.me/5511952542030?text=Ol%C3%A1%20Théo%2C%20quero%20comprar%20o%20ebook%20Gambiarras%20Inteligentes%20%28Biblioteca%20do%20Mateiro%2C%20volume%207%29%20por%20R%24%2014%2C90.%20Pode%20me%20passar%20como%20pagar%3F",
-   "codigo": "TMS-0031-V"
+   "codigo": "MAT-0031-V"
   },
   {
    "id": "biblioteca-mateiro-vol8-ferramentas",
@@ -1765,7 +1765,7 @@
    "pagina": "livros/biblioteca-mateiro-vol8-ferramentas.html",
    "amostra": "amostras/biblioteca-mateiro-vol8-ferramentas.html",
    "whatsapp": "https://wa.me/5511952542030?text=Ol%C3%A1%20Théo%2C%20quero%20comprar%20o%20ebook%20Ferramentas%20do%20Mateiro%20%28Biblioteca%20do%20Mateiro%2C%20volume%208%29%20por%20R%24%2014%2C90.%20Pode%20me%20passar%20como%20pagar%3F",
-   "codigo": "TMS-0032-B"
+   "codigo": "MAT-0032-B"
   },
   {
    "id": "biblioteca-mateiro-vol9-sabedoria-indigena",
@@ -1782,7 +1782,7 @@
    "pagina": "livros/biblioteca-mateiro-vol9-sabedoria-indigena.html",
    "amostra": "amostras/biblioteca-mateiro-vol9-sabedoria-indigena.html",
    "whatsapp": "https://wa.me/5511952542030?text=Ol%C3%A1%20Théo%2C%20quero%20comprar%20o%20ebook%20Sabedoria%20Ind%C3%ADgena%20%28Biblioteca%20do%20Mateiro%2C%20volume%209%29%20por%20R%24%2014%2C90.%20Pode%20me%20passar%20como%20pagar%3F",
-   "codigo": "TMS-0033-H"
+   "codigo": "MAT-0033-H"
   },
   {
    "id": "biblioteca-mateiro-vol10-primeiros-socorros",
@@ -1799,7 +1799,7 @@
    "pagina": "livros/biblioteca-mateiro-vol10-primeiros-socorros.html",
    "amostra": "amostras/biblioteca-mateiro-vol10-primeiros-socorros.html",
    "whatsapp": "https://wa.me/5511952542030?text=Ol%C3%A1%20Théo%2C%20quero%20comprar%20o%20ebook%20Primeiros%20Socorros%20na%20Mata%20%28Biblioteca%20do%20Mateiro%2C%20volume%2010%29%20por%20R%24%2014%2C90.%20Pode%20me%20passar%20como%20pagar%3F",
-   "codigo": "TMS-0034-N"
+   "codigo": "MAT-0034-N"
   },
   {
    "id": "biblioteca-mateiro-vol11-psicologia-da-mata",
@@ -1816,7 +1816,7 @@
    "pagina": "livros/biblioteca-mateiro-vol11-psicologia-da-mata.html",
    "amostra": "amostras/biblioteca-mateiro-vol11-psicologia-da-mata.html",
    "whatsapp": "https://wa.me/5511952542030?text=Ol%C3%A1%20Théo%2C%20quero%20comprar%20o%20ebook%20Psicologia%20da%20Mata%20%28Biblioteca%20do%20Mateiro%2C%20volume%2011%29%20por%20R%24%2014%2C90.%20Pode%20me%20passar%20como%20pagar%3F",
-   "codigo": "TMS-0035-T"
+   "codigo": "MAT-0035-T"
   },
   {
    "id": "biblioteca-mateiro-vol12-misterios-da-floresta",
@@ -1833,7 +1833,7 @@
    "pagina": "livros/biblioteca-mateiro-vol12-misterios-da-floresta.html",
    "amostra": "amostras/biblioteca-mateiro-vol12-misterios-da-floresta.html",
    "whatsapp": "https://wa.me/5511952542030?text=Ol%C3%A1%20Théo%2C%20quero%20comprar%20o%20ebook%20Mist%C3%A9rios%20da%20Floresta%20%28Biblioteca%20do%20Mateiro%2C%20volume%2012%29%20por%20R%24%2014%2C90.%20Pode%20me%20passar%20como%20pagar%3F",
-   "codigo": "TMS-0036-Z"
+   "codigo": "MAT-0036-Z"
   },
   {
    "id": "colecao-biblioteca-mateiro",
@@ -1849,7 +1849,7 @@
    "capa": "capas/biblioteca-mateiro-vol1-fogo.svg",
    "pagina": "livros/colecao-biblioteca-mateiro.html",
    "whatsapp": "https://wa.me/5511952542030?text=Ol%C3%A1%20Théo%2C%20quero%20comprar%20a%20Cole%C3%A7%C3%A3o%20Biblioteca%20do%20Mateiro%20completa%20%2812%20volumes%29%20por%20R%24%2099%2C90.%20Pode%20me%20passar%20como%20pagar%3F",
-   "codigo": "TMS-0037-F"
+   "codigo": "MAT-0037-F"
   },
   {
    "id": "bolo-cenoura-sem-misterio",
@@ -1866,7 +1866,7 @@
    "pagina": "livros/bolo-cenoura-sem-misterio.html",
    "amostra": "amostras/bolo-cenoura-sem-misterio.html",
    "whatsapp": "https://wa.me/5511952542030",
-   "codigo": "TMS-0038-L",
+   "codigo": "DCM-0038-L",
    "assuntos": [
     "DOCE MEDIDA — CONFEITARIA BRASILEIRA POR DENTRO",
     "1. Anatomia do bolo de cenoura brasileiro e proporções em porcentagem de padeiro",
@@ -1901,7 +1901,7 @@
    "pagina": "livros/brownie-por-dentro.html",
    "amostra": "amostras/brownie-por-dentro.html",
    "whatsapp": "https://wa.me/5511952542030",
-   "codigo": "TMS-0039-R",
+   "codigo": "DCM-0039-R",
    "assuntos": [
     "BROWNIE POR DENTRO — Casquinha, textura e ponto perfeito",
     "Anatomia do brownie perfeito: casquinha, miolo, bordas, centro, altura e temperatura de prova",
@@ -1952,7 +1952,7 @@
    "pagina": "livros/pudim-descomplicado.html",
    "amostra": "amostras/pudim-descomplicado.html",
    "whatsapp": "https://wa.me/5511952542030",
-   "codigo": "TMS-0040-U",
+   "codigo": "DCM-0040-U",
    "assuntos": [
     "PUDIM DESCOMPLICADO — Série Doce Medida, Livro 3",
     "Théo Livreiro",
@@ -1996,7 +1996,7 @@
    "pagina": "livros/torta-limao-sem-segredos.html",
    "amostra": "amostras/torta-limao-sem-segredos.html",
    "whatsapp": "https://wa.me/5511952542030",
-   "codigo": "TMS-0041-A",
+   "codigo": "DCM-0041-A",
    "assuntos": [
     "TORTA DE LIMÃO SEM SEGREDOS",
     "Base crocante, recheio firme e merengue estável",
@@ -2046,7 +2046,7 @@
    "pagina": "livros/quitandas-brasileiras.html",
    "amostra": "amostras/quitandas-brasileiras.html",
    "whatsapp": "https://wa.me/5511952542030",
-   "codigo": "TMS-0042-G",
+   "codigo": "DCM-0042-G",
    "assuntos": [
     "QUITANDAS BRASILEIRAS — Café, bolos caseiros, broas e biscoitos",
     "Formatos: EPUB + PDF (55 páginas) + capa fotográfica 1600x2560 + 3 fotos internas",
@@ -2106,7 +2106,7 @@
    "pagina": "livros/frutas-brasileiras-confeitaria.html",
    "amostra": "amostras/frutas-brasileiras-confeitaria.html",
    "whatsapp": "https://wa.me/5511952542030",
-   "codigo": "TMS-0043-M",
+   "codigo": "DCM-0043-M",
    "assuntos": [
     "Doce Medida — Livro 6",
     "Frutas Brasileiras na Confeitaria",
@@ -2142,7 +2142,7 @@
    "pagina": "livros/doces-regionais-brasileiros.html",
    "amostra": "amostras/doces-regionais-brasileiros.html",
    "whatsapp": "https://wa.me/5511952542030",
-   "codigo": "TMS-0044-S",
+   "codigo": "DCM-0044-S",
    "assuntos": [
     "DOCES REGIONAIS BRASILEIROS — Série Doce Medida, Livro 7",
     "Não publicado — arquivo de trabalho, aguardando decisão do autor.",
@@ -2173,7 +2173,7 @@
    "pagina": "livros/livro-dos-pontos.html",
    "amostra": "amostras/livro-dos-pontos.html",
    "whatsapp": "https://wa.me/5511952542030",
-   "codigo": "TMS-0045-Y",
+   "codigo": "DCM-0045-Y",
    "assuntos": [
     "O Livro dos Pontos: caldas, caramelos, coberturas, açúcares, merengues e ganaches",
     "Não publicar — arquivo de produção aguardando aprovação.",
@@ -2209,7 +2209,7 @@
    "capa": "capas/bolo-cenoura-sem-misterio.svg",
    "pagina": "livros/colecao-doce-medida.html",
    "whatsapp": "https://wa.me/5511952542030",
-   "codigo": "TMS-0046-E"
+   "codigo": "DCM-0046-E"
   },
   {
    "id": "o-grande-manual-do-geladinho",
@@ -2253,7 +2253,7 @@
     "PDF",
     "Brinde surpresa: Geladinho Studio em versão offline para usar sem internet."
    ],
-   "codigo": "TMS-0047-K"
+   "codigo": "GEL-0047-K"
   },
   {
    "id": "150-receitas-de-geladinho",
@@ -2290,7 +2290,7 @@
     "PDF",
     "Brinde surpresa: Geladinho Studio em versão offline para usar sem internet."
    ],
-   "codigo": "TMS-0048-Q"
+   "codigo": "GEL-0048-Q"
   },
   {
    "id": "recheados-trufados-e-em-camadas",
@@ -2326,7 +2326,7 @@
     "PDF",
     "Brinde surpresa: Geladinho Studio em versão offline para usar sem internet."
    ],
-   "codigo": "TMS-0049-W"
+   "codigo": "GEL-0049-W"
   },
   {
    "id": "geladinhos-de-frutas-brasileiras",
@@ -2363,7 +2363,7 @@
     "PDF",
     "Brinde surpresa: Geladinho Studio em versão offline para usar sem internet."
    ],
-   "codigo": "TMS-0050-Z"
+   "codigo": "GEL-0050-Z"
   },
   {
    "id": "a-ciencia-da-cremosidade",
@@ -2400,7 +2400,7 @@
     "PDF",
     "Brinde surpresa: Geladinho Studio em versão offline para usar sem internet."
    ],
-   "codigo": "TMS-0051-F"
+   "codigo": "GEL-0051-F"
   },
   {
    "id": "decoracao-embalagens-e-apresentacao",
@@ -2437,7 +2437,7 @@
     "PDF",
     "Brinde surpresa: Geladinho Studio em versão offline para usar sem internet."
    ],
-   "codigo": "TMS-0052-L"
+   "codigo": "GEL-0052-L"
   },
   {
    "id": "como-vender-geladinho-e-ter-lucro",
@@ -2478,7 +2478,7 @@
     "PDF",
     "Brinde surpresa: Geladinho Studio em versão offline para usar sem internet."
    ],
-   "codigo": "TMS-0053-R"
+   "codigo": "GEL-0053-R"
   },
   {
    "id": "producao-profissional-e-conservacao",
@@ -2519,7 +2519,7 @@
     "PDF",
     "Brinde surpresa: Geladinho Studio em versão offline para usar sem internet."
    ],
-   "codigo": "TMS-0054-X"
+   "codigo": "GEL-0054-X"
   },
   {
    "id": "festas-eventos-e-pequena-fabrica",
@@ -2561,7 +2561,7 @@
     "PDF",
     "Brinde surpresa: Geladinho Studio em versão offline para usar sem internet."
    ],
-   "codigo": "TMS-0055-D"
+   "codigo": "GEL-0055-D"
   },
   {
    "id": "colecao-biblioteca-geladinho",
@@ -2578,7 +2578,7 @@
    "capa": "capas/o-grande-manual-do-geladinho.svg",
    "pagina": "livros/colecao-biblioteca-geladinho.html",
    "whatsapp": "https://wa.me/5511952542030",
-   "codigo": "TMS-0056-J"
+   "codigo": "GEL-0056-J"
   },
   {
    "id": "arroz-sem-segredos",
@@ -2594,7 +2594,7 @@
    "capa": "capas/arroz-sem-segredos.svg",
    "pagina": "livros/arroz-sem-segredos.html",
    "whatsapp": "https://wa.me/5511952542030",
-   "codigo": "TMS-0057-P",
+   "codigo": "ARZ-0057-P",
    "assuntos": [
     "Arroz Sem Segredos",
     "Fundamentos, tipos, técnicas, água, fogo, panelas, erros e conservação",
@@ -2629,7 +2629,7 @@
    "capa": "capas/receitas-brasileiras-de-arroz.svg",
    "pagina": "livros/receitas-brasileiras-de-arroz.html",
    "whatsapp": "https://wa.me/5511952542030",
-   "codigo": "TMS-0058-V",
+   "codigo": "ARZ-0058-V",
    "assuntos": [
     "Receitas Brasileiras de Arroz",
     "Regionais, de festa e do dia a dia",
@@ -2665,7 +2665,7 @@
    "capa": "capas/arroz-pelo-mundo.svg",
    "pagina": "livros/arroz-pelo-mundo.html",
    "whatsapp": "https://wa.me/5511952542030",
-   "codigo": "TMS-0059-B",
+   "codigo": "ARZ-0059-B",
    "assuntos": [
     "Arroz pelo Mundo",
     "Tradições, técnicas e receitas",
@@ -2701,7 +2701,7 @@
    "capa": "capas/arroz-rapido-economico-sem-desperdicio.svg",
    "pagina": "livros/arroz-rapido-economico-sem-desperdicio.html",
    "whatsapp": "https://wa.me/5511952542030",
-   "codigo": "TMS-0060-H",
+   "codigo": "ARZ-0060-H",
    "assuntos": [
     "Arroz Rápido Econômico Sem Desperdício",
     "Marmita, congelamento e segurança",
@@ -2737,7 +2737,7 @@
    "capa": "capas/risotos-paellas-e-arrozes-especiais.svg",
    "pagina": "livros/risotos-paellas-e-arrozes-especiais.html",
    "whatsapp": "https://wa.me/5511952542030",
-   "codigo": "TMS-0061-N",
+   "codigo": "ARZ-0061-N",
    "assuntos": [
     "Risotos, Paellas e Arrozes Especiais",
     "Técnicas, caldos e receitas completas para acertar o ponto",
@@ -2773,7 +2773,7 @@
    "capa": "capas/arroz-doce-sobras-e-negocio.svg",
    "pagina": "livros/arroz-doce-sobras-e-negocio.html",
    "whatsapp": "https://wa.me/5511952542030",
-   "codigo": "TMS-0062-T",
+   "codigo": "ARZ-0062-T",
    "assuntos": [
     "Arroz Doce, Sobras e Negócio",
     "Doces, bolinhos e marmitas com custo, preço e higiene",
@@ -2810,7 +2810,7 @@
    "capa": "capas/arroz-sem-segredos.svg",
    "pagina": "livros/colecao-arroz-sem-segredos.html",
    "whatsapp": "https://wa.me/5511952542030",
-   "codigo": "TMS-0063-Z"
+   "codigo": "ARZ-0063-Z"
   }
  ]
 }

@@ -25,7 +25,7 @@ function casa(card,q){
 function aplicar(rolar){
  var q=input.value.trim(),vis=0,primeiro=null;
  cards.forEach(function(c){var ok=casa(c,q);c.classList.toggle("oculto",!ok);c.hidden=!ok;if(ok){vis++;if(!primeiro)primeiro=c;}});
- if(res)res.textContent=!q&&categoria==="todas"?cards.length+" livros":(vis?vis+" livro(s) encontrado(s)"+(q?' para "'+q+'"':""):'Nenhum livro encontrado para "'+q+'". Tente: geladinho, brigadeiro, arroz, mata ou o código TMS.');
+ if(res)res.textContent=!q&&categoria==="todas"?cards.length+" livros":(vis?vis+" livro(s) encontrado(s)"+(q?' para "'+q+'"':""):'Nenhum livro encontrado para "'+q+'". Tente: geladinho, brigadeiro, arroz, mata ou o código do livro.');
  try{var url=new URL(location.href);if(q)url.searchParams.set("q",q);else url.searchParams.delete("q");history.replaceState(null,"",url);}catch(e){}
  if(rolar){var alvo=res||primeiro||grid;if(alvo)alvo.scrollIntoView({behavior:"smooth",block:"start"});}
  return vis;

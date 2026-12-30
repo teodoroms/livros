@@ -10,7 +10,7 @@ if(!nome){alert('Preencha seu nome.');return;}
 if(tipo.value==='comprovante'&&!livro){alert('Preencha o livro comprado.');return;}
 if(tipo.value!=='comprovante'&&!msg){alert('Escreva sua mensagem.');return;}
 var linhas=['Olá Théo, mensagem pelo SAC da loja.','','Tipo: '+rotulos[tipo.value],'Nome: '+nome];
-if(livro){linhas.push('Livro/assunto: '+livro);var mc=livro.match(/TMS-\d{4}-[A-Z]/i);if(mc)linhas.push('Código do livro: '+mc[0].toUpperCase());}
+if(livro){linhas.push('Livro/assunto: '+livro);var mc=livro.match(/[A-Z]{3}-\d{4}-[A-Z]/i);if(mc)linhas.push('Código do livro: '+mc[0].toUpperCase());}
 if(tipo.value==='comprovante'){
   linhas.push('Forma de pagamento: '+f.forma.value);
   if(f.valor.value.trim())linhas.push('Valor pago: R$ '+f.valor.value.trim());
