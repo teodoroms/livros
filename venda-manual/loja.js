@@ -1,34 +1,47 @@
 (function(){
 "use strict";
 var menuBtn=document.querySelector(".menu-btn"),menu=document.querySelector(".menu");
-if(menuBtn&&menu){menuBtn.addEventListener("click",function(){var aberto=menu.classList.toggle("aberto");menuBtn.setAttribute("aria-expanded",aberto);});}
-function norm(s){return (s||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"");}
+if(menuBtn&&menu){menuBtn.addEventListener("click",function(){var a=menu.classList.toggle("aberto");menuBtn.setAttribute("aria-expanded",a);});}
+function norm(s){return (s||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9]+/g," ").trim();}
 function dist(a,b){if(Math.abs(a.length-b.length)>2)return 99;var d=[],i,j;for(i=0;i<=b.length;i++)d[i]=[i];for(j=0;j<=a.length;j++)d[0][j]=j;for(i=1;i<=b.length;i++)for(j=1;j<=a.length;j++)d[i][j]=Math.min(d[i-1][j]+1,d[i][j-1]+1,d[i-1][j-1]+(a[i-1]===b[j-1]?0:1));return d[b.length][a.length];}
-var input=document.getElementById("busca"),grid=document.getElementById("grade"),res=document.getElementById("resultado");
+var SIN={"sacole":"geladinho","dindin":"geladinho","chupchup":"geladinho","docinho":"brigadeiro","mata":"mateiro bushcraft floresta","floresta":"mateiro bushcraft mata","sobrevivencia":"mateiro bushcraft","clt":"trabalho direitos","doce":"brigadeiro geladinho confeitaria","festa":"brigadeiro geladinho eventos","vender":"negocio lucro preco","preco":"custo lucro negocio"};
+var input=document.getElementById("busca"),form=document.getElementById("form-busca")||(input&&input.form),btn=document.getElementById("btn-buscar"),grid=document.getElementById("grade"),res=document.getElementById("resultado");
 if(!input||!grid)return;
-var cards=[].slice.call(grid.querySelectorAll(".card")),categoria="todas";
+var cards=[].slice.call(grid.querySelectorAll(".card")),categoria="todas",indice={};
+if(window.BUSCA_INDICE&&window.BUSCA_INDICE.itens){window.BUSCA_INDICE.itens.forEach(function(i){indice[i.codigo]=i.termos;});}
+cards.forEach(function(c){var cod=c.dataset.codigo||"";c._texto=norm((indice[cod]||"")+" "+(c.dataset.busca||"")+" "+cod+" "+c.textContent);c._palavras=c._texto.split(" ");});
 function casa(card,q){
  if(categoria!=="todas"&&card.dataset.categoria!==categoria)return false;
- if(!q)return true;
- var texto=norm(card.dataset.busca+" "+card.textContent),palavras=texto.split(/[^a-z0-9]+/);
- return norm(q).split(/\s+/).filter(Boolean).every(function(termo){
-  if(texto.indexOf(termo)>-1)return true;
-  return palavras.some(function(p){return p.length>3&&dist(termo,p)<=(termo.length>6?2:1);});
+ var termos=norm(q).split(" ").filter(Boolean);if(!termos.length)return true;
+ return termos.every(function(t){
+  var alvos=[t];if(SIN[t])alvos=alvos.concat(SIN[t].split(" "));
+  return alvos.some(function(a){
+   if(card._texto.indexOf(a)>-1)return true;
+   if(a.length<4)return false;
+   return card._palavras.some(function(p){return p.length>3&&dist(a,p)<=(a.length>6?2:1);});
+  });
  });
 }
-function aplicar(){
- var q=input.value.trim(),visiveis=0;
- cards.forEach(function(c){var ok=casa(c,q);c.classList.toggle("oculto",!ok);if(ok)visiveis++;});
- if(res)res.textContent=visiveis===cards.length?cards.length+" livros":visiveis+" livro(s) encontrado(s)"+(q?' para "'+q+'"':"");
- var url=new URL(location.href);if(q)url.searchParams.set("q",q);else url.searchParams.delete("q");history.replaceState(null,"",url);
+function aplicar(rolar){
+ var q=input.value.trim(),vis=0,primeiro=null;
+ cards.forEach(function(c){var ok=casa(c,q);c.classList.toggle("oculto",!ok);c.hidden=!ok;if(ok){vis++;if(!primeiro)primeiro=c;}});
+ if(res)res.textContent=!q&&categoria==="todas"?cards.length+" livros":(vis?vis+" livro(s) encontrado(s)"+(q?' para "'+q+'"':""):'Nenhum livro encontrado para "'+q+'". Tente: geladinho, brigadeiro, arroz, mata ou o código TMS.');
+ try{var url=new URL(location.href);if(q)url.searchParams.set("q",q);else url.searchParams.delete("q");history.replaceState(null,"",url);}catch(e){}
+ if(rolar){var alvo=res||primeiro||grid;if(alvo)alvo.scrollIntoView({behavior:"smooth",block:"start"});}
+ return vis;
 }
-input.addEventListener("input",aplicar);
+input.addEventListener("input",function(){aplicar(false);});
+input.addEventListener("search",function(){aplicar(true);});
+if(form)form.addEventListener("submit",function(e){e.preventDefault();aplicar(true);});
+if(btn)btn.addEventListener("click",function(e){e.preventDefault();aplicar(true);});
 document.querySelectorAll(".filtros button[data-cat]").forEach(function(b){b.addEventListener("click",function(){
  document.querySelectorAll(".filtros button[data-cat]").forEach(function(x){x.classList.remove("ativo");x.setAttribute("aria-pressed","false");});
- b.classList.add("ativo");b.setAttribute("aria-pressed","true");categoria=b.dataset.cat;aplicar();});});
-document.addEventListener("keydown",function(e){if(e.key==="Escape"&&menu&&menu.classList.contains("aberto")){menu.classList.remove("aberto");if(menuBtn)menuBtn.setAttribute("aria-expanded","false");}
-if(e.key==="/"&&input&&document.activeElement!==input&&!/INPUT|TEXTAREA/.test(document.activeElement.tagName)){e.preventDefault();input.focus();}});
-
+ b.classList.add("ativo");b.setAttribute("aria-pressed","true");categoria=b.dataset.cat;aplicar(false);});});
+document.addEventListener("keydown",function(e){
+ if(e.key==="Escape"&&menu&&menu.classList.contains("aberto")){menu.classList.remove("aberto");if(menuBtn)menuBtn.setAttribute("aria-expanded","false");}
+ if(e.key==="/"&&document.activeElement!==input&&!/INPUT|TEXTAREA/.test(document.activeElement.tagName)){e.preventDefault();input.focus();}
+});
 var inicial=new URLSearchParams(location.search).get("q");if(inicial)input.value=inicial;
-aplicar();
+aplicar(false);
+window.BUSCA_LOJA={aplicar:aplicar,total:cards.length,indexados:Object.keys(indice).length};
 })();
