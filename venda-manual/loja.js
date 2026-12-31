@@ -48,3 +48,77 @@ var inicial=new URLSearchParams(location.search).get("q");if(inicial)input.value
 aplicar(false);
 window.BUSCA_LOJA={aplicar:aplicar,total:cards.length,indexados:Object.keys(indice).length};
 })();
+
+/* Musica de fundo da Livraria do Theo (pedido 30/12): o navegador nao deixa
+   tocar sozinho ao entrar; comeca no primeiro toque/clique/tecla da visita.
+   O arquivo de audio (musica-dados.js) so e baixado nesse momento, entao a
+   pagina abre leve. Botao flutuante silencia/liga e a escolha fica guardada. */
+(function(){
+"use strict";
+var scriptAtual=document.currentScript;
+var base=scriptAtual&&scriptAtual.src?scriptAtual.src.replace(/loja\.js(\?.*)?$/,""):"";
+var audio=null,carregando=false,querTocar=false;
+var silenciado=false;
+try{silenciado=localStorage.getItem("theo-musica")==="off";}catch(e){}
+var btn=document.createElement("button");
+btn.type="button";btn.id="btn-musica";btn.className="btn-musica";
+document.body.appendChild(btn);
+function rotulo(){
+  var tocando=audio&&!audio.paused;
+  btn.textContent=tocando?"♪ Silenciar":"♪ Música";
+  btn.setAttribute("aria-label",tocando?"Silenciar a música de fundo":"Ligar a música de fundo");
+  btn.setAttribute("aria-pressed",tocando?"true":"false");
+}
+function fade(alvo){
+  if(!audio)return;
+  var passo=alvo>audio.volume?0.02:-0.04;
+  var t=setInterval(function(){
+    var v=audio.volume+passo;
+    if((passo>0&&v>=alvo)||(passo<0&&v<=alvo)){audio.volume=Math.max(0,Math.min(1,alvo));clearInterval(t);}
+    else audio.volume=v;
+  },90);
+}
+function tocar(){
+  if(!audio||silenciado)return;
+  audio.volume=0;
+  var p=audio.play();
+  if(p&&p.then)p.then(function(){fade(0.35);rotulo();}).catch(function(){rotulo();});
+  else{fade(0.35);rotulo();}
+}
+function carregar(cb){
+  if(audio){cb();return;}
+  if(carregando){querTocar=true;return;}
+  carregando=true;querTocar=true;
+  var s=document.createElement("script");
+  s.src=base+"musica-dados.js";
+  s.onload=function(){
+    carregando=false;
+    if(window.THEO_MUSICA){audio=new Audio(window.THEO_MUSICA);audio.loop=true;audio.preload="auto";}
+    if(querTocar)cb();
+  };
+  s.onerror=function(){carregando=false;rotulo();};
+  document.head.appendChild(s);
+}
+function primeiroToque(e){
+  if(silenciado)return;
+  if(e&&e.target===btn)return;
+  carregar(tocar);
+}
+document.addEventListener("pointerdown",primeiroToque,{once:true});
+document.addEventListener("keydown",primeiroToque,{once:true});
+btn.addEventListener("click",function(){
+  if(audio&&!audio.paused){
+    silenciado=true;try{localStorage.setItem("theo-musica","off");}catch(e){}
+    audio.pause();rotulo();
+  }else{
+    silenciado=false;try{localStorage.setItem("theo-musica","on");}catch(e){}
+    carregar(tocar);
+  }
+});
+document.addEventListener("visibilitychange",function(){
+  if(!audio)return;
+  if(document.hidden){if(!audio.paused){audio.dataset.retomar="1";audio.pause();}}
+  else if(audio.dataset.retomar==="1"&&!silenciado){audio.dataset.retomar="";audio.play().catch(function(){});}
+});
+rotulo();
+})();
