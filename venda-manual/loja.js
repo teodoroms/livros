@@ -2,12 +2,13 @@
 "use strict";
 var menuBtn=document.querySelector(".menu-btn"),menu=document.querySelector(".menu");
 if(menuBtn&&menu){menuBtn.addEventListener("click",function(){var a=menu.classList.toggle("aberto");menuBtn.setAttribute("aria-expanded",a);});}
+var marca=document.querySelector(".marca");if(marca&&menuBtn&&menu){marca.addEventListener("click",function(e){var fs=parseFloat(getComputedStyle(marca).fontSize)||16;if(e.offsetX<fs*4.6){e.preventDefault();menuBtn.click();}});}
 function norm(s){return (s||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9]+/g," ").trim();}
 function dist(a,b){if(Math.abs(a.length-b.length)>2)return 99;var d=[],i,j;for(i=0;i<=b.length;i++)d[i]=[i];for(j=0;j<=a.length;j++)d[0][j]=j;for(i=1;i<=b.length;i++)for(j=1;j<=a.length;j++)d[i][j]=Math.min(d[i-1][j]+1,d[i][j-1]+1,d[i-1][j-1]+(a[i-1]===b[j-1]?0:1));return d[b.length][a.length];}
 var SIN={"sacole":"geladinho","dindin":"geladinho","chupchup":"geladinho","docinho":"brigadeiro","mata":"mateiro bushcraft floresta","floresta":"mateiro bushcraft mata","sobrevivencia":"mateiro bushcraft","clt":"trabalho direitos","doce":"brigadeiro geladinho confeitaria","festa":"brigadeiro geladinho eventos","vender":"negocio lucro preco","preco":"custo lucro negocio"};
 var input=document.getElementById("busca"),form=document.getElementById("form-busca")||(input&&input.form),btn=document.getElementById("btn-buscar"),grid=document.getElementById("grade"),res=document.getElementById("resultado");
 if(!input||!grid)return;
-var cards=[].slice.call(grid.querySelectorAll(".card")),categoria="todas",indice={};
+var cards=[].slice.call(grid.querySelectorAll(".card")),categoria="todas",indice={},POR_PAGINA=12,limite=POR_PAGINA,btnMais=document.getElementById("btn-mais");
 if(window.BUSCA_INDICE&&window.BUSCA_INDICE.itens){window.BUSCA_INDICE.itens.forEach(function(i){indice[i.codigo]=i.termos;});}
 cards.forEach(function(c){var cod=c.dataset.codigo||"";c._texto=norm((indice[cod]||"")+" "+(c.dataset.busca||"")+" "+cod+" "+c.textContent);c._palavras=c._texto.split(" ");});
 function casa(card,q){
@@ -23,20 +24,22 @@ function casa(card,q){
  });
 }
 function aplicar(rolar){
- var q=input.value.trim(),vis=0,primeiro=null;
- cards.forEach(function(c){var ok=casa(c,q);c.classList.toggle("oculto",!ok);c.hidden=!ok;if(ok){vis++;if(!primeiro)primeiro=c;}});
- if(res)res.textContent=!q&&categoria==="todas"?cards.length+" livros":(vis?vis+" livro(s) encontrado(s)"+(q?' para "'+q+'"':""):'Nenhum livro encontrado para "'+q+'". Tente: geladinho, brigadeiro, arroz, mata ou o código do livro.');
+ var q=input.value.trim(),vis=0,primeiro=null,mostrados=0;
+ cards.forEach(function(c){var ok=casa(c,q);if(ok)vis++;var mostrar=ok&&mostrados<limite;if(mostrar)mostrados++;c.classList.toggle("oculto",!mostrar);c.hidden=!mostrar;if(mostrar&&!primeiro)primeiro=c;});
+ if(btnMais){var restam=vis-mostrados;btnMais.hidden=restam<=0;btnMais.textContent="Mostrar mais livros ("+restam+" restantes)";}
+ if(res)res.textContent=!q&&categoria==="todas"?("Mostrando "+mostrados+" de "+cards.length+" livros"):(vis?vis+" livro(s) encontrado(s)"+(q?' para "'+q+'"':"")+" — mostrando "+mostrados:'Nenhum livro encontrado para "'+q+'". Tente: geladinho, brigadeiro, arroz, mata ou o código do livro.');
  try{var url=new URL(location.href);if(q)url.searchParams.set("q",q);else url.searchParams.delete("q");history.replaceState(null,"",url);}catch(e){}
  if(rolar){var alvo=res||primeiro||grid;if(alvo)alvo.scrollIntoView({behavior:"smooth",block:"start"});}
  return vis;
 }
-input.addEventListener("input",function(){aplicar(false);});
+input.addEventListener("input",function(){limite=POR_PAGINA;aplicar(false);});
+if(btnMais)btnMais.addEventListener("click",function(){limite+=POR_PAGINA;aplicar(false);});
 input.addEventListener("search",function(){aplicar(true);});
 if(form)form.addEventListener("submit",function(e){e.preventDefault();aplicar(true);});
 if(btn)btn.addEventListener("click",function(e){e.preventDefault();aplicar(true);});
 document.querySelectorAll(".filtros button[data-cat]").forEach(function(b){b.addEventListener("click",function(){
  document.querySelectorAll(".filtros button[data-cat]").forEach(function(x){x.classList.remove("ativo");x.setAttribute("aria-pressed","false");});
- b.classList.add("ativo");b.setAttribute("aria-pressed","true");categoria=b.dataset.cat;aplicar(false);});});
+ b.classList.add("ativo");b.setAttribute("aria-pressed","true");categoria=b.dataset.cat;limite=POR_PAGINA;aplicar(false);});});
 document.addEventListener("keydown",function(e){
  if(e.key==="Escape"&&menu&&menu.classList.contains("aberto")){menu.classList.remove("aberto");if(menuBtn)menuBtn.setAttribute("aria-expanded","false");}
  if(e.key==="/"&&document.activeElement!==input&&!/INPUT|TEXTAREA/.test(document.activeElement.tagName)){e.preventDefault();input.focus();}

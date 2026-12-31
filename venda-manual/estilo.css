@@ -88,3 +88,20 @@ a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{o
 .contato-teaser{text-align:center}
 
 .gancho{line-height:1.45}.mais{font-weight:700;white-space:nowrap}.gancho-venda p{font-size:1.05rem;line-height:1.55}
+
+.paginacao{text-align:center;padding:18px 12px 30px}
+#btn-mais{background:#1a7f37;color:#fff;border:0;border-radius:999px;padding:14px 28px;font-size:1.05rem;font-weight:700;cursor:pointer;min-height:52px}
+#btn-mais[hidden]{display:none}
+
+/* Seta vermelha pulsante apontando para o menu (pedido 30/12): ← menu - Livraria do Théo */
+.marca{position:relative;color:#000;padding-left:5.25em}
+.marca::before{content:"← menu";position:absolute;left:0;top:50%;color:#d40000;font-weight:900;white-space:nowrap;transform:translateY(-50%);transform-origin:left center;animation:coracao-menu 1.15s ease-in-out infinite}
+.marca::after{content:"-";position:absolute;left:4.4em;top:50%;transform:translateY(-50%);color:#000;font-weight:900}
+@keyframes coracao-menu{
+ 0%{opacity:1;transform:translateY(-50%) scale(1)}
+ 14%{opacity:1;transform:translateY(-50%) scale(1.1)}
+ 28%{opacity:.12;transform:translateY(-50%) scale(1)}
+ 42%{opacity:1;transform:translateY(-50%) scale(1.08)}
+ 70%{opacity:.12;transform:translateY(-50%) scale(1)}
+ 100%{opacity:1;transform:translateY(-50%) scale(1)}
+}
